@@ -1,0 +1,6 @@
+*.py -text
+*.txt -text
+*.zip binary
+*.pdf binary
+*.html -text
+*.json -text
