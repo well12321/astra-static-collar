@@ -1,0 +1,23 @@
+{
+  "static": true,
+  "even_subtraction": true,
+  "odd_residues": true,
+  "odd_refactor": true,
+  "odd_h": true,
+  "timing_filter": true,
+  "timing_partial_fraction": true,
+  "even_noise": true,
+  "odd_noise": true,
+  "odd_compensation": true,
+  "odd_primitive": true,
+  "incident_moment": true,
+  "degenerate_energy": true,
+  "degenerate_time": true,
+  "first_coefficient": true,
+  "second_coefficient": true,
+  "third_coefficient": true,
+  "charge_transport": true,
+  "dipole_metric": true,
+  "elasticity": true,
+  "weight_density": true
+}
