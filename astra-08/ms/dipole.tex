@@ -1,0 +1,56 @@
+\section{\Bi{Geometry and bounds for the exterior paths}{外部路径的几何与估计}}\label{app:dipole}
+
+\Bi{Write $R_1,R_2$ for distances from the two poles and let $\xi=(R_1+R_2)/d_{\rm sep}$, $v=(R_1-R_2)/d_{\rm sep}$. These are prolate spheroidal coordinates with $\xi\geq1$ and $|v|\leq1$. In the meridional plane,}
+{令 $R_1,R_2$ 为到两极的距离，取 $\xi=(R_1+R_2)/d_{\rm sep}$ 和 $v=(R_1-R_2)/d_{\rm sep}$。这是长旋转椭球坐标，满足 $\xi\geq1$、$|v|\leq1$。在子午面上，}
+\begin{equation}
+ \frac{z}{d_{\rm sep}}=\frac{\xi v}{2},\qquad
+ \frac{\rho_{\rm cyl}}{d_{\rm sep}}=
+           \tfrac12\sqrt{(\xi^2-1)(1-v^2)},\qquad
+ m=\frac{\xi(1-v^2)}{\xi^2-v^2}.
+ \label{eq:prolate}
+\end{equation}
+\Bi{The last equality follows by taking the difference of the two direction cosines. Solving it and differentiating along a fixed field line yields}
+{最后一式由两方向余弦之差得出。解出 $\xi$ 并沿固定磁力线求导，得}
+\begin{equation}
+ \xi=\frac{1-v^2+\sqrt{(1-v^2)^2+4m^2v^2}}{2m},\qquad
+ \frac{\partial\xi}{\partial v}
+ =-\frac{2\xi v(\xi^2-1)}{(1-v^2)(\xi^2+v^2)} .
+ \label{eq:xi}
+\end{equation}
+\Bi{The flat metric on the meridional plane divided by $d_{\rm sep}^2$ is $(\xi^2-v^2)[\dd\xi^2/(\xi^2-1)+\dd v^2/(1-v^2)]/4$. Insert eq.~\eqref{eq:xi}, double the half arc and set $X=\xi^2$, $Y=v^2$. Thus}
+{平直子午面的线元平方除以 $d_{\rm sep}^2$ 后为 $(\xi^2-v^2)[\dd\xi^2/(\xi^2-1)+\dd v^2/(1-v^2)]/4$。代入式~\eqref{eq:xi}，将半段弧长乘二，并记 $X=\xi^2$、$Y=v^2$，于是}
+\begin{equation}
+ f(m)=\int_0^1 I(m,v)\,\dd v,\qquad
+ I^2=R[1+B_d(R-1)],\qquad
+ R=\frac{\xi}{m},\qquad B_d=\frac{4XY}{(X+Y)^2}.
+ \label{eq:length}
+\end{equation}
+\Bi{This integrand is regular at $v=1$ for fixed $m>0$, and $f(1)=1$. The bounds $1-v^2\leq m\xi\leq1$ imply}
+{对固定 $m>0$，该被积函数在 $v=1$ 处正则，且 $f(1)=1$。由 $1-v^2\leq m\xi\leq1$ 可得}
+\begin{align}
+ m^2 I^2&=m\xi+4Y\left(\frac{X}{X+Y}\right)^2(1-1/R),\nonumber\\
+ \frac{\pi}{4m}&\leq f(m)\leq \frac{\mathcal C}{m},\qquad
+ \mathcal C=\int_0^1\sqrt{1+4v^2}\,\dd v
+ =\frac{\sqrt5}{2}+\frac{\operatorname{arsinh}2}{4}<1.479 .
+ \label{eq:boundsf}
+\end{align}
+\Bi{Let $\mathcal E=m\partial_m$ and $q=(X-Y)/(X+Y)\in[0,1]$. Equation~\eqref{eq:prolate} implies $\mathcal E\log\xi=-q$, $\mathcal E\log R=-(1+q)$ and $\mathcal E B_d=2q^2 B_d$. Hence}
+{令 $\mathcal E=m\partial_m$、$q=(X-Y)/(X+Y)\in[0,1]$。式~\eqref{eq:prolate} 给出 $\mathcal E\log\xi=-q$、$\mathcal E\log R=-(1+q)$ 和 $\mathcal E B_d=2q^2 B_d$。因此}
+\begin{equation}
+ -2\mathcal E\log I=1+q+
+ \frac{B_d[(1+q)R-2q^2(R-1)]}{1+B_d(R-1)}
+ \ \geq\ 1 .
+ \label{eq:fprime}
+\end{equation}
+\Bi{The fraction is bounded since $B_d R\leq1+B_d(R-1)$, and its Euler derivative is bounded by the same comparison, using $\mathcal E q=-q(1-q^2)$. Thus $-mf'\geq f/2$ and $|m^2 f''|\leq{\rm const.}\,f$. Inverting $r=\chi f(m)$ proves eq.~\eqref{eq:w} with $w(r)\leq2\mathcal C\chi/r^2$.}
+{由于 $B_d R\leq1+B_d(R-1)$，分式有界。再利用 $\mathcal E q=-q(1-q^2)$，以相同估计可知分式的 Euler 导数也有界。因此 $-mf'\geq f/2$、$|m^2 f''|\leq{\rm const.}\, f$。对 $r=\chi f(m)$ 作反函数求导即得式~\eqref{eq:w}，且 $w(r)\leq2\mathcal C\chi/r^2$。}
+
+\Bi{For the restricted interval, at $m_0=1/16$ and $v\leq\sqrt3/2$ we have $X\geq16$ and $R\geq64$. The first line of eq.~\eqref{eq:boundsf} gives $m_0^2 I^2\geq1+2v^2$ there. Consequently $m_0 f(m_0)\geq\int_0^{\sqrt3/2}\sqrt{1+2v^2}\,\dd v>1.049$. Together with the upper bound this proves $3\pi<\chi f(m_0)<5\pi$ on the stated interval. For $b_* =0.62\mathcal C/\pi$ the lower bound for $S$ is}
+{在截取区间上，$m_0=1/16$ 且 $v\leq\sqrt3/2$ 时有 $X\geq16$、$R\geq64$。式~\eqref{eq:boundsf} 首行给出 $m_0^2 I^2\geq1+2v^2$，从而 $m_0 f(m_0)\geq\int_0^{\sqrt3/2}\sqrt{1+2v^2}\,\dd v>1.049$。结合上界可证明指定区间内 $3\pi<\chi f(m_0)<5\pi$。令 $b_* =0.62\mathcal C/\pi$，$S$ 的下界为}
+\begin{equation}
+ S\geq\frac{1}{W_m}\int_{m_0}^1\left[\frac{4m^2}{(m+b_*)^2}-1\right]\dd m
+ =\frac{[3m-8b_*\log(m+b_*)-4b_*^2/(m+b_*)]_{m_0}^1}{W_m}>0.52 .
+ \label{eq:Slower}
+\end{equation}
+\Bi{Right endpoints preserve the bound because the integrand increases.}
+{被积函数递增，故右端点取样仍保持这个下界。}

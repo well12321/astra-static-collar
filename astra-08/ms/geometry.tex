@@ -1,0 +1,96 @@
+\section{\Bi{Magnetic geometry and the distribution of return times}{磁性几何与返回时间分布}}\label{sec:geometry}
+
+\subsection{\Bi{From field lines to a continuous spectrum}{从磁力线到连续谱}}
+
+\Bi{An exactly weighted pair of paths is a poor representation of the many exterior fermion channels. We now use the flat magnetic field lines in MMP, eqs.~(3.15)--(3.17) and appendix~D. If $d_{\rm sep}$ is the separation of the mouths, define $\chi=d_{\rm sep}/L$ and use the uniform flux label $m=(\cos\theta_1-\cos\theta_2)/2\in(0,1]$. Let $f(m)$ be the length in units of $d_{\rm sep}$. Our argument is $m$ rather than the MMP argument $2m$. Thus $r(m)=\chi f(m)$. Figure~\ref{fig:dipole} shows the two uses of this map.}
+{精确配权的两条路径难以代表大量外部费米子通道。这里采用 MMP 式（3.15）至（3.17）及附录 D 中平直区域的磁力线。令入口间距为 $d_{\rm sep}$，$\chi=d_{\rm sep}/L$，磁通标签 $m=(\cos\theta_1-\cos\theta_2)/2\in(0,1]$ 均匀分布。用 $f(m)$ 表示以 $d_{\rm sep}$ 为单位的路径长度。这里的自变量 $m$ 等于 MMP 所用自变量的一半。于是 $r(m)=\chi f(m)$。图~\ref{fig:dipole} 给出路径及其传播时间。}
+
+\begin{figure}[t]
+ \centering\includegraphics[width=\linewidth]{fig/dipole.pdf}
+ \caption{\Bi{Exterior curves from the flat dipole equation at $\chi=0.6$. Left, meridional section with equal spatial scales. The black points mark the poles and the outermost curve has $r=3\pi$. Right, exterior delay relative to one interior crossing. The three horizontal guides locate $r=\pi,3\pi,5\pi$. This is a field-line calculation in the flat exterior approximation.}
+ {取 $\chi=0.6$ 时由平直偶极场方程计算的外部路径。左图为等比例子午截面，黑点标记两极，所绘最外侧曲线满足 $r=3\pi$。右图为外段时延与喉内单程时间之比，三条水平辅助线对应 $r=\pi,3\pi,5\pi$。本图仅计算平直外段近似下的磁力线。}}
+ \label{fig:dipole}
+\end{figure}
+
+\Bi{In appendix~\ref{app:dipole} we prove that $f$ is smooth and strictly decreasing, $f(1)=1$, $f(m)\asymp m^{-1}$ near zero, and $-mf'(m)\geq f(m)/2$. The induced probability density $w$ of the delay then satisfies}
+{附录~\ref{app:dipole} 证明 $f$ 光滑且严格递减，$f(1)=1$，在零点附近 $f(m)\asymp m^{-1}$，并有 $-mf'(m)\geq f(m)/2$。由此诱导的时延概率密度 $w$ 满足}
+\begin{equation}
+ w(r)=\frac{1}{\chi|f'(m(r))|},\qquad
+ w(r)=O(r^{-2}),\qquad w'(r)=O(r^{-3}).
+ \label{eq:w}
+\end{equation}
+\Bi{We use $\kappa(r)=2w(r)/(\pi S)$ and set it to zero outside the support. Positive $S$ implies $\chi<\pi$ since the shortest path has $r=\chi$.}
+{令 $\kappa(r)=2w(r)/(\pi S)$，在支撑集外取零。因最短路径满足 $r=\chi$，故 $S>0$ 必然要求 $\chi<\pi$。}
+
+\begin{theorem}[\Bi{Continuous dipole}{连续偶极分布}]\label{th:dipole}
+\Bi{For $0<\chi$ and $S>0$, the ideal continuous flat dipole with all channels closed has bounded even and odd impulse responses in energy and transit time.}
+{对 $0<\chi$、$S>0$ 且所有通道均闭合的理想连续平直偶极分布，奇、偶宇称的能量冲击响应和通行时间冲击响应均有界。}
+\end{theorem}
+
+\begin{proof}
+\Bi{For each $n\geq2$ change variables from $r$ to $u=(2\pi n/(\pi+r))^2$. Equations~\eqref{eq:a} and~\eqref{eq:weights} give the density of $\ps$ near $u=1$,}
+{对每个 $n\geq2$，从 $r$ 换元至 $u=(2\pi n/(\pi+r))^2$。由式~\eqref{eq:a} 和~\eqref{eq:weights} 得到 $\ps$ 在 $u=1$ 附近的密度}
+\begin{equation}
+ \rho_P(u)=\frac{2(1+\cos(\pi\sqrt u))}{(u-1)^2}
+   \sum_{n\geq2}(1-n^{-2})\,\kappa(2\pi n/\sqrt u-\pi).
+ \label{eq:rho}
+\end{equation}
+\Bi{The prefactor tends to $\pi^2/4$. By eq.~\eqref{eq:w} each summand and its derivative are $O(n^{-2})$ uniformly near $1$. In particular $\rho_P$ is continuously differentiable and strictly positive there, already from $n=2$ at $r=3\pi$. The upper half-plane boundary value of $K$ in the $x$ variable is}
+{前因子趋于 $\pi^2/4$。由式~\eqref{eq:w}，各求和项及其导数在 $1$ 附近一致为 $O(n^{-2})$。因此 $\rho_P$ 在此处连续可微且严格为正，仅 $r=3\pi$ 处的 $n=2$ 项就保证了正性。在 $x$ 变量的上半平面取 $K$ 的边界值，}
+\begin{equation}
+ K(-u+\ii0)=1+\PV\int\frac{v}{v-u}\,\dd\ps(v)-\ii\pi u\rho_P(u).
+ \label{eq:cut}
+\end{equation}
+\Bi{The local principal value is H\"older continuous with every exponent below one. Indeed, subtract the value of the density at the singular point on a slightly larger interval. Splitting at distance $2|h|$ gives a modulus $O(|h|\log(1/|h|))$ for a displacement $h$. The remainder away from the interval is analytic. The imaginary part in eq.~\eqref{eq:cut} stays away from zero in a smaller neighbourhood. Hence $1/[xK(x)]$ has a continuous boundary value there. Integrating its Poisson kernel against compactly supported test functions gives, without a singular part,}
+{局部主值对任意小于一的正指数均为 H\"older 连续。在稍大的区间内减去奇点处的密度值，并以 $2|h|$ 为界将积分分为两段，可得位移 $h$ 的连续模为 $O(|h|\log(1/|h|))$。远离区间的余项解析。式~\eqref{eq:cut} 的虚部在较小邻域内与零保持正距离。因此 $1/[xK(x)]$ 在此具有连续边界值。将其 Poisson 核对紧支撑测试函数积分，得到下式，且没有奇异部分，}
+\begin{equation}
+ \frac{\dd\nu_-}{\dd u}=\frac{\rho_P(u)}{|K(-u+\ii0)|^2}.
+ \label{eq:nudensity}
+\end{equation}
+\Bi{Proposition~\ref{prop:imp} applies with $M=0$. Equation~\eqref{eq:even} covers even parity.}
+{于是可对命题~\ref{prop:imp} 取 $M=0$。偶宇称由式~\eqref{eq:even} 处理。}
+\end{proof}
+
+\Bi{This local statement neither requires nor proves damping of all modes. In particular $\nu_-$ has a zero-frequency atom of mass $1/K(0)$. The small-$m$ channels are also the ones where adiabatic propagation may fail in the magnetic construction~\cite{Maldacena:2018gjk}. We therefore give a second result which excludes an interval of the longest lines.}
+{这个局部结论无须假设所有模都会衰减，也不能证明这种衰减。特别是 $\nu_-$ 在零频仍有权重 $1/K(0)$ 的原子。磁性虫洞构造中，$m$ 很小的通道还可能失去绝热传播条件~\cite{Maldacena:2018gjk}。下面另行研究去掉最长一段路径的模型。}
+
+\subsection{\Bi{A sequence with finitely many channels}{有限通道序列}}
+
+\Bi{Retain $m\in[m_0,1]$ with $m_0=1/16$, renormalize to a uniform probability there, and write $W_m=1-m_0$. The cut is a modelling choice. It isolates a single branch crossing the unit frequency. For $0.58\leq\chi\leq0.62$, appendix~\ref{app:dipole} shows that $S>0$ and $3\pi<\chi f(m_0)<5\pi$. Only $n=2$ reaches $u=1$. Define}
+{保留 $m\in[m_0,1]$ 且 $m_0=1/16$，将权重重新归一为该区间上的均匀概率，记 $W_m=1-m_0$。这一截取是为了分离穿过单位频率的单个分支。对 $0.58\leq\chi\leq0.62$，附录~\ref{app:dipole} 证明 $S>0$ 且 $3\pi<\chi f(m_0)<5\pi$，只有 $n=2$ 达到 $u=1$。定义}
+\begin{align}
+ \chi f(\alpha)&=3\pi,\qquad
+ b=\left.\partial_m\left(\frac{4\pi}{\pi+\chi f(m)}\right)^2\right|_{m=\alpha}
+ =-\frac{\chi f'(\alpha)}{2\pi}>0,\nonumber\\
+ \rho&=\rho_P(1)=\frac{3}{16 W_m S b},\qquad
+ K_R=\frac{1}{4W_m S}\PV\int_{m_0}^1\Phi(\chi f(m))\,\dd m .
+ \label{eq:singlebranch}
+\end{align}
+\Bi{All quantities in eq.~\eqref{eq:singlebranch} refer to the restricted continuum. Its $K_R$ is the real part in eq.~\eqref{eq:cut}. For a mesh with $N$ right endpoints $m_j=m_0+jh$, $h=W_m/N$, assign weight $1/N$ to each path. The associated resonant mass is denoted by $M_N$.}
+{式~\eqref{eq:singlebranch} 中各量均取截取后的连续模型值，$K_R$ 为式~\eqref{eq:cut} 的实部。用 $N$ 个右端点 $m_j=m_0+jh$ 取样，令 $h=W_m/N$，每条路径赋权 $1/N$。相应的共振权重记为 $M_N$。}
+
+\begin{theorem}[\Bi{Weight of a discrete resonance}{离散共振的权重}]\label{th:mesh}
+\Bi{Fix $0.58<\chi_0<0.62$. For all sufficiently fine meshes there is an exactly tuned $\chi_N$ between successive poles $3\pi/f(m_j)$ approaching $\chi_0$. Choose adjacent poles whose distances from $\chi_0$ are $O(h)$. Let $\theta_N$ be the fractional part of $(\alpha(\chi_N)-m_0)/h$. Then}
+{固定 $0.58<\chi_0<0.62$。网格充分细时，可在趋近 $\chi_0$ 的相邻两极点 $3\pi/f(m_j)$ 之间找到精确共振点 $\chi_N$。选取与 $\chi_0$ 距离均为 $O(h)$ 的一对相邻极点。令 $\theta_N$ 为 $(\alpha(\chi_N)-m_0)/h$ 的小数部分，则}
+\begin{align}
+ \cot(\pi\theta_N)&=\frac{K_R}{\pi\rho}+O(h),\nonumber\\
+ M_N&=h\,b\frac{\rho}{K_R^2+\pi^2\rho^2}
+       +O\big(h^2\log(1/h)\big),
+ \label{eq:scaling}
+\end{align}
+\Bi{where the coefficients may be evaluated at $\chi_0$.}
+{其中系数可在 $\chi_0$ 处计算。}
+\end{theorem}
+
+\Bi{The proof in appendix~\ref{app:mesh} separates a simple pole in the tuning equation and a double pole in its derivative. Equation~\eqref{eq:scaling} equals the local spacing in $u$ times the limiting density~\eqref{eq:nudensity} to leading order. The physical control parameter can be the separation at fixed $C,c$. Indeed $d_{\rm sep}/L_0=3\chi/S(\chi)$ increases strictly because $S'(\chi)<0$. Each change in $\chi$ uses its own equilibrium, while the receiver comparisons of section~\ref{sec:residence} all use the same equilibrium.}
+{附录~\ref{app:mesh} 的证明分别提取共振方程的单极点和导数中的二重极点。式~\eqref{eq:scaling} 的主项正好是 $u$ 的局部间距乘以极限谱密度~\eqref{eq:nudensity}。固定 $C,c$ 时，可把控制量取为入口间距。由于 $S'(\chi)<0$，$d_{\rm sep}/L_0=3\chi/S(\chi)$ 严格递增。每次改变 $\chi$ 都要重新求平衡。第~\ref{sec:residence}~节对接收条件的比较始终使用同一平衡背景。}
+
+\Bi{For $\chi_0=0.6$, quadrature gives $\alpha=0.08347721$, $b=18.78096$, $S=0.8496824$, $\rho=0.01253302$ and $K_R=1.364691$. The prediction $N M_N\to0.11838992$ is compared with the roots of the discrete problem in figure~\ref{fig:mesh}. The tuning depends on $N$. This calculation does not establish resonance for a fixed, physically quantized flux. For each fixed time the discrete impulse response converges to the bounded continuous response by weak convergence in eq.~\eqref{eq:st}. The convergence is not uniform on the entire time axis since each tuned discrete response is unbounded.}
+{取 $\chi_0=0.6$，数值积分给出 $\alpha=0.08347721$、$b=18.78096$、$S=0.8496824$、$\rho=0.01253302$ 以及 $K_R=1.364691$。图~\ref{fig:mesh} 将预测 $N M_N\to0.11838992$ 与直接求解离散共振方程的结果比较。每个 $N$ 都单独调节参数，故这项计算不能证明某个固定的量子化磁通会发生共振。在每个固定时刻，由式~\eqref{eq:st} 中的弱收敛，离散冲击响应收敛至有界的连续响应。每个精确共振的有限模型都具有无界响应，因而这种收敛在整条时间轴上不一致。}
+
+\begin{figure}[t]
+ \centering\includegraphics[width=\linewidth]{fig/mesh.pdf}
+ \caption{\Bi{Discrete resonances near $\chi_0=0.6$. Each point uses a fresh root of the discrete equation~\eqref{eq:phi} and its cubic coefficient. The dashed lines use only the continuous principal value and density. Left, the mass as a function of $N$. Right, the magnified product $N M_N$. The last point gives $0.11838864$.}
+ {在 $\chi_0=0.6$ 附近的离散共振。每个点都独立求解离散方程~\eqref{eq:phi} 并计算三次项系数。虚线仅用连续模型的主值和密度。左图为谱权重随 $N$ 的变化，右图放大显示 $N M_N$，末点为 $0.11838864$。}}
+ \label{fig:mesh}
+\end{figure}

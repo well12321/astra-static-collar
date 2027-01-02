@@ -1,0 +1,39 @@
+\section{\Bi{Continuum limit of the resonant weight}{共振权重的连续极限}}\label{app:mesh}
+
+\begin{proof}[\Bi{Proof of theorem~\ref{th:mesh}}{定理~\ref{th:mesh} 的证明}]
+\Bi{Use the notation of eq.~\eqref{eq:singlebranch}. The map $m\mapsto3\pi/f(m)$ is strictly increasing, with positive derivative at $\alpha(\chi_0)$. Adjacent mesh poles near $\chi_0$ are therefore $O(h)$ apart. As $\chi$ increases through such a pole, $\Phi$ goes from $+\infty$ to $-\infty$. Between two adjacent poles, the continuous discrete sum goes from $-\infty$ to $+\infty$. It has a zero, and $S_N>0$ by eq.~\eqref{eq:Slower}. We prove the same asymptotic formula for any such zero.}
+{沿用式~\eqref{eq:singlebranch} 的记号。映射 $m\mapsto3\pi/f(m)$ 严格递增，在 $\alpha(\chi_0)$ 处导数为正，因此 $\chi_0$ 附近相邻网格极点间距为 $O(h)$。$\chi$ 增大穿过一个极点时，$\Phi$ 从 $+\infty$ 变到 $-\infty$。两个相邻极点之间的离散和连续，从 $-\infty$ 变到 $+\infty$，故存在零点。由式~\eqref{eq:Slower} 有 $S_N>0$。下面的渐近式对这种零点均成立。}
+
+\Bi{At fixed $\chi$ near $\chi_0$ set $u_2(m)=[4\pi/(\pi+\chi f(m))]^2$. Only this branch is singular. Equation~\eqref{eq:phi} gives the pointwise subtraction}
+{固定 $\chi_0$ 附近的 $\chi$，令 $u_2(m)=[4\pi/(\pi+\chi f(m))]^2$。仅此分支有奇点。由式~\eqref{eq:phi} 可作逐点减除，}
+\begin{equation}
+ \frac{\Phi(\chi f(m))}{4W_m S}
+       =\frac{\rho}{m-\alpha}+H_0(m,\chi).
+ \label{eq:sub}
+\end{equation}
+\Bi{Here $H_0$ and its first derivative in $m$ are uniformly bounded. Indeed $\tan(r/2)=-2/(r-3\pi)+O(r-3\pi)$ and $D(3\pi)=-3/4$, yielding residue $3/(16W_m S b)$. At $r=\pi$ the singularity is removable. The principal value in $u_2$ agrees with the principal value in $m$, since the left and right exclusions induced by the change of variables have a ratio tending to one. This proves the expression for $K_R$.}
+{其中 $H_0$ 及其对 $m$ 的一阶导数一致有界。由 $\tan(r/2)=-2/(r-3\pi)+O(r-3\pi)$ 和 $D(3\pi)=-3/4$ 得留数 $3/(16W_m S b)$。$r=\pi$ 处的奇点可去。换元后左右排除区间的长度比趋于一，故对 $u_2$ 的主值等于对 $m$ 的主值，这就证明了 $K_R$ 的表达式。}
+
+\Bi{Write $(\alpha-m_0)/h=j_*+\theta$ with $0<\theta<1$. The two lattice sums are}
+{写成 $(\alpha-m_0)/h=j_*+\theta$，其中 $0<\theta<1$。需要的两个格点和为}
+\begin{align}
+ h\sum_{j=1}^N\frac1{m_j-\alpha}
+   &=\log\frac{1-\alpha}{\alpha-m_0}-\pi\cot(\pi\theta)+O(h),\nonumber\\
+ h\sum_{j=1}^N\frac1{(m_j-\alpha)^2}
+   &=\frac{\pi^2}{h}\csc^2(\pi\theta)+O(1).
+ \label{eq:lattice}
+\end{align}
+\Bi{For completeness, the paired series of $(k-\theta)^{-1}$ over all integers is $-\pi\cot(\pi\theta)$, from the logarithmic derivative of the sine product. Differentiation gives the sum of inverse squares. Removing the two unequal tails gives the logarithm in the first line by integral comparison, with error $O(1/j_*+1/(N-j_*))$ uniform in $\theta$. The discarded inverse-square tails are $O(h)$ before division by $h$.}
+{由正弦函数的无穷乘积取对数导数，得到全体整数上 $(k-\theta)^{-1}$ 的配对级数为 $-\pi\cot(\pi\theta)$，再求导给出平方倒数和。去掉两端长度不等的尾项，用积分比较得到首行对数，误差为关于 $\theta$ 一致的 $O(1/j_*+1/(N-j_*))$。平方倒数尾和在除以 $h$ 之前为 $O(h)$。}
+
+\Bi{Multiply $K_N(-1)$ by $S_N/S$ before using eq.~\eqref{eq:sub}. The bounded remainder has quadrature error $O(h)$. At a zero this yields $K_R-\pi\rho\cot(\pi\theta_N)=O(h)$, keeping $\theta_N$ away from $0$ and $1$. In the derivative sum of eq.~\eqref{eq:mass} the second harmonic has numerator per unit $m$ equal to $b\rho$ at the crossing. Taylor expansion gives}
+{使用式~\eqref{eq:sub} 前先将 $K_N(-1)$ 乘以 $S_N/S$。正则余项的积分误差为 $O(h)$，故零点处 $K_R-\pi\rho\cot(\pi\theta_N)=O(h)$，从而 $\theta_N$ 与 $0,1$ 均保持正距离。式~\eqref{eq:mass} 的导数和中，第二谐波的分子按单位 $m$ 计算，在交点处为 $b\rho$。泰勒展开给出}
+\begin{equation}
+ -\frac{S_N}{S}K_N'(-1)
+ =\frac{\rho}{b}h\sum_{j=1}^N\frac{1}{(m_j-\alpha)^2}
+   +O\big(\log(1/h)\big).
+ \label{eq:meshderiv}
+\end{equation}
+\Bi{The error bounds the absolute sum of a simple pole. The other harmonics are uniformly summable since the paths are bounded and $u_{in}$ grows quadratically. Using $S_N/S=1+O(h)$ and eq.~\eqref{eq:lattice}, inverting and substituting the cotangent proves eq.~\eqref{eq:scaling}. Evaluating the smooth coefficients at $\chi_0$ changes the mass by $O(h^2)$.}
+{误差项控制单极点的绝对值求和。其余谐波由于路径有界且 $u_{in}$ 二次增长而一致可求和。利用 $S_N/S=1+O(h)$ 与式~\eqref{eq:lattice}，取倒数并代入余切关系，即得式~\eqref{eq:scaling}。将光滑系数在 $\chi_0$ 处取值只给权重带来 $O(h^2)$ 变化。}
+\end{proof}

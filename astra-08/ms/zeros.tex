@@ -1,0 +1,84 @@
+\subsection{\Bi{Continuous paths with a zero in the channel density}{通道谱密度存在零点的连续路径}}\label{sec:zeros}
+
+\Bi{The positivity of $\rho_P(1)$ was essential in the dipole proof. What happens if paths whose harmonics are close to the clock frequency are rare? In this subsection we prescribe a different distribution of delays. We call $\rho_P$ the channel density and distinguish it from the density of the response measure $\nu_-$. Assume that in a neighbourhood of one the entire measure $\ps$ has density}
+{偶极模型的证明用到了 $\rho_P(1)>0$。若谐波频率接近时钟频率的路径很稀少，会发生什么？本小节另行指定时延分布。下文将 $\rho_P$ 称为通道谱密度，区别于响应测度 $\nu_-$ 的密度。假定在 $1$ 的某个邻域内，整个测度 $\ps$ 具有密度}
+\begin{equation}
+ \rho_P(1+z)=c_{\rm g}|z|^\alpha a(z),\qquad
+ \alpha>0,\qquad c_{\rm g}>0,\qquad a(0)=1 ,
+ \label{eq:soft}
+\end{equation}
+\Bi{where $a$ is real analytic there. In this subsection $\alpha$ is the order of the zero. Define}
+{其中 $a$ 在该邻域实解析。本小节的 $\alpha$ 表示零点阶数。定义}
+\begin{equation}
+ K_R=1+\int\frac{u}{u-1}\,\dd\ps(u),\qquad
+ I=\int\frac{u}{(u-1)^2}\,\dd\ps(u),\qquad
+ L_t=\log(\ee+t).
+ \label{eq:KI}
+\end{equation}
+\Bi{The first integral converges absolutely. The finite-$I$ test for an embedded eigenvalue has a counterpart in the Friedrichs--Lee problem~\cite{Facchi:2019}, theorem~4.3. Related density exponents occur in the noninteracting impurity problem of ref.~\cite{Glossop:1999}, section~3. Here we need the time response of the transit observable to a source with a prescribed retention law.}
+{第一个积分绝对收敛。判断嵌入连续谱的本征值时，Friedrichs--Lee 问题也有类似的有限 $I$ 判据，见文献~\cite{Facchi:2019} 定理 4.3。相关的密度指数也见于文献~\cite{Glossop:1999} 第 3 节的无相互作用杂质模型。这里要计算的是给定留存律的源对通行时间观测量的影响。}
+
+\begin{theorem}[\Bi{Power-law zero}{幂律零点}]\label{th:zeros}
+\Bi{Assume eqs.~\eqref{eq:occupancy} and~\eqref{eq:soft}. For $K_R\neq0$ the energy and transit responses are bounded. For $K_R=0$ the following alternatives hold. In every case $T_-=-(\pi/2)E_-+O(1)$.}
+{设式~\eqref{eq:occupancy} 和~\eqref{eq:soft} 成立。当 $K_R\neq0$ 时，能量与通行时间响应有界。当 $K_R=0$ 时有以下分类。各情形均有 $T_-=-(\pi/2)E_-+O(1)$。}
+
+\noindent
+\Bi{(i) For $0<\alpha<1$ there is no atom at one. For any $0<\delta<\min(\alpha,1-\alpha)$,}
+{（i）当 $0<\alpha<1$ 时，$1$ 处没有点质量。任取 $0<\delta<\min(\alpha,1-\alpha)$，有}
+\begin{align}
+ \mathcal A_\alpha(t)&=\alpha\int_0^t v^{\alpha-1}R(t-v)\,\dd v,\qquad
+ C_\alpha=\frac{\cos(\pi\alpha/2)}
+      {2^\alpha\pi c_{\rm g}\Gamma(1+\alpha)},\nonumber\\
+ E_-(t)&=-C_\alpha\mathcal A_\alpha(t)\sin t+
+                      O(1+t^{-\delta}\mathcal A_\alpha(t)).
+ \label{eq:subres}
+\end{align}
+\Bi{Both responses are bounded if and only if $R(t)=O(t^{-\alpha})$.}
+{两项响应有界当且仅当 $R(t)=O(t^{-\alpha})$。}
+
+\noindent
+\Bi{(ii) For $\alpha=1$ there is no atom at one, and}
+{（ii）当 $\alpha=1$ 时，$1$ 处没有点质量，且}
+\begin{equation}
+ E_-(t)=-\frac{\mathcal A(t)}{4 c_{\rm g} L_t}\sin t+
+                     O(1+\mathcal A(t)/L_t^2).
+ \label{eq:logres}
+\end{equation}
+\Bi{Both responses are bounded if and only if $\mathcal A(t)=O(L_t)$.}
+{两项响应有界当且仅当 $\mathcal A(t)=O(L_t)$。}
+
+\noindent
+\Bi{(iii) For $\alpha>1$ there is an atom of mass $M=1/I$. Boundedness is equivalent to $\mathcal A(\infty)<\infty$.}
+{（iii）当 $\alpha>1$ 时存在质量为 $M=1/I$ 的谱点。两项响应有界当且仅当 $\mathcal A(\infty)<\infty$。}
+\end{theorem}
+
+\Bi{The proof is in appendix~\ref{app:zeros}. With no removal, $\mathcal A_\alpha=t^\alpha$ and $\mathcal A=t$. For the power-law retention example of section~\ref{sec:residence}, $0<\beta<\alpha<1$ gives $\mathcal A_\alpha\sim\alpha\pi^\beta \mathrm B(\alpha,1-\beta)t^{\alpha-\beta}$ by rescaling the integral. Here $\mathrm B$ is Euler's beta function. In particular an impulse can give unbounded growth even when the limit of the response divided by $t$ is zero.}
+{证明见附录~\ref{app:zeros}。不移出能量时，$\mathcal A_\alpha=t^\alpha$ 且 $\mathcal A=t$。对第~\ref{sec:residence} 节的幂律留存算例，若 $0<\beta<\alpha<1$，则积分换元给出 $\mathcal A_\alpha\sim\alpha\pi^\beta \mathrm B(\alpha,1-\beta)t^{\alpha-\beta}$，其中 $\mathrm B$ 为欧拉贝塔函数。因此即使响应除以 $t$ 的极限为零，冲击也能导致无界增长。}
+
+\Bi{To realize all three cases, let $p_{\rm s},p_{\rm l}$ be uniform on intervals of half-width $\pi/200$ centred on the two delays in eq.~\eqref{eq:tuning}. For $p_{\rm g}$ draw $z$ with density $(1+\alpha)|z|^\alpha/(2d_*^{1+\alpha})$ on $|z|\leq d_*=1/32$ and set $r=4\pi/\sqrt{1+z}-\pi$. Write $\Phi_j$ for the mean of $\Phi$ under each of the three laws. With $\lambda_*=1/20$ take}
+{为实现三种情形，令 $p_{\rm s},p_{\rm l}$ 分别为以式~\eqref{eq:tuning} 所用两项时延为中心、半宽 $\pi/200$ 的均匀分布。第三个分布 $p_{\rm g}$ 由 $r=4\pi/\sqrt{1+z}-\pi$ 给出，其中 $z$ 在 $|z|\leq d_*=1/32$ 上的密度为 $(1+\alpha)|z|^\alpha/(2d_*^{1+\alpha})$。记 $\Phi_j$ 为各分布下 $\Phi$ 的平均值。取 $\lambda_*=1/20$ 及}
+\begin{align}
+ p&=(1-\lambda_*-w)p_{\rm s}+w p_{\rm l}+\lambda_* p_{\rm g},\nonumber\\
+ w&=\frac{(1-\lambda_*)\Phi_{\rm s}+\lambda_*\Phi_{\rm g}}
+          {\Phi_{\rm s}-\Phi_{\rm l}},\qquad
+ c_{\rm g}=\frac{3\lambda_*(1+\alpha)}{32 S d_*^{1+\alpha}} .
+ \label{eq:designed}
+\end{align}
+\Bi{Only the second harmonic of $p_{\rm g}$ reaches $u=1$, with $u=1+z$. Its weight per unit path probability there is $3/(16S)$ by eq.~\eqref{eq:weights}. Equation~\eqref{eq:phi} is integrable and gives $K_R=0$. Table~\ref{tab:zero} checks positivity and normalization. These are constructed path laws. They require tuning and have not been obtained from a four-dimensional magnetic solution. Appendix~\ref{app:finite} gives an explicit finite-time error bound for the first row.}
+{只有 $p_{\rm g}$ 的第二谐波能达到 $u=1$，此时使用的变量为 $u=1+z$。由式~\eqref{eq:weights}，在该处每单位路径概率贡献的权重为 $3/(16S)$。式~\eqref{eq:phi} 可积且给出 $K_R=0$。表~\ref{tab:zero} 核查了正性和归一化。这些路径分布是需要调谐的构造例，尚未由四维磁性解导出。附录~\ref{app:finite} 给出了第一行的显式有限时间误差界。}
+
+\begin{table}[t]
+\centering
+\begin{tabular}{@{}rrrrcr@{}}
+\toprule
+ $\alpha$ & $w$ & $S$ & $c_{\rm g}$ & $f(t)$ & $C_T$\\
+\midrule
+ $1/2$ & 0.37697929 & 0.56807617 & 2.240531 & $\sqrt t$ & 0.12590533\\
+ $1$   & 0.37697985 & 0.56807488 & 16.899181 & $t/L_t$ & 0.02323776\\
+ $2$   & 0.37698063 & 0.56807307 & 811.163261 & $t$ & 0.00957643\\
+\bottomrule
+\end{tabular}
+\caption{\Bi{Continuous mixtures with $K_R=0$. For a unit odd impulse with no extraction, $T_-(t)=C_T f(t)\sin t+o(f(t))$. Only the third row has a spectral atom at one. All weights in eq.~\eqref{eq:designed} are positive. The rounded numbers do not define the tuning.}
+{满足 $K_R=0$ 的连续混合。单位奇宇称冲击且不移出能量时，有 $T_-(t)=C_T f(t)\sin t+o(f(t))$。只有第三行在 $1$ 处有谱点质量。式~\eqref{eq:designed} 中所有权重均为正。表中舍入值不能用来定义精确调谐。}}
+\label{tab:zero}
+\end{table}

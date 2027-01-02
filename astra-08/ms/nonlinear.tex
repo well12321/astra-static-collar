@@ -1,0 +1,196 @@
+\section{\Bi{Finite-amplitude evolution and the critical correction}{有限振幅演化与临界修正}}\label{app:nonlinear}
+
+\subsection{\Bi{Control of the symmetric evolution}{对称演化的控制}}
+
+\Bi{Here $e,v,A$ are the common boundary variables. Use a prime on a clock for a time derivative. For a function of the initial cylinder coordinate write $\mathcal T[G]=-bG'^2-\kappa\mathcal S[G]$. Let $F$ denote the interior label and $F_e$ the exterior label. Propagate the labels by}
+{本附录的 $e,v,A$ 是两个边界共有的变量，时钟上的撇号表示时间导数。对初始圆柱坐标的函数记 $\mathcal T[G]=-bG'^2-\kappa\mathcal S[G]$。令 $F,F_e$ 分别表示喉内和外段的场标签。按以下关系传播，}
+\begin{equation}
+ F_e(t)=F(\tau(t)-\pi)+\ell,\qquad
+ F(\tau(t))=F_e(t-h).
+ \label{eq:recur}
+\end{equation}
+\Bi{For the initial data the arguments must be aligned at the two seams. Use $F(\phi)=g(\phi+\pi)-\ell$ for $-\pi\leq\phi\leq0$ and $F_e(s)=g(s)$ for $-h\leq s\leq0$. Then $F(0)=g(-h)$ and $F(-\pi)=g(0)-\ell$. This convention makes $o(t)=\mathcal T[F_e](t)$ and the interior stress $p_{\rm in}=\mathcal T[F]+\kappa/2$. Its integrated charge $P_{\rm c}=2\int_{\tau-\pi}^{\tau}p_{\rm in}\,\dd\phi$ satisfies $P_{\rm c}'=2(e'-J)/v$ by eq.~\eqref{eq:transport}, where $J$ is the input per end.}
+{初值在两道接缝处必须对齐。在 $-\pi\leq\phi\leq0$ 上使用 $F(\phi)=g(\phi+\pi)-\ell$，在 $-h\leq s\leq0$ 上使用 $F_e(s)=g(s)$。于是 $F(0)=g(-h)$ 且 $F(-\pi)=g(0)-\ell$。此约定下 $o(t)=\mathcal T[F_e](t)$，喉内应力为 $p_{\rm in}=\mathcal T[F]+\kappa/2$。由式~\eqref{eq:transport}，积分荷 $P_{\rm c}=2\int_{\tau-\pi}^{\tau}p_{\rm in}\,\dd\phi$ 满足 $P_{\rm c}'=2(e'-J)/v$，其中 $J$ 为每端输入。}
+
+\Bi{The nonnegative interior probe charge $P$ changes at rate $2J/v$. Equation~\eqref{eq:charge} and initial matching imply $2(A'/v+v)+P_{\rm c}+P=0$. Eliminating $A'$ gives}
+{非负的喉内探针荷 $P$ 以速率 $2J/v$ 变化。式~\eqref{eq:charge} 与初值匹配给出 $2(A'/v+v)+P_{\rm c}+P=0$。消去 $A'$ 后有}
+\begin{equation}
+ \mathcal H=A^2+v^2+v(P_{\rm c}+P)+2\int_{t-h}^{t}o(s)\,\dd s .
+ \label{eq:chargeH}
+\end{equation}
+\Bi{At fixed time stretch the interior coordinate by $1/v$ and append the exterior segment. The combined increasing label $G$ goes from a circle of circumference $l=\pi/v+h$ to one of circumference $\ell$. Equation~\eqref{eq:recur} gives continuous $G'$ at the seams. The two jumps in $(\log G')'$ are $+A$ and $-A$ and cancel in the integrated Schwarzian. Propagation through a join preserves the first two label derivatives away from these instantaneous seams, by the initial conditions $v(0)=1$, $A(0)=0$ and the chain rule.}
+{固定时刻，将喉内坐标伸长至原来的 $1/v$，再接上外段。所得递增标签 $G$ 将周长 $l=\pi/v+h$ 的圆映到周长 $\ell$ 的圆。式~\eqref{eq:recur} 保证接缝处 $G'$ 连续。$(\log G')'$ 的两个跳跃为 $+A$ 与 $-A$，在 Schwarzian 积分中相消。由初值 $v(0)=1$、$A(0)=0$ 和链式法则，在当前两道接缝之外，已传播的接点保持标签前两阶导数连续。}
+
+\Bi{The following choice of trial function implements the change of variable to the initial label,}
+{换用初始标签作为坐标，并取如下试探函数，}
+\begin{equation}
+ U(z)=G'(G^{-1}(z)),\qquad
+ \psi(z)=\sqrt{U(z)}\exp\left(\frac{\ii\pi G^{-1}(z)}{l}\right).
+ \label{eq:trial}
+\end{equation}
+\Bi{The function $\psi$ is antiperiodic with Rayleigh quotient at least $(\pi/\ell)^2$. Expanding the quotient and integrating the Schwarzian gives}
+{函数 $\psi$ 满足反周期条件，Rayleigh 商至少为 $(\pi/\ell)^2$。展开该商，再对 Schwarzian 导数积分，得到}
+\begin{align}
+ \frac14\int_0^\ell\frac{U'^2}{U}\,\dd z+\frac{\pi^2}{l}
+      &\geq\frac{\pi^2}{\ell^2}\int_0^\ell U\,\dd z,\nonumber\\
+ \int_0^l\mathcal T[G]\,\dd y
+ &=\frac{\kappa}{2}\int_0^\ell\frac{U'^2}{U}\,\dd z
+    -b\int_0^\ell U\,\dd z\ \geq -\frac{2\pi^2\kappa}{l}.
+ \label{eq:rayleigh}
+\end{align}
+\Bi{At the initial time this proves $E_{\rm p}\geq0$. Adding both chiralities and restoring the curvature term in eq.~\eqref{eq:chargeH} yields}
+{应用于初始时刻即证 $E_{\rm p}\geq0$。将两手征分量相加，在式~\eqref{eq:chargeH} 中恢复曲率项，得到}
+\begin{equation}
+ \mathcal H\geq A^2+\mathcal V(v)+vP,\qquad
+ \mathcal V(v)=v^2+\pi\kappa v-\frac{4\pi^2\kappa v}{\pi+hv}
+              \geq -Q+(v-1)^2.
+ \label{eq:lower}
+\end{equation}
+\Bi{The last estimate uses $\mathcal V'(1)=0$ and $\mathcal V''\geq2$. Thus $|A|$ and $v$ stay bounded, and $v$ cannot vanish in finite time. The interior retarded time is separated from the present by at least $\pi/\sup v$. Over steps shorter than this and $h$, the past is bounded and the outgoing flux is at most linear in the present $e$. The smooth input or a first passive receipt is bounded on a finite time interval at fixed $h$. This proves continuation through the portion used below. We have used the selected conformal vacuum orbit only. Equation~\eqref{eq:lower} is not a four-dimensional quantum energy inequality.}
+{末项估计使用了 $\mathcal V'(1)=0$ 与 $\mathcal V''\geq2$。因此 $|A|$ 和 $v$ 保持有界，$v$ 无法在有限时间内降至零。内部迟滞点与当前时刻至少相隔 $\pi/\sup v$。用小于这个间隔且小于 $h$ 的步长推进，已知历史有界，流出通量对当前 $e$ 至多线性增长。固定 $h$ 时，光滑输入和首次被动接收在有限时间内有界，因而可以延拓至下文所需的区间。这个论证只使用所选的共形真空轨道，式~\eqref{eq:lower} 的适用范围限于该二维模型。}
+
+\subsection{\Bi{The short memory before first arrival}{首次到达前的短时记忆}}\label{app:before}
+
+\Bi{We prove theorem~\ref{th:packet}. Up to the front, eq.~\eqref{eq:recur} gives $o=\kappa e-[\gamma-z_h(\tau)]v^2$. For negative times in the initial exterior segment use the bookkeeping extension $e=-1/2$, $v=1$, $\tau=t$, which reproduces its prescribed flux. It is not an extra solution for the moving boundaries. Let $P_0$ denote the energy still to be injected per end and define}
+{下面证明定理~\ref{th:packet}。前沿到达之前，式~\eqref{eq:recur} 给出 $o=\kappa e-[\gamma-z_h(\tau)]v^2$。初始外段的负时刻使用记账延拓 $e=-1/2$、$v=1$、$\tau=t$，以还原指定的初始通量。该延拓只定义历史数据。令 $P_0$ 为每端尚未注入的能量，定义}
+\begin{equation}
+ P_0(t)=\tfrac12\epsilon[1-F_{\rm p}(t/h)],\qquad
+ \mu=\frac{h^2\zeta_h}{2(1+\kappa h)},\qquad G=e-\mu+P_0.
+ \label{eq:pending}
+\end{equation}
+\Bi{Here $F_{\rm p}=0$ before injection and $F_{\rm p}=1$ after. From eq.~\eqref{eq:inventory}, for $0\leq t\leq t_{\rm f}$,}
+{注入前取 $F_{\rm p}=0$，注入后取 $F_{\rm p}=1$。由式~\eqref{eq:inventory}，在 $0\leq t\leq t_{\rm f}$ 上有}
+\begin{equation}
+ G(t)=\int_{t-h}^t
+       \big\{[\gamma-z_h(\tau(s))]v(s)^2-\kappa[e(s)-\mu]\big\}\,\dd s .
+ \label{eq:Geq}
+\end{equation}
+\Bi{On a history of length $h$ the rates are comparable with ratio $1+O(h)$ by eq.~\eqref{eq:lower}. On the injection interval the rate is bounded below, $P_0=O(v^2)$, and the negative-time contribution in eq.~\eqref{eq:Geq} has integrand $b+O(h)>0$. Bounding the running supremum of $|G|/v^2$ on nonnegative times gives $C_1 h+C_2h\sup |G|/v^2$, which can be absorbed. Substitution back gives}
+{由式~\eqref{eq:lower}，长度为 $h$ 的历史区间内，钟速之比为 $1+O(h)$。注入期间钟速有正下界，$P_0=O(v^2)$，式~\eqref{eq:Geq} 的负时刻部分被积函数为 $b+O(h)>0$。对非负时刻上的 $|G|/v^2$ 取运行上确界，所得上界为 $C_1 h+C_2h\sup |G|/v^2$，第二项可吸收到左边。回代可得}
+\begin{equation}
+ 0<c_1 h v^2\leq G\leq c_2 h v^2,\qquad
+ v(t)=1+O(h^2)\quad(0\leq t\leq hW).
+ \label{eq:Gbound}
+\end{equation}
+\Bi{The second estimate follows since $e$ is bounded there and $A(0)=0$. Constants $c_1,c_2$ and subsequent implicit constants are independent of $h$ in the stated limits.}
+{第二个估计来自该区间内 $e$ 有界和 $A(0)=0$。在指定极限下，常数 $c_1,c_2$ 与以下隐含常数均独立于 $h$。}
+
+\Bi{Use the real solutions}
+{采用两个实解}
+\begin{equation}
+ u=\frac{\cos(\tau/2)}{\sqrt v},\qquad
+ w=\frac{\sin(\tau/2)}{\sqrt v},\qquad
+ (u,w)''=\tfrac12 e(u,w),\qquad uw'-u'w=\tfrac12 .
+ \label{eq:hill}
+\end{equation}
+\Bi{These follow from eq.~\eqref{eq:energy}. Initial data are $(u,u',w,w')=(1,0,0,1/2)$, and the front is the first zero of $u$. Write $C_a,S_a$ for the solutions of $j''=aj$ with data $(1,0)$ and $(0,1)$. Put $a_h=\mu/(2h^2)$, $a=\zeta_0/4$. Duhamel's formula reads}
+{由式~\eqref{eq:energy} 可验证这些关系。初值为 $(u,u',w,w')=(1,0,0,1/2)$，前沿到达对应 $u$ 的首个零点。记 $C_a,S_a$ 为方程 $j''=aj$ 初值分别为 $(1,0)$ 和 $(0,1)$ 的解。取 $a_h=\mu/(2h^2)$、$a=\zeta_0/4$。用 Duhamel 公式得}
+\begin{equation}
+ u(X/h)=C_{a_h}(X)+\frac1{2h}
+   \int_0^{X/h}S_{a_h}(X-hs)(G-P_0)(s)u(s)\,\dd s .
+ \label{eq:duh}
+\end{equation}
+\Bi{The formula for $w$ has free term $S_{a_h}(X)/(2h)$. Up to the front on every bounded interval of $X$, positivity of $G$ and $w$ and the support of $P_0$ give $w(t)\geq c_X t$. Indeed $w=O(t)$ during injection, so its negative integral term is $O_X(h^2t)$. Therefore $v\leq C_X/(1+t^2)$ and $(G/h)(|u|+|w|)\leq C_X/(1+t^3)$. At fixed positive $t$, $u\to1$, $w\to t/2$, $v\to v_0=(1+t^2/4)^{-1}$ and $G/h\to\gamma v_0^2$. Hence}
+{对 $w$ 的相应公式，自由项为 $S_{a_h}(X)/(2h)$。在任意有界的 $X$ 区间内，直到前沿到达，由 $G,w$ 的非负性和 $P_0$ 的支撑可得 $w(t)\geq c_X t$。确实，注入期间 $w=O(t)$，所以负积分项为 $O_X(h^2t)$。从而 $v\leq C_X/(1+t^2)$、$(G/h)(|u|+|w|)\leq C_X/(1+t^3)$。固定 $t>0$ 时，$u\to1$、$w\to t/2$、$v\to v_0=(1+t^2/4)^{-1}$，且 $G/h\to\gamma v_0^2$。于是}
+\begin{equation}
+ u(X/h)\longrightarrow C_a(X)-\frac{D}{4}S_a(X),\qquad
+ h w(X/h)\longrightarrow\tfrac12 S_a(X).
+ \label{eq:leading}
+\end{equation}
+\Bi{We used $\gamma\int_0^\infty v_0^2\,\dd t=1/2$ and $\int_0^\infty P_0\,\dd t=h\epsilon m_{\rm p}/2$. The convergence is uniform on compact positive scaled intervals up to the first crossing, including first $X$ derivatives. A first zero with $ht\to0$ is excluded by the $O(ht)$ integral bound in eq.~\eqref{eq:duh}. The first simple zero in eq.~\eqref{eq:leading} now brackets the front and proves eq.~\eqref{eq:front}.}
+{这里使用了 $\gamma\int_0^\infty v_0^2\,\dd t=1/2$ 与 $\int_0^\infty P_0\,\dd t=h\epsilon m_{\rm p}/2$。在前沿到达以前的正缩放时间紧区间上，函数及其一阶 $X$ 导数一致收敛，亦包括到达端点。由式~\eqref{eq:duh} 的积分项为 $O(ht)$，可排除 $ht\to0$ 的首零点。再用式~\eqref{eq:leading} 的第一个单根夹逼前沿，得到式~\eqref{eq:front}。}
+
+\subsection{\Bi{Computing the first correction}{计算第一次阶修正}}\label{app:correction}
+
+\Bi{Put $T=t_{\rm f}$ and $b_0=4/(3\pi)$, $\kappa_0=2/(3\pi)$, the zero-delay limits of $b,\kappa$. At $t=T$ write $u=A_u C_{a_h}(ht)+B_u S_{a_h}(ht)$, and similarly $hw=A_w C_{a_h}+B_w S_{a_h}$. These decompositions also give the derivative when coefficients are held fixed at the endpoint, by variation of constants. For instance,}
+{记 $T=t_{\rm f}$，并记 $b_0=4/(3\pi)$、$\kappa_0=2/(3\pi)$ 为 $b,\kappa$ 的零时延极限。在 $t=T$ 处写 $u=A_u C_{a_h}(ht)+B_u S_{a_h}(ht)$，类似地写 $hw=A_w C_{a_h}+B_w S_{a_h}$。由常数变易法，固定端点系数求导也给出解在端点处的导数。例如，}
+\begin{align}
+ A_u&=1-\frac1{2h}\int_0^T S_{a_h}(hs)(G-P_0)u\,\dd s,\nonumber\\
+ B_u&=\frac1{2h}\int_0^T C_{a_h}(hs)(G-P_0)u\,\dd s .
+ \label{eq:AuBu}
+\end{align}
+\Bi{Equations~\eqref{eq:Gbound} and~\eqref{eq:duh} give $A_u=1-h/\pi+o(h)$, since $\int_0^\infty s v_0^2\,\dd s=2$. Also $A_w=O(h^2)$, and the Wronskian yields $A_u B_w-B_u A_w=1/2$. The nontrivial coefficient is $B_u$. At fixed $t=2x>0$ variation of constants gives}
+{由式~\eqref{eq:Gbound} 与~\eqref{eq:duh} 以及 $\int_0^\infty s v_0^2\,\dd s=2$，有 $A_u=1-h/\pi+o(h)$。另有 $A_w=O(h^2)$，由 Wronski 行列式知 $A_uB_w-B_uA_w=1/2$。关键在于求 $B_u$。对固定的 $t=2x>0$，常数变易法给出}
+\begin{align}
+ \lim_{h\to0}\frac{u(2x)-1}{h}
+    &=u_1(x)=\gamma x\arctan x-\frac{m_{\rm p}x}{2},\nonumber\\
+ \lim_{h\to0}\frac{w(2x)-x}{h}
+    &=w_1(x)=\gamma(x-\arctan x).
+ \label{eq:inner}
+\end{align}
+\Bi{Indeed the regular source in the first equation is $\gamma v_0^2/2$ in time $t$, and $P_0/h$ gives an initial derivative $-m_{\rm p}/4$. For the second equation the source is multiplied by $t/2$, killing this initial term. Now $v=(u^2+w^2)^{-1}$ and $u_1+xw_1=\gamma x^2-m_{\rm p} x/2$, whence}
+{第一式在时间 $t$ 下的正则源为 $\gamma v_0^2/2$，而 $P_0/h$ 给出初始导数 $-m_{\rm p}/4$。第二式的源再乘 $t/2$，使这一初始项消失。利用 $v=(u^2+w^2)^{-1}$ 与 $u_1+x w_1=\gamma x^2-m_{\rm p} x/2$，有}
+\begin{align}
+ \int_0^T v^2 u\,\dd t
+   &=\frac{\pi}{2}+h I_1+o(h),\nonumber\\
+ I_1&=2\int_0^\infty\left[\frac{u_1}{(1+x^2)^2}
+          -\frac{4(u_1+xw_1)}{(1+x^2)^3}\right]\dd x
+       =\frac{m_{\rm p}}2-\frac14 .
+ \label{eq:I1}
+\end{align}
+\Bi{For the integral, $\int_0^\infty x\arctan x/(1+x^2)^2\,\dd x=\pi/8$ by parts, and $\int_0^\infty x^2/(1+x^2)^3\,\dd x=\pi/16$. To justify the moving upper limit, eq.~\eqref{eq:duh} gives $|u|\leq C$, $|u'|\leq Ch$, $|u-1|\leq Ch(1+t)$ and $|w-t/2|\leq Ch(1+t^2)$ on $[0,T]$. For the last bound the free term has error $O(h^2t^3)$ and $hT$ is bounded. Together with $v,v_0\leq C/(1+t^2)$ these estimates bound $|v^2u-v_0^2|/h$ by $C/(1+t^3)$. The omitted tail of $v_0^2$ is $O(h^3)$.}
+{其中 $\int_0^\infty x\arctan x/(1+x^2)^2\,\dd x=\pi/8$ 可由分部积分得到，另有 $\int_0^\infty x^2/(1+x^2)^3\,\dd x=\pi/16$。为处理移动上限，由式~\eqref{eq:duh} 在 $[0,T]$ 上得 $|u|\leq C$、$|u'|\leq Ch$、$|u-1|\leq Ch(1+t)$ 和 $|w-t/2|\leq Ch(1+t^2)$。最后一式中自由项的误差为 $O(h^2 t^3)$，而 $hT$ 有界。结合 $v,v_0\leq C/(1+t^2)$ 可将 $|v^2u-v_0^2|/h$ 控制在 $C/(1+t^3)$ 内。略去的 $v_0^2$ 尾积分为 $O(h^3)$。}
+
+\Bi{Exchange the order of integration in the $G$ part of $2 B_u$. A point of history at time $s$ carries the average of $u(t) C_{a_h}(ht)$ over $[s,s+h]\cap[0,T]$, divided by the full width $h$. The initial interval $[-h,0]$ thus contributes $h b_0/2+o(h)$. On the full windows replacing the average by $u(s)C_{a_h}(hs)$ costs $O(h^2)$ since the derivative is $O(h)$. Replacing the cosine-type factor by one also costs $O(h^2)$ by the integrable second moment of $v^2$. The final window contributes $o(h)$. In the remaining integral, $\int_0^T(e-\mu)u\,\dd s=-hD/2+o(h)$ by the leading order. Finally $\epsilon=1+2b_0 h+O(h^2)$ and $\int_0^\infty v_0^2 Z(\tau_0)\,\dd t=\mathcal I[Z]/2$ with $\tau_0=2\arctan(t/2)$. In order, these terms give}
+{在 $2 B_u$ 的 $G$ 项中交换积分次序。历史时刻 $s$ 的权重为 $u(t)C_{a_h}(ht)$ 在 $[s,s+h]\cap[0,T]$ 上的积分除以完整宽度 $h$。所以初始区间 $[-h,0]$ 的贡献为 $h b_0/2+o(h)$。对于完整窗口，由于导数为 $O(h)$，将平均值替换为 $u(s)C_{a_h}(hs)$ 的误差为 $O(h^2)$。由 $v^2$ 的二阶矩可积，再将类余弦因子换成一也只产生 $O(h^2)$ 误差。末窗口贡献为 $o(h)$。在剩余积分中，由主阶结果有 $\int_0^T(e-\mu)u\,\dd s=-hD/2+o(h)$。最后，$\epsilon=1+2b_0h+O(h^2)$，取 $\tau_0=2\arctan(t/2)$ 有 $\int_0^\infty v_0^2 Z(\tau_0)\,\dd t=\mathcal I[Z]/2$。合并各项得}
+\begin{align}
+ 2B_u &=-\frac D2+h\left[\gamma I_1+\frac{b_0}2+
+          \frac{\kappa_0D}2-\frac{\mathcal I[Z]}2-b_0m_{\rm p}\right]+o(h),
+        \nonumber\\
+ -4A_u B_u &= D+h\left[\frac{5}{6\pi}+\mathcal I[Z]\right]+o(h).
+ \label{eq:correction}
+\end{align}
+
+\subsection{\Bi{Continuation through the first reception}{首次接收过程的延拓}}\label{app:receipt}
+\Bi{In the arrival coordinate of eq.~\eqref{eq:labels}, $A=hq_h'$ and eq.~\eqref{eq:energy} becomes}
+{在式~\eqref{eq:labels} 的到达坐标中，$A=hq_h'$，式~\eqref{eq:energy} 变为}
+\begin{equation}
+ \frac{e}{h^2}=-q_hq_h''+\frac{(q_h')^2}{2}-\frac{h^2 q_h^2}{2}.
+ \label{eq:rateE}
+\end{equation}
+\Bi{Primes in this subsection denote derivatives in $y$ for functions of $y$. Put $D_h^*=-4A_uB_u$ and $\bar\zeta_h=\zeta_h/(1+\kappa h)$. At $T$ we have $C_{a_h}/S_{a_h}=-B_u/A_u$. Using $C_{a_h}^2-a_hS_{a_h}^2=1$, $q_h(0)=1/[h w(T)]^2$, $q_h'(0)=-2 w'(T)/[h w(T)]$ and the Wronskian gives}
+{本小节中 $y$ 的函数一律对 $y$ 求导。记 $D_h^*=-4A_uB_u$、$\bar\zeta_h=\zeta_h/(1+\kappa h)$。在 $T$ 处有 $C_{a_h}/S_{a_h}=-B_u/A_u$。利用 $C_{a_h}^2-a_hS_{a_h}^2=1$、$q_h(0)=1/[h w(T)]^2$、$q_h'(0)=-2w'(T)/[h w(T)]$ 及 Wronski 行列式，得到}
+\begin{align}
+ q_h(0)&=\frac{(D_h^*)^2/4-A_u^4\bar\zeta_h}{A_u^2},\qquad
+ q'_h(0)=-\frac{D_h^*}{2A_u^2}+O(h^2),\nonumber\\
+ q_h''(0)&=\frac{1}{2A_u^2}+O(h^2).
+ \label{eq:frontjet}
+\end{align}
+\Bi{For the last identity use $e(T)/h^2=\bar\zeta_h/2+O(h^3)$ from eq.~\eqref{eq:Gbound} and the positive limiting value of $q_h(0)$. The exact first equality follows from $A_uB_w-B_uA_w=1/2$.}
+{最后一式用到了式~\eqref{eq:Gbound} 给出的 $e(T)/h^2=\bar\zeta_h/2+O(h^3)$ 与 $q_h(0)$ 的正极限。首个等号由 $A_uB_w-B_uA_w=1/2$ 精确给出。}
+
+\Bi{Let $E_{\rm o}(y)$ be the energy removed by both receivers. The label relation gives $\dd t/\dd s=v(s)/v(t)$. A ray's energy is redshifted by $v(t)/v(s)$, so}
+{令 $E_{\rm o}(y)$ 为两端实际移出的总能量。由标签关系有 $\dd t/\dd s=v(s)/v(t)$。单条光线的能量乘以红移因子 $v(t)/v(s)$，故}
+\begin{equation}
+ E_{\rm o}'(y)=h^2 L_h(y)q_h(y),\qquad
+ L_h(y)=\frac{\epsilon\eta f_{\rm p}(s/h)}{v(s)^2}
+       =\eta(1+2b_0h)f_{\rm p}(y)+O(h^2).
+ \label{eq:remove}
+\end{equation}
+\Bi{We used $s/h=y+O(h^2)$ on the injection interval. The outgoing flux is now $o=\kappa e-g_1(y)v^2$, where $g_1=[\kappa e(s)-o(s-h)]/v(s)^2$ is bounded by the early history. Before the front use $g_1=\gamma-z_h(\tau)$. Set $M_h=(h^2\zeta_h-E_{\rm o})/[2(1+\kappa h)]$ and $G=e-M_h$, taking $E_{\rm o}=0$ on the short prehistory. Equation~\eqref{eq:inventory} gives}
+{这里使用了注入期间的 $s/h=y+O(h^2)$。现在流出通量为 $o=\kappa e-g_1(y)v^2$，其中 $g_1=[\kappa e(s)-o(s-h)]/v(s)^2$ 由早期历史保证有界。前沿以前取 $g_1=\gamma-z_h(\tau)$。令 $M_h=(h^2\zeta_h-E_{\rm o})/[2(1+\kappa h)]$、$G=e-M_h$，在前沿之前的短历史上取 $E_{\rm o}=0$。式~\eqref{eq:inventory} 给出}
+\begin{equation}
+ G(t)=\int_{t-h}^{t}\big[g_1 v^2-\kappa G
+               +\kappa\{M_h(t)-M_h(s')\}\big]\,\dd s',
+ \label{eq:Greception}
+\end{equation}
+\Bi{with $g_1,v,G$ evaluated at $s'$. Temporarily bound $|q_h|+|q_h'|$ by a fixed constant on the reachable interval. Since $|\dd M_h/\dd t|\leq C v^2/h$ and the rates are comparable within a delay, the same supremum argument as for eq.~\eqref{eq:Gbound} yields $|G|\leq C h v^2$. Write $g_2=G/h^2$. Differentiating eq.~\eqref{eq:rateE} gives}
+{其中 $g_1,v,G$ 均在 $s'$ 处求值。暂时在可达区间将 $|q_h|+|q_h'|$ 限制在固定常数内。因 $|\dd M_h/\dd t|\leq C v^2/h$ 且一段时延内钟速可比，沿用式~\eqref{eq:Gbound} 的上确界论证得到 $|G|\leq C h v^2$。写 $g_2=G/h^2$，对式~\eqref{eq:rateE} 求导得}
+\begin{align}
+ q_h'''+h^2q_h'&=\frac{L_h}{2(1+\kappa h)}-\frac{g_2'}{q_h},\qquad
+ |g_2|\leq C h^3 q_h^2,\nonumber\\
+ \int_0^y\frac{g_2'}{q_h}\,\dd v
+ &=\left[\frac{g_2}{q_h}\right]_0^y+
+      \int_0^y\frac{g_2 q_h'}{q_h^2}\,\dd v=O(h^3).
+ \label{eq:stiff}
+\end{align}
+\Bi{The second line avoids assuming a uniform positive lower bound on $q_h$. One may integrate across the finitely many changes of the emission history since the inventory is continuous. Integrate twice more and use eqs.~\eqref{eq:frontjet} and~\eqref{eq:remove}. The three coefficients simplify to}
+{第二行使证明无须假定 $q_h$ 有一致的严格正下界。存量连续，故可跨越发射历史中有限个分段点作积分。再积分两次，结合式~\eqref{eq:frontjet} 和~\eqref{eq:remove}，得到三个简化系数}
+\begin{align}
+ A_u^{-2}&=1+2h/\pi+o(h),\qquad
+ \frac{\epsilon}{1+\kappa h}=1+2h/\pi+O(h^2),\nonumber\\
+ A_u^4\bar\zeta_h&=(1-14h/(3\pi))\zeta_h+o(h).
+ \label{eq:coeff}
+\end{align}
+\Bi{Together with eq.~\eqref{eq:correction} this proves eq.~\eqref{eq:subleading}. Choose the temporary bound larger than $\sup(|q|+|q'|)+2$. The uniform error then precludes a first loss of the bound. This closes the continuation argument.}
+{再代入式~\eqref{eq:correction} 即得式~\eqref{eq:subleading}。暂定上界选得大于 $\sup(|q|+|q'|)+2$，则一致误差估计排除了首次达到此上界的可能，延拓论证完成。}

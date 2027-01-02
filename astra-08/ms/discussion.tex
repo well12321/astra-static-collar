@@ -1,0 +1,28 @@
+\section{\Bi{Discussion}{讨论}}\label{sec:discussion}
+
+\Bi{The sign of the static binding energy does not determine the sign or duration of a time-dependent response. Three different questions arose in this calculation. Does the reduced linear system admit an exponentially growing mode? Can a retained probe cause the measured time shift to grow? Does the whole of a near-critical pulse reach the far mouth? Theorems~\ref{th:spectral} and~\ref{th:residence} address the first two questions. Theorem~\ref{th:packet} and corollary~\ref{cor:critical} address the third under different assumptions. The separation is important because an affirmative answer to the second question is compatible with a negative answer to the first.}
+{静态束缚能的符号不足以决定动态响应的符号与持续时间。本文分别检验了三个问题。约化线性系统中是否存在指数增长模？滞留探针能否使可测的时间偏移持续增大？接近临界的脉冲能否整段抵达对端？定理~\ref{th:spectral}、\ref{th:residence} 回答前两个问题。定理~\ref{th:packet} 与推论~\ref{cor:critical} 在另一组假设下回答第三个问题。值得注意的是，即使第一个问题的答案为否，第二个问题的答案仍然可以为是。}
+
+\Bi{The odd impulse calculation identifies two independent requirements for linear growth. A point mass must survive at the clock frequency and the returning probe must leave a nonzero resonant moment. The continuous dipole in theorem~\ref{th:dipole} has positive channel density at that frequency and a bounded response. Theorem~\ref{th:zeros} shows why continuity of the path distribution alone cannot guarantee this conclusion. In the matched fluctuation calculation certain moments instead cancel in the source. Neither mechanism establishes attraction to equilibrium. A finite spectrum can retain oscillations and a bounded second moment permits individual large excursions.}
+{奇宇称冲击的计算表明，线性增长需要两个独立条件。谱在时钟频率处必须保留点质量，探针返回后还必须留下非零共振矩。定理~\ref{th:dipole} 的连续磁偶极算例在该频率处的通道谱密度严格为正，响应有界。定理~\ref{th:zeros} 说明，仅有路径分布的连续性不足以保证这一结论。对匹配初态的涨落计算，抵消发生在源的特定矩中。两种情形都没有证明系统会被吸引回平衡态。有限谱可保留振荡，有界二阶矩也允许个别较大偏离。}
+
+\Bi{The short-delay packet illustrates a separate effect. Near the minimum of the arrival rate, a small change in the net energy controls an extended waiting time. The correction in eq.~\eqref{eq:subleading} decides a class of marginal cases and exposes a potential ambiguity in comparing preparations. Charging the cost to the packet or adding it to the initial energy gives different leading answers. Our calculation assumes smooth mean flux, exact end symmetry and an imposed receiver. A few independently scattered quanta need not follow this evolution.}
+{短时延脉冲展示了另一种效应。在到达钟速最小的位置附近，净能量的细微变化会显著影响等待时间。式~\eqref{eq:subleading} 的修正判定了一类临界情况，也揭示了比较制备方案时的预算歧义。由探针承担制备代价或将其加到初始能量上，会给出不同的主阶结果。该计算假定平均通量光滑、两端严格对称、接收律预先给定。少数独立散射的量子未必服从这一演化。}
+
+\Bi{A decisive next calculation would keep a single magnetic background and replace the prescribed channels by a causal scattering map. In four dimensions the renormalized stress and electric current must both respond. With tensor indices and source factors suppressed, the independent objects for operators $A,B\in\{T_{\mu\nu},j^\mu\}$ include}
+{下一项可检验的计算是固定同一磁性背景，用因果散射映射替代给定通道。四维情况下，重整化应力和电流必须同时响应。略去张量指标和源的归一化因子，对算符 $A,B\in\{T_{\mu\nu},j^\mu\}$，需要分别计算的对象包括}
+\begin{align}
+ G^R_{AB}(x,x')&=-\ii\Theta(t-t')\langle[A(x),B(x')]\rangle
+                         +G^{\rm local}_{AB}(x,x'),\nonumber\\
+ N_{AB}(x,x')&=\tfrac12\langle\{\delta A(x),\delta B(x')\}\rangle .
+ \label{eq:kubo}
+\end{align}
+\Bi{Contact terms and the initial state must be specified consistently with the gauge and gravitational Ward identities~\cite{Anderson:2002fk,Martin:1999ih}. A direct test would first measure the odd spectral density and the probe survival function on that same background, then check whether the causal response still has the factorization~\eqref{eq:factor}. Loss of directed conformal propagation or a new pole would invalidate the corresponding bound. In particular the present calculation does not include the photon field's own vacuum stress.}
+{接触项与初始态应同规范及引力 Ward 恒等式相容~\cite{Anderson:2002fk,Martin:1999ih}。一种直接检验是在同一背景先求奇宇称谱密度和探针留存函数，再检验因果响应是否仍具有式~\eqref{eq:factor} 的分解。沿指定路径的共形传播若被破坏，或有新极点出现，相应上界就需要重审。特别是，本计算未计入光子场自身的真空应力。}
+
+\Bi{The background uses negative Casimir energy. Positivity of the auxiliary spectral measures does not imply positivity of the renormalized local energy or establish absence of ghosts in a larger theory. We have neither constructed an exactly flat exterior satisfying the full Einstein--Maxwell equations nor established compatibility with four-dimensional quantum energy bounds, macroscopic size or safe tidal loads. No conclusion about human passage follows.}
+{这里的背景使用负卡西米尔能。辅助谱测度为正，不能推出重整化局域能量为正，也不能据此排除更大理论中的幽灵自由度。本文尚未构造满足完整 Einstein--Maxwell 方程且外区严格平坦的解，也未证明四维量子能量限制、宏观尺度和安全潮汐载荷能够同时满足。由此还无法判断人体能否安全穿越。}
+
+\section*{\Bi{Research status and materials}{研究状态与资料}}
+\Bi{This AI-assisted research manuscript has not been peer reviewed. It contains conditional derivations and reproducible model calculations. No claim of priority is made. Appendix~\ref{app:checks} describes the tests and the companion code.}
+{本稿为人工智能辅助完成的理论研究手稿，未经同行评议。正文给出条件性推导及可复算的模型计算，不主张学术优先权。检验方法与配套代码见附录~\ref{app:checks}。}

@@ -1,0 +1,112 @@
+\section{\Bi{Fluctuations of the initial vacuum stress}{初始真空应力的涨落}}\label{sec:noise}
+
+\subsection{\Bi{Correlated input at the two ends}{两端相关的输入}}
+
+\Bi{The preceding kernel describes a change of the mean stress caused by the moving clocks. An independent question is what fluctuations already present on an initial slice do to the clocks. We linearize in both the initial stress and the clock perturbation, omitting their products. We compute an induced, symmetrized second moment. We neither postulate Gaussian field statistics nor construct the joint quantum ground state of matter and gravity.}
+{前面的核描述时钟变化引起的平均应力响应。另一个问题是初始截面上已经存在的应力涨落如何作用于时钟。我们对初始应力与时钟扰动同时作线性化，略去两者的乘积，计算诱导的对称二阶矩。这里没有预设场涨落服从高斯分布，也没有构造物质和引力的联合量子基态。}
+
+\Bi{Put $\lambda=L/C$. On a static circuit let $z_{ji}$ denote the centered stress in the chirality leaving end $j$. The cylinder modes in the vacuum normalization of ref.~\cite{Fewster:2018srj} obey}
+{令 $\lambda=L/C$。静态回路中，$z_{ji}$ 表示从 $j$ 端流出的手征应力减去其均值。取文献~\cite{Fewster:2018srj} 的真空规范，圆柱模满足}
+\begin{align}
+ z_{ji}(t)-b_i
+   &=\frac{\lambda k_i^2}{2\pi}
+       \left(\sum_{n\in\mathbb Z} L_n^{ji}\ee^{-\ii n k_i t}
+                  -\frac{c_i}{24}\right),\nonumber\\
+ \langle L_n L_{-m}\rangle&=\delta_{nm}\frac{c_i}{12}n(n^2-1),
+ \qquad n,m\geq1 . \label{eq:vir}
+\end{align}
+\Bi{The second equality follows from the Virasoro commutator and $L_n|0\rangle=0$ for $n\geq-1$. The mean on the right of the first line is $-b_i$. Multiply each initial mode by $\exp(-a^2 d^2/2)$ for a fixed dimensionless resolution $d>0$. This is a smoothing of initial data only. It does not modify the causal operator.}
+{第二式来自 Virasoro 对易关系及 $n\geq-1$ 时的 $L_n|0\rangle=0$。首行右侧的均值为 $-b_i$。对每个初始模乘以 $\exp(-a^2d^2/2)$，其中无量纲分辨宽度 $d>0$ 固定。平滑仅作用于初始数据，因果算子保持不变。}
+
+\Bi{Each field returns to the other end. The freely transported stress adds the following source to the energy equation for $t\geq0$,}
+{每个场会沿路径抵达对端。自由输运的应力在 $t\geq0$ 时给能量方程增加源项}
+\begin{equation}
+ \xi_\sigma(t)=\sum_i[\sigma z_{\sigma i}(t-r_i)-z_{\sigma i}(t)]
+ =\sum_{i,n\geq2}[B^\sigma_{in}\cos(at)+C^\sigma_{in}\sin(at)] .
+ \label{eq:xiS}
+\end{equation}
+\Bi{In this equation $z$ denotes the smoothed periodic initial field, extended to all times. The superscript distinguishes the cosine amplitudes from the weights $B_{in}$. Independent sectors and the orthonormal parity transform give diagonal symmetrized covariance of the quadratures, with equal cosine and sine variances}
+{此处 $z$ 为已平滑并作周期延拓的初始场。上标用于区分余弦振幅和权重 $B_{in}$。独立扇区和正交宇称变换使正余弦振幅的对称协方差矩阵为对角阵，两者的方差相等，均为}
+\begin{align}
+ W_{\sigma in}&=2(1-\sigma\cos\pi a)
+       \left(\frac{\lambda k_i^2}{2\pi}\right)^2
+         \frac{c_i}{12}n(n^2-1)\,\ee^{-a^2d^2},\nonumber\\
+ W_{+in}&=\frac{\lambda}{2}a^3 B_{in}\ee^{-a^2d^2},\qquad
+ W_{-in}=\frac{\lambda}{2}a(u-1)^2 P_{in}\ee^{-a^2d^2}.
+ \label{eq:W}
+\end{align}
+\Bi{Indeed the two appearances of one field combine before squaring. Their phase difference obeys $ar_i=2\pi n-\pi a$. For $r_i=0$ the even source of that path vanishes, while the odd source survives. Independent white noises at the two ends would give an incorrect result.}
+{同一场的两次贡献先按相位相加，再取平方。它们的相位满足 $ar_i=2\pi n-\pi a$。当 $r_i=0$ 时，该路径的偶宇称源为零，奇宇称源仍存在。若给两个端点分别加入独立白噪声，就无法得到这个结果。}
+
+\subsection{\Bi{Charge matching at a fixed initial geometry}{固定初始几何下的荷匹配}}
+
+\Bi{At the initial cut take $\delta\tau_j=\delta v_j=\delta A_j=0$ and allow $\delta e_j$ to vary. To see the remaining constraints, let $f=1,\cos\tau,\sin\tau$ be the three infinitesimal projective generators on the left. The right generator is $f(\tau-\pi)$. For the function assigned to each end, differentiating the expression below and using $f'''+f'=0$ gives}
+{在初始截面取 $\delta\tau_j=\delta v_j=\delta A_j=0$，允许 $\delta e_j$ 变化。为确定剩余约束，在左端取三个无穷小射影生成元 $f=1,\cos\tau,\sin\tau$，右端取 $f(\tau-\pi)$。对各端相应的函数，将下式求导并用 $f'''+f'=0$，得到}
+\begin{equation}
+ \mathcal Q_j[f]=\left(\frac{A_j'}{v_j}+v_j\right)f-A_j f'+v_j f'',
+ \qquad
+ \frac{\dd\mathcal Q_j}{\dd t}=-\frac{e'_j}{v_j}f .
+ \label{eq:charge}
+\end{equation}
+\Bi{Here derivatives of $f$ use its global time argument. The three total charges of the throat, including matter, vanish in the constrained JT description~\cite{Maldacena:2018lmt,Mondal:2025tht}. We impose this balance on the fixed cut in the absence of an additional probe. At first order $\delta\mathcal Q_j=-\delta e_j f(0)$. A chiral segment that will leave end $j$ at time $u\in[0,\pi]$ contributes $f_j(u)z_{ji}(u)\,\dd u$. This follows by transporting its null charge along the static ray. We obtain}
+{这里 $f$ 的导数对全局时间自变量取。受约束的 JT 描述要求喉部含物质在内的三个总荷为零~\cite{Maldacena:2018lmt,Mondal:2025tht}。在没有额外探针时，我们在上述固定截面施加这个平衡条件。线性阶有 $\delta\mathcal Q_j=-\delta e_j f(0)$。将在 $u\in[0,\pi]$ 时从端点 $j$ 离开的手征场微段贡献 $f_j(u)z_{ji}(u)\,\dd u$，这是沿静态光线输运零质量荷的结果。于是}
+\begin{align}
+ E_{+,0}&=\sum_i\int_0^\pi z_{+i}(u)\,\dd u
+       =-\sum_{i,n\geq2} C^+_{in}/a,\nonumber\\
+ E_{-,0}&=P_c=\sum_i\int_0^\pi\cos u\,z_{-i}(u)\,\dd u=-\sum a c_{in}^-,\nonumber\\
+ 0&=P_s=\sum_i\int_0^\pi\sin u\,z_{-i}(u)\,\dd u=\sum b_{in}^- .
+ \label{eq:moments}
+\end{align}
+\Bi{Here $b^-_{in}=B^-_{in}/(u_{in}-1)$ and $c^-_{in}=C^-_{in}/(u_{in}-1)$. The identities follow by integrating the trigonometric modes in eq.~\eqref{eq:xiS}. At $a=1$ use the continuous amplitude limits. If the initial field is $X\cos t+Y\sin t$, then $b^-=\pi Y/2$, $c^-=-\pi X/2$. The net source is zero for that harmonic but the initial moments need not vanish.}
+{这里 $b^-_{in}=B^-_{in}/(u_{in}-1)$、$c^-_{in}=C^-_{in}/(u_{in}-1)$。将式~\eqref{eq:xiS} 中各三角模积分即得上述关系。在 $a=1$ 处按振幅的连续极限取值。若初始场为 $X\cos t+Y\sin t$，则 $b^-=\pi Y/2$、$c^-=-\pi X/2$。该谐波的净源为零，其初始矩仍可能非零。}
+
+\subsection{\Bi{Uniform bounds and their scope}{一致上界与适用范围}}
+
+\Bi{We use the free symmetrized covariance in eq.~\eqref{eq:W} as an upper bound on the covariance of the incoming quadratures, in the sense of positive quadratic forms. At $a=1$ the bound is imposed on the continued quadratures $b^-,c^-$, of variance $\lambda aP_{in}\ee^{-a^2d^2}/2$. A concrete test first standardizes all free classical quadratures and then projects orthogonally away from the one direction giving $P_s$. It sets the initial energies by eq.~\eqref{eq:moments}. This projection is a sufficient covariance prescription. It need not preserve quantum commutators or define a physical projected vacuum.}
+{我们将式~\eqref{eq:W} 的自由场对称协方差作为入射振幅协方差的二次型上界。在 $a=1$ 处，对连续延拓的 $b^-,c^-$ 使用方差上界 $\lambda aP_{in}\ee^{-a^2d^2}/2$。一种具体检验是在经典二阶矩表示中先将自由振幅标准化，再正交投影掉产生 $P_s$ 的一个方向，最后按式~\eqref{eq:moments} 设置初始能量。这只是协方差的一种充分构造。该投影未必保持量子对易关系，也未必定义物理的投影真空。}
+
+\begin{theorem}[\Bi{Smoothed initial data}{平滑初始数据}]\label{th:noise}
+\Bi{Assume the preceding covariance bound, the charge conditions~\eqref{eq:moments}, no external source and fixed $d>0$. Let $\rms{\,\cdot\,}$ denote root mean square and define}
+{在上述协方差上界、初始荷条件~\eqref{eq:moments}、无外源且 $d>0$ 固定时，令 $\rms{\,\cdot\,}$ 表示均方根，定义}
+\begin{equation}
+ M_j^2=\frac{\lambda}{2}\sup_{a>0}a^j\ee^{-a^2d^2}
+      =\frac{\lambda}{2}\left(\frac{j}{2\ee d^2}\right)^{j/2},
+ \qquad L_\sigma=\sqrt{M_3^2+\rms{E_{\sigma,0}}^2}.
+ \label{eq:norms}
+\end{equation}
+\Bi{Uniformly in observation time and including the tuned case,}
+{对所有观察时间一致成立的估计如下，也包括精确共振情形，}
+\begin{align}
+ \rms{E_+(t)}&\leq L_++M_1/\sqrt{D_0},&
+ \rms{T_+(t)}&\leq\pi M_1/\sqrt{D_0},\nonumber\\
+ \rms{E_-(t)}&\leq L_-,&
+ \rms{T_-(t)}&\leq\pi L_-+2M_1 .
+ \label{eq:noisebounds}
+\end{align}
+\end{theorem}
+
+\Bi{Appendix~\ref{app:noise} proves the theorem by a conservative realization of the two spectral measures. It also identifies the term that an arbitrary uncompensated odd input would leave in $\widehat E_-$. In particular an unrestricted draw of free stress with the boundary data fixed to zero can excite the resonance of section~\ref{sec:residence}. This alone is insufficient evidence for an instability of a constrained vacuum state. The estimates diverge as the smoothing is removed and are bounds on second moments, not on every realization.}
+{附录~\ref{app:noise} 通过两个谱测度的守恒演化表示证明该定理，并分离任意未补偿奇宇称输入在 $\widehat E_-$ 中留下的项。特别是，把全部边界初始扰动设为零，再任意抽取自由应力，可能激发第~\ref{sec:residence}~节的共振。仅凭这种检验不足以认定受约束真空态失稳。去掉平滑时估计会发散，且二阶矩上界不能限制每一次具体实现。}
+
+\Bi{Table~\ref{tab:noise} tests the finite sums in two ways. One method propagates the raw forcing with the clock and the variation of the arrival event. The other evolves the auxiliary variables of appendix~\ref{app:noise} and integrates only over the last crossing. Both use the same spectral cutoff in the operator and in the forcing.}
+{表~\ref{tab:noise} 用两种方法检验有限和。一种直接联立原始受迫方程、时钟及到达事件变分，另一种演化附录~\ref{app:noise} 的辅助变量，仅对最近一次穿越作积分。两种算法都对响应算子和驱动使用相同的模态截断。}
+
+\begin{table}[t]
+\centering
+\begin{tabular}{@{}crrrrr@{}}
+\toprule
+$\sigma$ & $n_{\max}$ & $\sqrt c\,\rms{E_\sigma}$ &
+ $\sqrt c\,\rms{T_\sigma}$ & \Bi{Energy bound}{能量上界} & \Bi{Time bound}{时间上界} \\
+\midrule
+$+$ & 12 & 12.61984 & 4.78415 & 38.93603 & 16.94583 \\
+$+$ & 24 & 12.38854 & 4.74649 & 39.04314 & 16.94583 \\
+$+$ & 48 & 12.17627 & 4.71481 & 39.04325 & 16.94583 \\
+$-$ & 12 & 10.48661 & 3.02895 & 33.02320 & 119.63951 \\
+$-$ & 24 & 10.45506 & 2.97577 & 33.13436 & 119.98874 \\
+$-$ & 48 & 10.31522 & 2.94880 & 33.13457 & 119.98939 \\
+\bottomrule
+\end{tabular}
+\caption{\Bi{Induced rms test at $t=20$ in the tuned mixture~\eqref{eq:tuning} for $d=0.25$. The bounds include the same $\sqrt c$ factor and the initial variance at the indicated cutoff. Projection removes the sine moment only in the odd sector. Values depend on the cutoff.}
+{对式~\eqref{eq:tuning} 的共振混合取 $d=0.25$，在 $t=20$ 检验诱导均方根。上界也乘以 $\sqrt c$，使用所示截断下的初始方差。只在奇宇称扇区投影掉正弦矩。表中数值依赖截断。}}
+\label{tab:noise}
+\end{table}

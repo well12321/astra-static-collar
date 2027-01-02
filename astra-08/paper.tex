@@ -1,0 +1,87 @@
+% Astra 08. The two editions share all equations, cross-references and data.
+\ifdefined\AstraZH
+  \long\def\Bi#1#2{#2}
+  \usepackage{xeCJK}
+  \IfFontExistsTF{SimSun}{
+    \setCJKmainfont{SimSun}[BoldFont=SimHei,ItalicFont=KaiTi]
+    \setCJKsansfont{SimHei}[BoldFont=SimHei]
+    \setCJKmonofont{SimSun}
+  }{
+    \setCJKmainfont{FandolSong-Regular.otf}[BoldFont=FandolSong-Bold.otf,ItalicFont=FandolKai-Regular.otf]
+    \setCJKsansfont{FandolHei-Regular.otf}[BoldFont=FandolHei-Bold.otf]
+    \setCJKmonofont{FandolFang-Regular.otf}
+  }
+\else
+  \long\def\Bi#1#2{#1}
+\fi
+\usepackage{jheppub}
+\usepackage{booktabs,amsthm,etoolbox}
+\makeatletter
+% This is a research draft. No submission, institution or researcher ID is implied.
+\def\@fpheader{\Bi{Research manuscript / Not peer reviewed}{\normalfont 研究手稿\quad 未经同行评议}}
+\makeatother
+\ifdefined\AstraZH
+  \renewcommand{\contentsname}{目录}
+  \renewcommand{\refname}{参考文献}
+  \renewcommand{\figurename}{图}
+  \renewcommand{\tablename}{表}
+  \renewcommand{\proofname}{证明}
+  \patchcmd{\maketitle}{\textsc{Abstract:}}{\textbf{摘要}}{}{\errmessage{abstract label}}
+  \patchcmd{\maketitle}{\textsc{Keywords:}}{\textbf{关键词}}{}{\errmessage{keyword label}}
+\fi
+\theoremstyle{definition}
+\newtheorem{theorem}{\Bi{Theorem}{定理}}
+\newtheorem{proposition}{\Bi{Proposition}{命题}}
+\newtheorem{lemma}{\Bi{Lemma}{引理}}
+\newtheorem{corollary}{\Bi{Corollary}{推论}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\ii}{\mathrm{i}}
+\newcommand{\ee}{\mathrm{e}}
+\newcommand{\RHP}{\operatorname{Re}s>0}
+\newcommand{\PV}{\operatorname{PV}}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\mrm}[1]{\mathrm{#1}}
+\newcommand{\rms}[1]{\left\lVert #1\right\rVert_2}
+\newcommand{\abs}[1]{\left\lvert #1\right\rvert}
+\newcommand{\bT}{\mathcal T}
+\newcommand{\tot}{\mathrm{tot}}
+\newcommand{\tarr}{t_{\mrm{arr}}}
+\newcommand{\tem}{t_{\mrm{em}}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\ps}{\mathsf P}
+\newcommand{\msTitle}{\Bi{Causal vacuum feedback and transit-time resonances in a two-boundary wormhole model}{双边界虫洞模型中的因果真空反馈与通行时间共振}}
+\hypersetup{pdftitle={\msTitle},pdfauthor={Anonymous},pdfsubject={Astra 08 / Semiclassical gravity},pdfkeywords={JT gravity, vacuum response, traversable wormholes, transit time},bookmarksnumbered=true}
+\preprint{Astra 08}
+\title{\msTitle}
+\author{\Bi{Anonymous}{匿名稿}}
+\abstract{\Bi{%
+We study the response of a two-boundary Jackiw--Teitelboim throat coupled to transparent conformal channels with finite exterior propagation times. We keep the causal history of the vacuum stress and measure the arrival time of a test ray at fixed emission time. For every positive mixture of delays admitting the stated equilibrium, two positive spectral measures exclude exponentially growing poles of the reduced response. An odd resonance can nevertheless make the first variations of both boundary energy and transit time grow linearly. Its coefficient is fixed by a spectral atom and the integrated fraction of probe energy still in the throat. We construct a two-path example and show that complete removal at first reception cancels the growth. The continuous flat dipole distribution gives a bounded impulse response. For a specified discretization the tuned resonant mass scales inversely with the number of paths. Other continuous delay laws can yield unbounded sublinear growth without a spectral atom. We classify such growth for power-law zeros of the channel density. We also bound smoothed stress fluctuations with matched initial charges and derive a critical pulse delay proportional to the exterior delay raised to the power $-3/2$ in a symmetric short-delay limit. These results concern a reduced semiclassical model. They leave four-dimensional dynamical stability open.%
+}{%
+本文研究双边界 Jackiw--Teitelboim 引力喉部与透明共形通道的耦合。保留真空应力沿外段传播的全部历史，以固定发射时刻的测试光线到达时间为观测量。对允许所设静态平衡的任意正权重时延分布，我们构造两个正谱测度，排除约化响应中指数增长的极点。尽管如此，奇宇称共振仍能使边界能量和通行时间的一阶变分线性增长。其系数由共振点的谱权重和探针能量留存比例的时间积分决定。我们构造了双路径算例，并证明在首次接收时移出全部能量可消去增长项。平直外区的连续磁偶极路径分布给出有界冲击响应。对指定的离散近似，精确共振权重随路径数的倒数衰减。其他连续时延分布即使没有谱点质量，也能导致无界的次线性增长。我们对通道谱密度具有幂律零点的情形给出分类。我们还在初始荷匹配的条件下建立平滑应力涨落的均方界，并在对称短时延极限中推导出临界脉冲尾部等待时间与外段时延的 $-3/2$ 次幂成正比。这些结论限于约化半经典模型，四维动力学稳定性仍有待检验。%
+}}
+\keywords{\Bi{Two-dimensional gravity, Semiclassical gravity, Traversable wormholes, Vacuum stress, Time delays}{二维引力，半经典引力，可穿越虫洞，真空应力，时延响应}}
+\begin{document}
+\maketitle
+\input{ms/introduction}
+\input{ms/model}
+\input{ms/spectrum}
+\input{ms/retention}
+\input{ms/geometry}
+\input{ms/zeros}
+\input{ms/noise}
+\input{ms/packet}
+\input{ms/discussion}
+\appendix
+\input{ms/partial}
+\input{ms/dipole}
+\input{ms/mesh}
+\input{ms/fluctuations}
+\input{ms/nonlinear}
+\input{ms/variation}
+\input{ms/zeroproof}
+\input{ms/checks}
+\bibliographystyle{JHEP}
+\bibliography{references}
+\end{document}

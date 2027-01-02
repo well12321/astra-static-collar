@@ -1,0 +1,73 @@
+\section{\Bi{Conservative realization of the noise bound}{涨落上界的守恒演化证明}}\label{app:noise}
+
+\Bi{For $F_\sigma$ in eq.~\eqref{eq:st} put $\mathcal Y_\sigma=F_\sigma(s^2)/s$. In a common finite truncation the representation reads}
+{对式~\eqref{eq:st} 中的 $F_\sigma$ 取 $\mathcal Y_\sigma=F_\sigma(s^2)/s$。采用同一有限截断，可写成}
+\begin{equation}
+ \mathcal Y=s+\frac{g_0^2}{s}+\sum\frac{g_a^2s}{x+a^2},\qquad
+ (g_0^2,g_a^2)=
+ \begin{cases}
+ (D_0,B_{in}) & (\sigma=+1),\\
+ (0,a^2P_{in}) & (\sigma=-1).
+ \end{cases}
+ \label{eq:Y}
+\end{equation}
+\Bi{In this appendix each $a$ labels one pair $(i,n)$, so repeated frequencies are allowed. Omit zero weights. The real system}
+{本附录用 $a$ 标记一对 $(i,n)$，允许频率重复，权重为零的项略去。考虑实线性系统}
+\begin{equation}
+ X'=-g_0U_0-\sum g_a U_a,\qquad U_0'=g_0 X,\qquad
+ U_a'=g_aX-aV_a,\qquad V_a'=aU_a .
+ \label{eq:rotation}
+\end{equation}
+\Bi{has a skew-symmetric generator. With $U_0(0)=0$, $X(0)=X_0$, $U_a(0)=-B_a/g_a$, $V_a(0)=C_a/g_a$, its first coordinate obeys}
+{其生成矩阵反对称。给定 $U_0(0)=0$、$X(0)=X_0$、$U_a(0)=-B_a/g_a$ 和 $V_a(0)=C_a/g_a$，第一坐标满足}
+\begin{equation}
+ \widehat X=\frac{1}{\mathcal Y}
+       \left[X_0+\sum\frac{sB_a+aC_a}{x+a^2}\right].
+ \label{eq:aux}
+\end{equation}
+\Bi{Every row of the propagator has Euclidean norm one. If the covariance of the initial auxiliary coordinates is bounded above by $M_j^2$ times the identity, the rms of any coordinate is bounded by $\sqrt{\rms{X_0}^2+M_j^2}$. This follows by the triangle inequality on separating $X_0$ and then Cauchy--Schwarz on the two row lengths. Independence of $X_0$ is unnecessary. These auxiliary coordinates are a representation of the response, with no additional physical degrees of freedom.}
+{演化矩阵的每行欧氏范数为一。若初始辅助坐标的协方差在二次型意义下不超过 $M_j^2$ 乘以单位阵，则任意坐标的均方根不超过 $\sqrt{\rms{X_0}^2+M_j^2}$。证明只需分离 $X_0$ 后使用三角不等式，再对两段行向量的长度用 Cauchy--Schwarz 不等式，无须 $X_0$ 独立。辅助坐标表示同一响应，没有增加物理自由度。}
+
+\begin{proof}[\Bi{Proof of theorem~\ref{th:noise}}{定理~\ref{th:noise} 的证明}]
+\Bi{For even parity put $F_e=\sum(B^+-s C^+/a)/(x+a^2)$, suppressing mode indices. Then $E_{+,0}+\widehat\xi_+=s F_e$ by eq.~\eqref{eq:moments}. With $\widehat q=F_e/(s\mathcal Y_+)$, eq.~\eqref{eq:observe} implies}
+{对偶宇称取 $F_e=\sum(B^+-s C^+/a)/(x+a^2)$，略去模态下标。式~\eqref{eq:moments} 给出 $E_{+,0}+\widehat\xi_+=sF_e$。令 $\widehat q=F_e/(s\mathcal Y_+)$，由式~\eqref{eq:observe} 得}
+\begin{equation}
+ E_+=q''+q,\qquad T_+(t)=\int_{(t-\pi)_+}^{t} q(v)\,\dd v,\qquad
+ \widehat{q'}=\frac{F_e}{\mathcal Y_+},\qquad
+ \widehat{q''}=\frac{E_{+,0}+\widehat\xi_+}{\mathcal Y_+}.
+ \label{eq:epair}
+\end{equation}
+\Bi{The first realization, for $q'$, uses $X_0=0$ and $(B_a,C_a)=(-C^+/a,B^+/a)$. Equation~\eqref{eq:W} bounds the auxiliary covariance by $M_1^2$ and $q=U_0/\sqrt{D_0}$. The second uses $X_0=E_{+,0}$ and the original even quadratures, giving $M_3^2$. This proves the even bounds.}
+{第一组实现取 $X=q'$、$X_0=0$、$(B_a,C_a)=(-C^+/a,B^+/a)$，由式~\eqref{eq:W} 知辅助协方差上界为 $M_1^2$，且 $q=U_0/\sqrt{D_0}$。第二组使用 $X_0=E_{+,0}$ 和原来的偶宇称振幅，得到上界 $M_3^2$。由此得证偶宇称的两个估计。}
+
+\Bi{For odd parity let $F_o=\sum(s b^-+a c^-)/(x+a^2)$. Without imposing the two odd constraints yet, write $J=\xi_-$ with possible initial energy $E_{-,0}$. Simple algebra gives}
+{对奇宇称设 $F_o=\sum(s b^-+a c^-)/(x+a^2)$。先不施加两个奇宇称约束，取 $J=\xi_-$ 并保留初始能量 $E_{-,0}$。代数整理给出}
+\begin{align}
+ E_{-,0}+\widehat\xi_-&=E_{-,0}-P_c+sP_s-(x+1)F_o,\nonumber\\
+ \widehat E_- &=
+ \frac{P_c+\sum a^2(s b^-+a c^-)/(x+a^2)}{\mathcal Y_-}
+ +\frac{x(E_{-,0}-P_c)-sP_s}{(x+1)\mathcal Y_-}.
+ \label{eq:mismatch}
+\end{align}
+\Bi{The last term carries the unmatched moments. Even if $\nu_-$ has an atom at one, its contribution to this term vanishes under eq.~\eqref{eq:moments}. For the matched data put $r_E(t)=\int_0^t E_-(v)\,\dd v$. Then}
+{末项携带未匹配的初始矩。即使 $\nu_-$ 在 $u=1$ 处有点质量，只要满足式~\eqref{eq:moments}，这一项也会消失。对匹配初值，令 $r_E(t)=\int_0^t E_-(v)\,\dd v$，则}
+\begin{equation}
+ \widehat r_E=\frac{1}{\mathcal Y_-}
+        \sum\frac{a^2 b^- -s a c^-}{x+a^2}.
+ \label{eq:primitive}
+\end{equation}
+\Bi{For $E_-$ the transfer in eq.~\eqref{eq:aux} uses initial value $P_c$ and coefficients $(a^2 b^-,a^2 c^-)$. For $r_E$ they are $0$ and $(-a c^-,a b^-)$. The respective bounds on the auxiliary covariances are $M_3^2$ and $M_1^2$. The difference of powers follows from $g_a^2=a^2P_{in}$ and eq.~\eqref{eq:W}. For $t\geq\pi$ integrating the clock equation gives}
+{对 $E_-$，式~\eqref{eq:aux} 的初值为 $P_c$，系数为 $(a^2b^-,a^2c^-)$。对 $r_E$ 则为 $0$ 和 $(-a c^-,a b^-)$。辅助协方差上界分别为 $M_3^2$ 和 $M_1^2$。幂次的差别来自 $g_a^2=a^2P_{in}$ 和式~\eqref{eq:W}。当 $t\geq\pi$ 时，积分时钟方程得}
+\begin{equation}
+ T_-(t)=\int_{t-\pi}^t[1-\cos(t-v)]E_-(v)\,\dd v+2r_E(t-\pi).
+ \label{eq:recent}
+\end{equation}
+\Bi{For earlier times use the zero extension. The first kernel has norm $\pi$ on a crossing. This gives the stated bound.}
+{更早的时刻使用零延拓。首项积分核在一段穿越时间上的范数为 $\pi$，于是得到所述上界。}
+
+\Bi{To remove the cutoff, first form the bounded pieces on the right of eqs.~\eqref{eq:epair}, \eqref{eq:mismatch} and~\eqref{eq:primitive}, truncating their sums, including the corresponding initial energy sums. This avoids imposing a second, cutoff-dependent moment constraint on a fixed realization. The first-coordinate propagators converge uniformly on each compact time interval by the probability-measure argument of theorem~\ref{th:spectral}, followed by a compact-frequency cutoff in the cosine transform.}
+{去掉截断时，先取式~\eqref{eq:epair}、\eqref{eq:mismatch} 和~\eqref{eq:primitive} 右侧的有界部分，再连同相应初始能量的求和一并截断。这样无须在固定实现上再次施加随截断而变的矩约束。由定理~\ref{th:spectral} 的概率测度论证，再对余弦变换作紧频段截取，第一坐标传播核在每个紧时间区间上一致收敛。}
+
+\Bi{The variance sums for the odd bounded sources involve $\sum a^j P_{in}\ee^{-a^2d^2}$ with $j=1,3,5$ and converge by eq.~\eqref{eq:sumrule}. For the even sources use $\sum B_{in}/(1+a^2)<\infty$ and the boundedness of $(1+a^2)a^j\ee^{-a^2d^2}$ for $j=1,3$. These bounds give uniform mean-square convergence of the trigonometric sources and convergence of the initial energies. Convolution on each finite time interval passes to the limit, preserving the same uniform bounds. For a distribution of paths the sums are integrals in the corresponding covariance space. Approximating the frequency multipliers by simple functions on compact subintervals of $0<a<\infty$ gives the same finite rotations, with the squared couplings integrated over each cell. The preceding tail bounds justify removal of the compact cutoff.}
+{奇宇称有界源的方差和包含 $\sum a^j P_{in}\ee^{-a^2d^2}$，其中 $j=1,3,5$，由式~\eqref{eq:sumrule} 收敛。对偶宇称利用 $\sum B_{in}/(1+a^2)<\infty$ 及 $j=1,3$ 时 $(1+a^2)a^j\ee^{-a^2d^2}$ 有界。这些估计给出三角源的一致均方收敛和初始能量的收敛。每个有限时间区间上的卷积因此可以取极限，并保留相同的一致上界。对于连续路径，相应求和改为协方差空间中的积分。在 $0<a<\infty$ 的紧子区间上用简单函数逼近频率乘子，将各单元内的耦合平方积分后即可得到同样的有限维旋转。上述尾项估计保证可去掉紧区间截断。}
+\end{proof}

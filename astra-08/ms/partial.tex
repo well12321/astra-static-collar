@@ -1,0 +1,42 @@
+\section{\Bi{Subtractions and residues}{减除点与留数}}\label{app:partial}
+\subsection{\Bi{Positive weights}{非负谱权重}}
+\Bi{In $N_+/s$ each nonzero harmonic of eq.~\eqref{eq:green} contributes $A_{+in}(x+k_i^2)/(x+u)$. Subtracting its value at zero gives $B_{in}x/(x+u)$. The first harmonic has zero remainder. Since $\lim_{s\to0}H_{+i}(s)/s=\pi r_i/\ell_i$, the constant is $D_0$. For the odd case divide $N_-/s$ by $x+1$. Initially suppose $r_i$ avoids odd multiples of $\pi$. At $s=\ii$, $H_{-i}=0$, so the apparent pole at $x=-1$ has zero residue. The pole at $x=0$ comes from the zero harmonic. Subtracting the fractions gives}
+{对 $N_+/s$，式~\eqref{eq:green} 的每个非零谐波给出 $A_{+in}(x+k_i^2)/(x+u)$。减去其在零点的值，得到 $B_{in}x/(x+u)$。第一谐波的余项为零。由 $\lim_{s\to0}H_{+i}(s)/s=\pi r_i/\ell_i$，常数项为 $D_0$。对奇宇称，先把 $N_-/s$ 除以 $x+1$。暂设 $r_i$ 不等于 $\pi$ 的奇数倍。由于 $s=\ii$ 时 $H_{-i}=0$，$x=-1$ 处的表观极点留数为零。$x=0$ 的极点来自零次谐波。部分分式展开得}
+\begin{equation}
+ \frac{N_-(s)}{s(x+1)}=1+\frac{B_0}{x}
+     +\sum_{i,n\geq2}P_{in}\frac{u-1}{x+u},
+ \qquad B_0=\sum_i\frac{4\kappa_i k_i^2}{\ell_i}.
+ \label{eq:residues}
+\end{equation}
+\Bi{For a single path the limit $H_{-i}/[s(x+1)]\to-\pi/2$ at $s=\ii$ follows from $H'_{-i}(\ii)=\pi$. Equating its contribution on the two sides yields}
+{对单条路径，$H'_{-i}(\ii)=\pi$ 给出 $s\to\ii$ 时 $H_{-i}/[s(x+1)]\to-\pi/2$。令两侧该路径的贡献相等可得}
+\begin{equation}
+ \sum_{n\geq2} P_{in}=\frac{4\kappa_i k_i^2}{\ell_i}
+                            -\frac{\pi}{2}\kappa_i D_i .
+ \label{eq:sumrule}
+\end{equation}
+\Bi{Continue this identity in $r_i$ at fixed positive $x$ before evaluating any resonant frequency. On compact intervals of $r_i$, the tails of $\sum P_{in}$ are uniformly $O(\sum n^{-2})$ and the exceptional weights in eq.~\eqref{eq:weights} are removable. This argument avoids substituting the generic derivative of $H_{-i}$ at the exceptional lengths. Since $B_0=1+\sum P_{in}$ by eq.~\eqref{eq:balance}, combining $1/x+(u-1)/(x+u)$ gives $(x+1)u/[x(x+u)]$. This proves the factorization.}
+{延拓时先保持 $x>0$，对每条路径关于 $r_i$ 连续取极限，再处理共振频率。在 $r_i$ 的任意紧区间内，$\sum P_{in}$ 的尾项均可由常数乘以 $\sum n^{-2}$ 控制，式~\eqref{eq:weights} 的特殊权重可去奇。这样就避免了在特殊长度上直接套用 $H_{-i}$ 的一般导数值。由式~\eqref{eq:balance} 得 $B_0=1+\sum P_{in}$，再将 $1/x+(u-1)/(x+u)$ 合为 $(x+1)u/[x(x+u)]$，即得因式分解。}
+
+\Bi{For a continuum, eq.~\eqref{eq:sumrule} bounds the integrated odd mass by a constant times $\sum_i\kappa_i$. In the even sector $B_{in}\leq 8\kappa_i/\ell_i$ and $\sum_{n\geq1}(1+n^2k_i^2)^{-1}\leq\pi/(2k_i)$. These estimates give the integrability in eq.~\eqref{eq:common}. In particular the proof does not expand a continuum kernel at a point of its cut.}
+{对连续分布，式~\eqref{eq:sumrule} 将奇宇称权重总量控制在常数倍的 $\sum_i\kappa_i$ 以内。偶宇称满足 $B_{in}\leq8\kappa_i/\ell_i$ 及 $\sum_{n\geq1}(1+n^2 k_i^2)^{-1}\leq\pi/(2k_i)$，从而得到式~\eqref{eq:common} 所需的可积性。上述证明无需在连续核的割线上作泰勒展开。}
+
+\subsection{\Bi{Taylor coefficients for a finite mixture}{有限混合的泰勒系数}}\label{app:cubic}
+\Bi{Let $y=s-\ii$ and $\theta_i=\tan(r_i/2)$ and exclude odd multiples of $\pi$ for the Taylor calculation. From eq.~\eqref{eq:N},}
+{令 $y=s-\ii$、$\theta_i=\tan(r_i/2)$。泰勒计算暂时排除 $\pi$ 的奇数倍外段时延。由式~\eqref{eq:N}，}
+\begin{equation}
+ H_{-i}(\ii+y)
+ =\frac{2\tanh(\pi y/2)}{1+\tanh(\pi y/2)\tanh(r_i(\ii+y)/2)} .
+ \label{eq:tanh}
+\end{equation}
+\Bi{Expanding the denominator and using eq.~\eqref{eq:balance} to cancel the linear term gives}
+{展开分母并用式~\eqref{eq:balance} 消去一次项，得到}
+\begin{align}
+ N_-(\ii+y)&=4\ii K(-1)y^2+C_3 y^3+O(y^4),\nonumber\\
+ C_3&=1+\sum_i\kappa_i\left\{\pi+\pi^2\theta_i
+ -D_i\left[\frac{\pi^3}{12}+
+ \frac{\pi^2 r_i}{4}(1+\theta_i^2)+\frac{\pi^3}{4}\theta_i^2\right]\right\}.
+ \label{eq:cubic}
+\end{align}
+\Bi{The quadratic coefficient before division by $4\ii$ is $\ii[3+\sum_i\kappa_i(2\pi-\pi^2 D_i\theta_i/2)]$. At tuning, comparison with eq.~\eqref{eq:factor} gives $C_3=-8K'(-1)$ and $M=8/C_3$.}
+{二次项系数在除以 $4\ii$ 之前为 $\ii[3+\sum_i\kappa_i(2\pi-\pi^2 D_i\theta_i/2)]$。精确共振时与式~\eqref{eq:factor} 比较可得 $C_3=-8K'(-1)$ 和 $M=8/C_3$。}

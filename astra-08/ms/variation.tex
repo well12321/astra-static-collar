@@ -1,0 +1,72 @@
+\section{\Bi{Variation of a near-critical flight time}{近临界通行时间的变分}}\label{app:variation}
+
+\subsection{\Bi{The moving arrival event}{移动的到达事件}}
+
+\Bi{Here $Z_h$ is the first derivative of the per-end initial stress with respect to its amplitude at zero. Assume zero mean on the initial circle, uniform boundedness and convergence on compact intervals to $Z$. For the tail calculation take smooth data with uniformly bounded first derivatives. We hold the probe pulse fixed. The two protocols of eq.~\eqref{eq:prepcost} agree at first order. We prove eq.~\eqref{eq:sensitivity} directly, since differentiating an $o(h)$ remainder in eq.~\eqref{eq:subleading} would require additional justification.}
+{本附录中 $Z_h$ 表示每端初始应力对振幅在零点的一阶导数。假定其在初始圆上均值为零，一致有界，且在紧区间上收敛至 $Z$。计算尾部变分时取一阶导数一致有界的光滑数据。探针脉冲保持不动。由式~\eqref{eq:prepcost}，两种预算在一阶相同。下面直接证明式~\eqref{eq:sensitivity}，以免未经论证对式~\eqref{eq:subleading} 的 $o(h)$ 余项求导。}
+
+\Bi{Write $U=(u,w)$, $U_1=\delta U$, $e_1=\delta e$, $v_1=\delta v$. Geometrical variations vanish on the negative-time extension. The initial energy variation is $-\int_{-h}^0 Z_h(s)\,\dd s$ by charge matching and zero mean. Until the front,}
+{记 $U=(u,w)$、$U_1=\delta U$、$e_1=\delta e$、$v_1=\delta v$。在负时刻延拓上，几何变分为零。由初始荷匹配与零均值条件，初始能量变分为 $-\int_{-h}^0 Z_h(s)\,\dd s$。前沿到达以前有}
+\begin{align}
+ e_1(t)&=\int_{t-h}^{t}\big[2\gamma vv_1-\kappa e_1-v^2Z_h(\tau)\big]\,\dd s,\nonumber\\
+ U_1''&=\tfrac12(e U_1+e_1 U),\qquad v_1=-2v^2 U\cdot U_1,\qquad
+ U_1(0)=U_1'(0)=0 .
+ \label{eq:frontvariation}
+\end{align}
+\Bi{With $M=\sup |U_1|/(1+t)$, $N=\sup|e_1|/v^2$ over the interval and $B_Z=\sup|Z_h|$, the bounds in appendix~\ref{app:before} give $|v_1|/v\leq CM$. Comparable rates within a delay and the Green function in eq.~\eqref{eq:duh} imply}
+{在该区间取 $M=\sup |U_1|/(1+t)$、$N=\sup|e_1|/v^2$ 及 $B_Z=\sup|Z_h|$。由附录~\ref{app:before} 的估计得 $|v_1|/v\leq CM$。一段时延内钟速可比，结合式~\eqref{eq:duh} 的格林函数，得到}
+\begin{equation}
+ N\leq C h(M+N+B_Z),\qquad M\leq C(hM+N),\qquad
+ M+N\leq C' h B_Z .
+ \label{eq:varbound}
+\end{equation}
+\Bi{In the middle estimate use $\int_0^T(1+t)(G+P_0)\,\dd t=O(h)$ and $\int_0^T(1+t)v^2\,\dd t=O(1)$. At each fixed $t>0$, $e_1/h\to-v_0^2 Z(\tau_0)$. In the variation of eq.~\eqref{eq:duh} the first source $(G-P_0)\delta u/h$ has integrated magnitude $O(h B_Z)$. The second, $e_1u/h$, is bounded by $C B_Z/(1+t^3)$. Therefore}
+{中间的估计用到了 $\int_0^T(1+t)(G+P_0)\,\dd t=O(h)$ 及 $\int_0^T(1+t)v^2\,\dd t=O(1)$。固定 $t>0$ 时，$e_1/h\to-v_0^2 Z(\tau_0)$。在式~\eqref{eq:duh} 的变分中，第一项源 $(G-P_0)\delta u/h$ 的绝对值积分为 $O(h B_Z)$，第二项 $e_1 u/h$ 可用 $C B_Z/(1+t^3)$ 控制。因此}
+\begin{equation}
+ \delta u(X/h)\longrightarrow-\tfrac14 S_a(X)\mathcal I[Z],
+ \qquad h\,\delta w(X/h)\longrightarrow0 .
+ \label{eq:varproj}
+\end{equation}
+\Bi{The change of variables is $v_0^2\,\dd t=\cos^2(\phi/2)\,\dd\phi$ at $\phi=\tau_0$. The same argument applies to one derivative in $X$. Implicit differentiation of the simple zero in eq.~\eqref{eq:leading} gives $C_{\rm f}$ in eq.~\eqref{eq:sensitivity}. Evaluating the variations of $q_h(0)$ and $q_h'(0)$ at the moving event gives limits $D\mathcal I[Z]/2$ and $-\mathcal I[Z]/2$ respectively.}
+{这里在 $\phi=\tau_0$ 处作了换元 $v_0^2\,\dd t=\cos^2(\phi/2)\,\dd\phi$。同样的论证适用于对 $X$ 的一次求导。对式~\eqref{eq:leading} 的单根作隐函数求导，得到式~\eqref{eq:sensitivity} 的 $C_{\rm f}$。在移动到达事件处求 $q_h(0)$ 和 $q_h'(0)$ 的变分，其极限依次为 $D\mathcal I[Z]/2$ 与 $-\mathcal I[Z]/2$。}
+
+\subsection{\Bi{Propagation to the tail}{向尾部传播}}
+
+\Bi{Let $y_-$ be the preceding label at exterior time $t-h$ and put $b_h=e/h^2$. For $\Delta>0$ the limiting $q$ has a positive lower bound. The history and the energy inventory satisfy the exact relations}
+{记 $y_-$ 为外部时刻 $t-h$ 对应的在先标签，并取 $b_h=e/h^2$。当 $\Delta>0$ 时极限 $q$ 有严格正下界。历史和能量存量满足精确关系}
+\begin{align}
+ \int_{y_-}^{y}\frac{\dd v}{q_h(v)}&=h^2,\qquad
+ \delta y_-=-q_h(y_-)\int_{y_-}^y\frac{\delta q_h(v)}{q_h(v)^2}\,\dd v,\nonumber\\
+ b_h(y)&=\frac12\left(\zeta_0-\int_0^y L_hq_h\,\dd v\right)
+    -\frac1h\int_{y_-}^{y}\left(\frac{\kappa b_h}{q_h}-h^2g_1q_h\right)\dd v .
+ \label{eq:historyvar}
+\end{align}
+\Bi{Here $\zeta_h=\zeta_0$ on the base trajectory and $\delta\zeta_h=0$. The injection interval has $v_1=O(h^3)$, $\delta\tau=O(h^4)$ by eq.~\eqref{eq:frontvariation}, so $\delta L_h=o(1)$ and $\delta y_{\rm end}=O(h^3)$. The early coefficient $\delta g_1$ is piecewise bounded. At a moving join in that coefficient the base jump vanishes, so there is no first variation from the moving integration boundary.}
+{基准轨迹上取 $\zeta_h=\zeta_0$ 且 $\delta\zeta_h=0$。由式~\eqref{eq:frontvariation}，注入期间 $v_1=O(h^3)$、$\delta\tau=O(h^4)$，因而 $\delta L_h=o(1)$、$\delta y_{\rm end}=O(h^3)$。由早期历史确定的 $\delta g_1$ 分段有界。该系数的移动接点在基准轨迹上的跳跃为零，因此积分边界的移动没有额外的一阶贡献。}
+
+\Bi{The interval of integration in the history term has length $O(h^2)$. Including the variation of $y_-$, its contribution is bounded by $Ch(1+\sup|\delta q_h|+\sup|\delta b_h|)$. To bound the short negative-label history, use $v=O(h^2)$ and $A=O(h)$ near the front. A fixed-label time shift is $O(h^{-1})$ but the time derivative of eq.~\eqref{eq:Geq} is $O(h^4)$ there by its endpoint values. Equation~\eqref{eq:varbound} thus bounds $\delta b_h$ on this history. Absorb its supremum on the right and solve eq.~\eqref{eq:rateE} for $q_h''$. Gr\"onwall's inequality then bounds $\delta q_h$, $\delta q'_h$ and $\delta b_h$ on the full interval.}
+{历史项的积分长度为 $O(h^2)$。计入 $y_-$ 的变分后，其贡献上界为 $Ch(1+\sup|\delta q_h|+\sup|\delta b_h|)$。对短负标签历史，利用前沿附近的 $v=O(h^2)$ 与 $A=O(h)$。固定标签的时间偏移为 $O(h^{-1})$，但由积分端点的函数值可知，此处式~\eqref{eq:Geq} 对时间的导数为 $O(h^4)$。于是式~\eqref{eq:varbound} 控制了该段历史上的 $\delta b_h$。将右侧的 $\delta b_h$ 上确界项吸收，从式~\eqref{eq:rateE} 解出 $q_h''$，由 Gr\"onwall 不等式即可控制全区间的 $\delta q_h$、$\delta q'_h$ 和 $\delta b_h$。}
+
+\Bi{In the limit the history variation vanishes. The remaining linear system has a unique solution since $q>0$. It is}
+{取极限后历史项的变分消失。由 $q>0$，剩余线性系统存在唯一解，具体为}
+\begin{equation}
+ -q\,\delta q''-q''\delta q+q'\delta q'
+   =-\frac{\eta}{2}\int_0^y f_{\rm p}(v)\delta q(v)\,\dd v,
+ \qquad \delta q(y)=\tfrac12(D-y)\mathcal I[Z] .
+ \label{eq:qvariation}
+\end{equation}
+\Bi{Substitution verifies the equation by differentiation, using $q'''=\eta f_{\rm p}/2$ and the two initial variations. Continuous dependence gives uniform convergence. Differentiation of the flight-time integral proves eq.~\eqref{eq:sensitivity} since the endpoint contribution tends to zero.}
+{代入后对两边求导，用 $q'''=\eta f_{\rm p}/2$ 及两个初始变分即可核对。由连续依赖性得到一致收敛。对飞行时间积分求导，端点项趋于零，故式~\eqref{eq:sensitivity} 成立。}
+
+\subsection{\Bi{Symmetrized variance of the projection}{投影的对称方差}}
+
+\Bi{For the smoothed free initial stress, use $Z=(z_L+z_R)/2$ per end, whose variance is half that of the orthonormal even combination. Take $h\to0$ so that $k\to2$ and $\lambda\to16/c$. The cosine modes integrate to zero against $\cos^2(\phi/2)$ and the sine integral is $2n/(4n^2-1)$ at frequency $2n$. Equations~\eqref{eq:vir} and~\eqref{eq:q} yield}
+{对平滑自由初始应力，每端取 $Z=(z_L+z_R)/2$，其方差为正交偶宇称分量的一半。取 $h\to0$，有 $k\to2$ 和 $\lambda\to16/c$。频率 $2n$ 的余弦模乘以 $\cos^2(\phi/2)$ 后积分为零，正弦模的相应积分为 $2n/(4n^2-1)$。由式~\eqref{eq:vir} 与~\eqref{eq:q} 得}
+\begin{equation}
+ c\,\Var\mathcal I[Z]=\frac{512}{3\pi^2}
+   \sum_{n\geq2} n(n^2-1)
+   \left(\frac{2n}{4n^2-1}\right)^2\ee^{-4n^2d^2}.
+ \label{eq:varI}
+\end{equation}
+\Bi{For fixed $d>0$ the Gaussian weights dominate the polynomial growth of mode amplitudes and first derivatives. Apply the preceding estimates to finite sums and pass to the limit. Since the summand before the exponential is $n/4+O(n^{-1})$ and at most $n/4$, the omitted part of the right-hand side after $N\geq1/d$ is at most $16\ee^{-4N^2d^2}/(3\pi^2d^2)$. For example $d=0.25$ gives $\sqrt c\,\rms{\mathcal I[Z]}=2.08573\ldots$. This variance is an induced even-sector quantity. The two limits in eq.~\eqref{eq:divergence} do not hold uniformly as a fixed perturbation pushes a trajectory through the passage threshold.}
+{固定 $d>0$ 时，高斯因子压过模态振幅和一阶导数的多项式增长。先对有限和使用上述估计，再取极限。指数因子之前的求和项为 $n/4+O(n^{-1})$ 且至多为 $n/4$。因此截断至 $N\geq1/d$ 后，右侧余项至多为 $16\ee^{-4N^2d^2}/(3\pi^2d^2)$。例如 $d=0.25$ 时，$\sqrt c\,\rms{\mathcal I[Z]}=2.08573\ldots$。这一方差只描述偶宇称诱导效应。当固定扰动把轨迹推过通行阈值时，式~\eqref{eq:divergence} 的两个极限不再一致适用。}

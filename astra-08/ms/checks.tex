@@ -1,0 +1,78 @@
+\section{\Bi{Numerical checks and error control}{数值核查与误差控制}}\label{app:checks}
+
+\subsection{\Bi{Two independent impulse calculations}{两种独立的冲击计算}}
+
+\Bi{We integrated eq.~\eqref{eq:dde} without using a pole location. For eq.~\eqref{eq:tuning} the step is $\pi/(8m)$, so every lag is an integer number of panels. Three-node Lobatto collocation uses weights $(5,8,-1)/24$ to the midpoint and $(1,4,1)/6$ to the endpoint. The flux record stores separate limits at discontinuities. The initial rate and acceleration variations vanish and $E_-(0^+)=1$. At each full step the maximum relative stage update is required to be less than $2\times10^{-11}$, with a tighter iteration target of $3\times10^{-15}$. Table~\ref{tab:refine} gives the refinement results.}
+{我们直接积分式~\eqref{eq:dde}，未使用极点位置。对式~\eqref{eq:tuning} 取步长 $\pi/(8m)$，所有时延都等于整数个步长。三节点 Lobatto 配点法到中点和终点的积分权重分别为 $(5,8,-1)/24$ 和 $(1,4,1)/6$。通量历史分别保存间断处左右极限。钟速及其时间导数的初始变分为零，$E_-(0^+)=1$。每个完整步长内，要求阶段变量按一加绝对值归一的最大更新量小于 $2\times10^{-11}$，迭代目标为 $3\times10^{-15}$。表~\ref{tab:refine} 给出加密检验。}
+
+\begin{table}[t]
+\centering
+\begin{tabular}{@{}rrrr@{}}
+\toprule
+ $m$ & \Bi{Energy coefficient}{能量系数} & \Bi{Time coefficient}{时间系数}
+ & $\max|T^{(m)}_--T^{(2m)}_-|$\\
+\midrule
+  8 & $-0.01780123$ & 0.02795802 & $1.269$\\
+ 16 & $-0.01774684$ & 0.02787452 & $7.924\times10^{-2}$\\
+ 32 & $-0.01774341$ & 0.02786924 & $4.953\times10^{-3}$\\
+ 64 & $-0.01774319$ & 0.02786891 & $3.095\times10^{-4}$\\
+128 & $-0.01774318$ & 0.02786889 & $1.935\times10^{-5}$\\
+256 & $-0.01774318$ & 0.02786889 & \multicolumn{1}{c}{--}\\
+\midrule
+\Bi{Residue}{留数} & $-0.01774364$ & 0.02787164 & \multicolumn{1}{c}{--}\\
+\bottomrule
+\end{tabular}
+\caption{\Bi{Coefficient of $t\sin t$ from least squares on $\sin t,\cos t,t\sin t,t\cos t$ over 320 periods with 32 samples per period. The last column compares 10,241 common samples including the final endpoint. Finite-window leakage from other frequencies persists as $m$ increases.}
+{在 320 个周期内，每周期取 32 个点，对 $\sin t,\cos t,t\sin t,t\cos t$ 作最小二乘拟合。列出 $t\sin t$ 的系数。末列比较包括末端点在内的 10,241 个公共采样点。增大 $m$ 不能消除有限观测窗口中其他频率对拟合系数的影响。}}
+\label{tab:refine}
+\end{table}
+
+\Bi{Independently, write $K(-\omega^2)=\omega\,G(\omega)/(1-\omega^2)^2$ where}
+{独立的频域算法使用 $K(-\omega^2)=\omega\,G(\omega)/(1-\omega^2)^2$，其中}
+\begin{equation}
+ G(\omega)=\omega(\omega^2-1)+2\sum_i\kappa_i(k_i^2-\omega^2)
+  \frac{\cos(\pi\omega/2)\cos(r_i\omega/2)}{\sin(\ell_i\omega/2)} .
+ \label{eq:roots}
+\end{equation}
+\Bi{The positive poles are the distinct frequencies $8n/5$ and $16n/33$, $n\geq2$. None is an odd integer. In each open gap between successive poles, $K(-\omega^2)$ increases from $-\infty$ to $+\infty$. Away from $\omega=1$ the weight of its zero is $2(1-\omega^2)^2/[\omega^2G'(\omega)]$. For $\omega=1$ we use the exact tuning equation and eq.~\eqref{eq:cubic}. The zero-frequency weight is $1/B_0$. For $t\geq\pi$, the contribution to $T_-$ per unit mass at $u$ can also be written as}
+{正极点为 $8n/5$ 与 $16n/33$ 中的不同频率，$n\geq2$，均非奇整数。在每对相邻极点之间，$K(-\omega^2)$ 从 $-\infty$ 递增至 $+\infty$。对 $\omega\neq1$，其零点权重为 $2(1-\omega^2)^2/[\omega^2G'(\omega)]$。对 $\omega=1$ 使用精确调节方程和式~\eqref{eq:cubic}。零频权重为 $1/B_0$。在 $t\geq\pi$ 时，$u$ 处单位谱质量对 $T_-$ 的贡献还可写为}
+\begin{align}
+ t_u(t)&=\frac{uR(\sqrt u,t)-R(1,t)}{u-1},&
+ R(z,t)&=\frac{2\cos(\pi z/2)\sin[z(t-\pi/2)]}{z(1-z^2)},\nonumber\\
+ R(1,t)&=-\frac{\pi}{2}\cos t,&
+ t_1(t)&=-\frac{\pi}{8}\cos t+\frac{\pi}{4}(t-\pi/2)\sin t .
+ \label{eq:sample}
+\end{align}
+\Bi{These formulae follow by convolution of a cosine with the second kernel in eq.~\eqref{eq:odd}. At $z=0$ take the continuous limit. Arb ball arithmetic with 66 decimal digits and 90 bisections per regular root brackets 208 contributions including the zero mode below $\Omega=80$. The omitted mass is $m_{\rm tail}=0.007886899\ldots$. From eqs.~\eqref{eq:h} and~\eqref{eq:sample} the omitted parts obey}
+{这些公式由余弦与式~\eqref{eq:odd} 的第二个核卷积得到。$z=0$ 时取连续极限。使用 66 位十进制精度的 Arb 球算术，对每个常规根二分 90 次，在 $\Omega=80$ 以下夹住包括零模在内的 208 项。略去的质量为 $m_{\rm tail}=0.007886899\ldots$。由式~\eqref{eq:h} 和~\eqref{eq:sample}，所略部分满足}
+\begin{align}
+ |E_{\rm tail}|&\leq m_{\rm tail}\frac{\Omega^2+1}{\Omega^2-1}<0.00790,\nonumber\\
+ |T_{\rm tail}|&\leq\frac{m_{\rm tail}}{\Omega^2-1}
+   \left(\frac{2\Omega}{\Omega^2-1}+\frac{\pi}{2}\right)
+    <1.967\times10^{-6}\qquad(t\geq\pi).
+ \label{eq:tail}
+\end{align}
+\Bi{Across all 10,241 samples, the largest difference in $T_-$ between the direct integration and the truncated reconstruction is $1.958\times10^{-6}$ or less. At the nine separate quarter-cycle checks it is below $2.01\times10^{-7}$. The omitted-spectrum bound is rigorous for the formula and regime stated. Grid convergence and comparison at individual times do not certify a continuous-time numerical trajectory.}
+{全部 10,241 个采样点上，直接积分与截断重构的 $T_-$ 最大差异不超过 $1.958\times10^{-6}$。另取九个整周期后四分之一周期的检查点，差异小于 $2.01\times10^{-7}$。所略频谱的界对指定公式及其适用区间严格成立。网格收敛与离散点比较不能证明整条连续时间数值轨迹的误差有界。}
+
+\subsection{\Bi{Path integrals, stress and passage}{路径积分、应力与通行}}
+
+\Bi{We calculated the lengths using both eq.~\eqref{eq:length} and the angle coordinates of MMP, appendix~D. For 11 flux labels between $0.001$ and $0.999$ the relative differences were below $1.2\times10^{-14}$. A five-point finite difference for $f'$ agreed to $2.4\times10^{-11}$ in relative error. For the full distribution at $\chi=0.6$ we obtain $S=0.73764473$ and the $n=2$ contribution to $\rho_P(1)$ is $0.01353432$. The sum through $n=2048$ gives $0.03343467$. Using $w(r)\leq2\sqrt5\,\chi/r^2$ and an integral bound on $\sum_{n>N}(2n-1)^{-2}$ adds at most $7.07\times10^{-5}$ for the discarded tail at this value of $S$. These are floating-point quadratures with a separate analytic tail estimate. For the restricted interval a singular subtraction and symmetric integration give principal values within $2\times10^{-10}$ at order 512.}
+{路径长度分别由式~\eqref{eq:length} 和 MMP 附录 D 的角坐标计算。在 $0.001$ 至 $0.999$ 之间的 11 个磁通标签上，相对差异小于 $1.2\times10^{-14}$。用五点差分核对 $f'$，相对误差小于 $2.4\times10^{-11}$。在完整分布上取 $\chi=0.6$ 得 $S=0.73764473$，$n=2$ 对 $\rho_P(1)$ 的贡献为 $0.01353432$，求和至 $n=2048$ 得 $0.03343467$。利用 $w(r)\leq2\sqrt5\,\chi/r^2$ 和 $\sum_{n>N}(2n-1)^{-2}$ 的积分上界，在这个 $S$ 值下略去的尾和至多增加 $7.07\times10^{-5}$。这些是浮点积分结果，尾和另作解析估计。截取区间中的主值分别用奇点减除法和对称积分计算，在 512 阶求积下相差小于 $2\times10^{-10}$。}
+
+\Bi{For table~\ref{tab:noise} and related tests the two methods compare entire coefficient vectors for standardized quadratures. Among 81 nonzero-sector tests, including $r_i=3\pi,5\pi$ and much longer paths, the largest Euclidean differences were below $9.0\times10^{-12}$ for energy and $2.3\times10^{-10}$ for the time shift. We tested $t=\pi,20,83$ and $n_{\max}=12,24,48$. These errors compare methods at the same cutoff.}
+{表~\ref{tab:noise} 及相关检验中，两种方法比较标准化振幅对应的整个系数向量。81 组非零扇区检验包含 $r_i=3\pi,5\pi$ 和更长的路径，能量与时间偏移的最大欧氏距离分别小于 $9.0\times10^{-12}$ 和 $2.3\times10^{-10}$。取样时刻为 $t=\pi,20,83$，截断指标为 $n_{\max}=12,24,48$。这些误差只比较相同截断下的方法。}
+
+\Bi{The packet solver advances eq.~\eqref{eq:hill} and the two energy inventories by collocation in external time. It locates reception by cubic Hermite interpolation of the pair $(u,w)$. No limiting rate is supplied to the solver. Doubling the step count per delay in the first three rows of table~\ref{tab:critical} changes $h^{3/2}t_{\rm b}$ by less than $3.0\times10^{-8}$. This is smaller than the difference between a finite row and the asymptote. With $\zeta_h=\zeta_*+0.05h$ one instead predicts $\Xi<0$. At $h=0.0125$ the measured scaled label deficit at $ht=65/\sqrt h$ was $0.2472$, compared with a limiting supremum deficit of $0.2774$. A cutoff time records censoring only. The negative sign in eq.~\eqref{eq:neck} supplies the small-$h$ exclusion.}
+{脉冲求解器在外部时间中用配点法推进式~\eqref{eq:hill} 及两项能量存量，并对 $(u,w)$ 作三次 Hermite 插值以定位接收事件。求解时未输入极限钟速。表~\ref{tab:critical} 前三行将每段时延内的步数加倍后，$h^{3/2}t_{\rm b}$ 的变化小于 $3.0\times10^{-8}$，明显小于有限时延结果和渐近值的差异。改用 $\zeta_h=\zeta_*+0.05h$ 则预测 $\Xi<0$。取 $h=0.0125$，在 $ht=65/\sqrt h$ 时算得缩放标签缺口为 $0.2472$，对应上确界缺口的渐近值为 $0.2774$。计算截止时仍未收到信号只记为截尾观测。小 $h$ 下的不可达结论来自式~\eqref{eq:neck} 的负号。}
+
+\Bi{The bounds for the limiting coefficients use analytic trigonometric moments, bracketing the root in eq.~\eqref{eq:critical}. To evaluate table~\ref{tab:gain} we integrate Taylor polynomials of degree 11 cell by cell, enclosing the twelfth-derivative remainder over the full cell and checking $q>0$ there. The two ratios of absolute shifts lie in $(296.71726,296.71728)$ and $(1450.41986,1450.41990)$. These intervals enclose the limiting expressions only.}
+{极限系数由解析三角矩和式~\eqref{eq:critical} 的根夹逼给出。计算表~\ref{tab:gain} 时，对每个单元积分 11 次 Taylor 多项式，在整个单元上包围十二阶导数余项并验证 $q>0$。两个绝对偏移比值分别落在 $(296.71726,296.71728)$ 与 $(1450.41986,1450.41990)$ 内。这些区间仅包围极限表达式。}
+
+\subsection{\Bi{Zero-delay comparison and reproducibility}{零时延对照与复现}}
+
+\Bi{The archived baseline uses MS version 4 and the authors' source release~\cite{MSsoftware}. All 21 code cells ran. Ten of eleven printed outputs matched the stored text. The largest scattering residual was $6.7\times10^{-10}$ locally and $5.9\times10^{-10}$ in the source. For six one-sided reflected inputs an independent phase-interpolation calculation reproduced 23 of the 24 rounded entries in MS table~2. At input $0.795$ the return rate changes from $0.64448657$ to $0.64450767$ upon dividing the original step by 32, compared with $0.64450842$ independently. This is consistent with rounding after discretization. These checks do not verify the entire computer-assisted analysis of MS.}
+{归档基准采用 MS 第四版及作者发布的源码~\cite{MSsoftware}。21 个代码单元均运行完成。11 组打印输出中，10 组与已存文本一致。最大散射残差在本地为 $6.7\times10^{-10}$，原记录为 $5.9\times10^{-10}$。对六组单侧反射输入，独立的相位插值计算在 MS 表 2 的 24 项中按原精度复现 23 项。输入为 $0.795$ 时，原程序步长除以 32，返回钟速从 $0.64448657$ 变为 $0.64450767$，独立值为 $0.64450842$。这与离散误差引起的舍入差异相符。上述检查没有核验 MS 的全部计算机辅助论证。}
+
+\Bi{The companion package separates the current source and numerical tables from an archived earlier calculation containing the baseline notebook, its licence and the comparison records. The current calculations require no notebook execution. The archive guide maps figures and tables to the generating scripts.}
+{随附资料将本文的源码和数值表与早期计算分开保存。早期档案包含基准程序、许可及对照记录。复算本文的数据无须执行该程序。归档说明列出各图表及对应的生成脚本。}\par

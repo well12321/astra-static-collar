@@ -1,0 +1,174 @@
+\section{\Bi{Response at a zero of the channel density}{通道谱密度零点处的响应}}\label{app:zeros}
+
+\subsection{\Bi{The atom and the boundary value}{点质量与边界值}}
+
+\begin{proof}[\Bi{Proof of theorem~\ref{th:zeros}}{定理~\ref{th:zeros} 的证明}]
+\Bi{Put $x_\varepsilon=-1+\ii\varepsilon$ with $\varepsilon>0$. From the two transforms in section~\ref{sec:spectral},}
+{取 $x_\varepsilon=-1+\ii\varepsilon$，其中 $\varepsilon>0$。由第~\ref{sec:spectral} 节的两个变换可得}
+\begin{equation}
+ M=\lim_{\varepsilon\downarrow0}\frac{\ii\varepsilon}
+                       {x_\varepsilon K(x_\varepsilon)},\qquad
+ B_\varepsilon=-\frac{\operatorname{Im}K(x_\varepsilon)}{\varepsilon}
+  =\int\frac{u}{(u-1)^2+\varepsilon^2}\,\dd\ps(u)\ \uparrow\ I.
+ \label{eq:vertical}
+\end{equation}
+\Bi{The limits use dominated and monotone convergence, respectively. If $M>0$ then $K(x_\varepsilon)=O(\varepsilon)$, forcing $I<\infty$. Conversely for finite $I$ the first integral in eq.~\eqref{eq:KI} exists by Cauchy--Schwarz locally and $K(x_\varepsilon)=K_R-\ii\varepsilon I+o(\varepsilon)$ by dominated convergence of the difference quotient. Thus a positive mass is equivalent to $I<\infty$ and $K_R=0$. Its value is $1/I$. This test holds for arbitrary $\ps$ of theorem~\ref{th:spectral}. In eq.~\eqref{eq:soft} the integral $I$ is finite exactly for $\alpha>1$, giving (iii) by theorem~\ref{th:residence}.}
+{两个极限分别用支配收敛和单调收敛得到。若 $M>0$，必有 $K(x_\varepsilon)=O(\varepsilon)$，从而 $I<\infty$。反之，若 $I$ 有限，局部使用柯西不等式可知式~\eqref{eq:KI} 的第一项积分存在，对差商作支配收敛可得 $K(x_\varepsilon)=K_R-\ii\varepsilon I+o(\varepsilon)$。故存在正的点质量当且仅当 $I<\infty$ 且 $K_R=0$，其值为 $1/I$。这一判据对定理~\ref{th:spectral} 的一般测度 $\ps$ 也成立。在式~\eqref{eq:soft} 中，$I$ 有限恰好要求 $\alpha>1$，再用定理~\ref{th:residence} 即得（iii）。}
+
+\Bi{At nonzero $z$ sufficiently near zero, eq.~\eqref{eq:nudensity} applies with $u=1+z$. Only an atom could be missed at the single excluded point. If $K_R\neq0$, continuity of the boundary value, from local H\"older continuity of $\rho_P$, gives a response density $O(|z|^\alpha)$. The singularity in eq.~\eqref{eq:h} is then absolutely integrable with a time-independent majorant. Convolution with $J_-$ preserves boundedness. Equation~\eqref{eq:boundpair} treats the time shift throughout.}
+{对充分接近零的非零 $z$，式~\eqref{eq:nudensity} 在 $u=1+z$ 处成立。遗漏的一个点上只可能有点质量。若 $K_R\neq0$，由 $\rho_P$ 的局部 H\"older 连续性可知边界值连续，响应密度为 $O(|z|^\alpha)$。于是式~\eqref{eq:h} 中的奇性有与时间无关的可积控制函数。与 $J_-$ 卷积后仍有界。下文通行时间均由式~\eqref{eq:boundpair} 控制。}
+
+\Bi{Take $K_R=0$ and $0<\alpha\leq1$. Write $K_z=K(-1-z+\ii0)$. On a symmetric interval $(-b,b)$ subtract the analytic multiplier $(1+z)a(z)$ from $(1+v)a(v)$ in the numerator of the local principal value. The divided difference is analytic in $z$ and the part outside the interval is analytic near zero. The remaining principal value is proportional to}
+{以下取 $K_R=0$ 且 $0<\alpha\leq1$，记 $K_z=K(-1-z+\ii0)$。在对称区间 $(-b,b)$ 内，将局部主值积分分子中的解析因子 $(1+v)a(v)$ 减去 $(1+z)a(z)$。差商关于 $z$ 解析，区间外部分也在零点附近解析。余下的主值积分与下式成正比}
+\begin{equation}
+ \PV\int_{-b}^b\frac{|v|^\alpha}{v-z}\,\dd v
+  =2z\PV\int_0^b\frac{v^\alpha}{v^2-z^2}\,\dd v .
+ \label{eq:localpv}
+\end{equation}
+\Bi{For $\alpha<1$, extend the last integral to infinity and subtract the analytic tail. The substitution $y=v^2/z^2$ uses $\PV\int_0^\infty y^{p-1}/(y-1)\,\dd y=-\pi\cot(\pi p)$ for $p=(1+\alpha)/2$, obtained by splitting at one and using the partial fractions of the cotangent. At $\alpha=1$ the right side of eq.~\eqref{eq:localpv} is $z\log[(b^2-z^2)/z^2]$. Including the imaginary part gives}
+{当 $\alpha<1$ 时，将右端积分延至无穷并减去解析的尾项。令 $y=v^2/z^2$，取 $p=(1+\alpha)/2$，使用 $\PV\int_0^\infty y^{p-1}/(y-1)\,\dd y=-\pi\cot(\pi p)$。该式可在 $1$ 处分段后由余切的部分分式展开得到。若 $\alpha=1$，式~\eqref{eq:localpv} 右端为 $z\log[(b^2-z^2)/z^2]$。加入虚部后得到}
+\begin{equation}
+ K_z=\begin{cases}
+ \pi c_{\rm g}|z|^\alpha
+ [\tan(\pi\alpha/2)\operatorname{sgn}z-\ii]+O(|z|),&0<\alpha<1,\\
+ 2c_{\rm g}z\log(1/|z|)-\ii\pi c_{\rm g}|z|+O(|z|),&\alpha=1 .
+ \end{cases}
+ \label{eq:Kedge}
+\end{equation}
+\Bi{Both error terms have bounded first derivative on either side by the same subtraction.}
+{同一减除过程还保证两式余项在零点两侧的一阶导数有界。}
+
+\Bi{Localize $\nu_-$ by a smooth cutoff equal to one near the clock frequency and supported inside the preceding interval. Write $G_{\rm loc}$ for its cosine transform. The complement gives a bounded contribution to the energy by the gap estimate in proposition~\ref{prop:imp}. Since $G_{\rm loc}*J_-$ is also bounded, eqs.~\eqref{eq:odd} and~\eqref{eq:occupancy} give}
+{取时钟频率附近等于一、支集包含于上述局部范围的光滑截断函数，记截取后的 $\nu_-$ 的余弦变换为 $G_{\rm loc}$。其余部分由命题~\ref{prop:imp} 的谱隙估计可知对能量的贡献有界。$G_{\rm loc}*J_-$ 也有界。式~\eqref{eq:odd}、\eqref{eq:occupancy} 因而给出}
+\begin{equation}
+ E_-(t)=-\int_0^t G_{\rm loc}(v)R(t-v)\sin(t-v)\,\dd v+O(1).
+ \label{eq:locenergy}
+\end{equation}
+
+\Bi{For (i) change variables to $y=\sqrt u-1$. By eqs.~\eqref{eq:nudensity} and~\eqref{eq:Kedge}, the local measure near zero and its transform at large $v$ satisfy}
+{对（i）令 $y=\sqrt u-1$。由式~\eqref{eq:nudensity}、\eqref{eq:Kedge}，局部测度在零点附近的形式及其变换在大 $v$ 下的行为为}
+\begin{align}
+ \frac{\dd\nu_-}{\dd y}
+   &=\frac{2^{1-\alpha}\cos^2(\pi\alpha/2)}{\pi^2 c_{\rm g}}
+           |y|^{-\alpha}+O(|y|^{1-2\alpha}),\nonumber\\
+ G_{\rm loc}(v)&=2\alpha C_\alpha v^{\alpha-1}\cos v+
+            O(v^{\alpha-1-\delta}).
+ \label{eq:localG}
+\end{align}
+\Bi{Indeed the derivative of the density remainder is $O(|y|^{-2\alpha})$ on either side. Integrate it in absolute value up to $1/v$ and integrate by parts beyond. The transform error is $O(v^{2\alpha-2}+v^{-1}\log v)$. The leading term uses $\int_0^\infty y^{-\alpha}\cos(vy)\,\dd y=\Gamma(1-\alpha)\sin(\pi\alpha/2)v^{\alpha-1}$, obtained with an exponential regulator. The smooth cutoff costs $O(v^{-1})$. Euler's reflection formula gives the coefficient in eq.~\eqref{eq:localG}.}
+{密度余项的导数在零点两侧均为 $O(|y|^{-2\alpha})$。在 $|y|\leq1/v$ 上取余项的绝对值积分，在外侧分部积分，所得变换误差为 $O(v^{2\alpha-2}+v^{-1}\log v)$。主项利用指数正则化得到的积分 $\int_0^\infty y^{-\alpha}\cos(vy)\,\dd y=\Gamma(1-\alpha)\sin(\pi\alpha/2)v^{\alpha-1}$，光滑截断带来 $O(v^{-1})$ 误差。使用欧拉反射公式即得式~\eqref{eq:localG} 中的系数。}
+
+\Bi{Use $2\cos v\sin(t-v)=\sin t+\sin(t-2v)$. The latter oscillation contributes $O(1)$ since on $v\geq1$ the product of $v^{\alpha-1}$ and $R(t-v)$ has uniformly bounded variation. The interval $0<v<1$ is integrable. Under the weight $v^{\alpha-1}\dd v$ the functions $v^{-\delta}$ and $R(t-v)$ are oppositely ordered. Integrating the product of their differences over two copies of $[0,t]$ yields}
+{使用 $2\cos v\sin(t-v)=\sin t+\sin(t-2v)$。第二项的贡献为 $O(1)$，因为在 $v\geq1$ 上，$v^{\alpha-1}$ 与 $R(t-v)$ 的乘积有一致有界的总变差，$0<v<1$ 上的积分也收敛。在权重 $v^{\alpha-1}\dd v$ 下，$v^{-\delta}$ 与 $R(t-v)$ 的单调方向相反。将两函数各自在两点的差相乘，在 $[0,t]^2$ 上积分可得}
+\begin{equation}
+ \int_0^t v^{\alpha-1-\delta}R(t-v)\,\dd v
+       \leq\frac{t^{-\delta}}{\alpha-\delta}\mathcal A_\alpha(t).
+ \label{eq:cheby}
+\end{equation}
+\Bi{This proves eq.~\eqref{eq:subres}. If $R=O(t^{-\alpha})$, the beta integral bounds $\mathcal A_\alpha$. Otherwise $t^\alpha R(t)$ is unbounded along a sequence. Move each such time back by at most $\pi$ to $|\sin t|=1$. Monotonicity of $R$ keeps the sequence unbounded, and $\mathcal A_\alpha(t)\geq t^\alpha R(t)$. This proves necessity.}
+{式~\eqref{eq:subres} 得证。若 $R=O(t^{-\alpha})$，利用贝塔积分可知 $\mathcal A_\alpha$ 有界。否则存在使 $t^\alpha R(t)$ 无界的时刻序列。各时刻向前移至最近的 $|\sin t|=1$ 处，移动距离至多为 $\pi$。由 $R$ 的单调性，所得序列仍无界，而 $\mathcal A_\alpha(t)\geq t^\alpha R(t)$，故必要性成立。}
+
+\Bi{For (ii) put $\ell_y=\log(1/|y|)$. Equations~\eqref{eq:nudensity} and~\eqref{eq:Kedge} now give}
+{对（ii）记 $\ell_y=\log(1/|y|)$。由式~\eqref{eq:nudensity} 和~\eqref{eq:Kedge} 得}
+\begin{equation}
+ \frac{\dd\nu_-}{\dd y}=\frac{1+O(\ell_y^{-1})}
+       {4c_{\rm g}|y|\ell_y^2},\qquad
+ G_{\rm loc}(v)=\frac{\cos v}{2c_{\rm g} L_v}
+                     +O(L_v^{-2}).
+ \label{eq:logG}
+\end{equation}
+\Bi{On $|y|<1/v$ replace $\cos((1+y)v)$ by $\cos v$ with error bounded by $v|y|$ under the integral. This gives the leading term with error $O(L_v^{-2})$. Outside, integrate by parts using the local density derivative bound $O(|y|^{-2}\ell_y^{-2})$. The resulting error has the same order. In eq.~\eqref{eq:locenergy} the fast oscillation is again bounded. For $j=1,2$ the mean of $L_v^{-j}$ over $0<v<t$ is $L_t^{-j}+O(L_t^{-j-1})$ by integration by parts. The opposite ordering used in eq.~\eqref{eq:cheby} and the lower bound $L_v^{-j}\geq L_t^{-j}$ therefore imply}
+{在 $|y|<1/v$ 内，将 $\cos((1+y)v)$ 替换为 $\cos v$，积分内误差不超过 $v|y|$。这样得到主项，误差为 $O(L_v^{-2})$。外侧利用密度导数的局部上界 $O(|y|^{-2}\ell_y^{-2})$ 分部积分，误差同阶。式~\eqref{eq:locenergy} 中快振荡项仍然有界。取 $j=1,2$，分部积分可知 $L_v^{-j}$ 在 $0<v<t$ 的平均值为 $L_t^{-j}+O(L_t^{-j-1})$。利用式~\eqref{eq:cheby} 中的反向单调性及下界 $L_v^{-j}\geq L_t^{-j}$ 得}
+\begin{equation}
+ \int_0^t L_v^{-j}R(t-v)\,\dd v
+     =\mathcal A(t)\big[L_t^{-j}+O(L_t^{-j-1})\big].
+ \label{eq:logA}
+\end{equation}
+\Bi{This proves eq.~\eqref{eq:logres}. If $\mathcal A(t)/L_t$ is unbounded, moving to the next peak of $|\sin t|$ preserves unboundedness since $\mathcal A$ is nondecreasing. This completes (ii).}
+{于是得到式~\eqref{eq:logres}。若 $\mathcal A(t)/L_t$ 无界，由于 $\mathcal A$ 单调不减，将观测时刻移至下一个 $|\sin t|$ 峰值处仍然无界。（ii）得证。}
+\end{proof}
+
+\subsection{\Bi{Numerical test of the three continuous mixtures}{三种连续分布的数值检验}}
+
+\Bi{For table~\ref{tab:zero} we evaluated eq.~\eqref{eq:designed} by complex ball quadrature with 68 decimal digits of working precision. Set $z=\pm d_* q^2$ on the two halves, $0\leq q\leq1$. Each carries weight $(1+\alpha)q^{2\alpha+1}\dd q$. We remove the apparent pole before integration using}
+{为核查表~\ref{tab:zero}，我们对式~\eqref{eq:designed} 采用 68 位十进制工作精度的复球算术求积。在两侧分别取 $z=\pm d_* q^2$，其中 $0\leq q\leq1$，权重均为 $(1+\alpha)q^{2\alpha+1}\dd q$。积分前按下式消去表观极点}
+\begin{equation}
+ \Delta_r=\frac{\mp 4\pi d_*}{\sqrt{1+z}\,(1+\sqrt{1+z})},\qquad
+ q^2\tan(r/2)=\frac{-2\cos(q^2\Delta_r/2)}
+                    {\Delta_r\operatorname{sinc}(q^2\Delta_r/2)} .
+ \label{eq:softquad}
+\end{equation}
+\Bi{Here $r-3\pi=q^2\Delta_r$ and $\operatorname{sinc}x=\sin(x)/x$, continued at zero. At $\alpha=2$ the same substitution in eq.~\eqref{eq:cubic} gives $I=C_3/8=82.01363473\ldots$. We first differentiate the individual path contributions to $K$ at $-1$, then integrate. The finite integral $I$ in eq.~\eqref{eq:vertical} justifies the interchange.}
+{这里 $r-3\pi=q^2\Delta_r$，$\operatorname{sinc}x=\sin(x)/x$ 在零点处取连续延拓。取 $\alpha=2$，对式~\eqref{eq:cubic} 作同样代换可得 $I=C_3/8=82.01363473\ldots$。先对每条路径对 $K$ 的贡献在 $-1$ 处求导，再积分。式~\eqref{eq:vertical} 中有限的 $I$ 提供了交换次序所需的控制。}
+
+\Bi{Independently use the exponential delays in eq.~\eqref{eq:N} at $s=\sqrt{x_\varepsilon}$ with positive real part and compute $K=sN_-/(x_\varepsilon+1)^2$. Rescaling eq.~\eqref{eq:vertical} predicts the following three ratios tend to one for $\alpha=1/2,1,2$, respectively,}
+{另从式~\eqref{eq:N} 的指数时延出发，取实部为正的 $s=\sqrt{x_\varepsilon}$，求 $K=sN_-/(x_\varepsilon+1)^2$。将式~\eqref{eq:vertical} 的积分换元，预测 $\alpha=1/2,1,2$ 时以下三个量分别趋于一，}
+\begin{equation}
+ \frac{\sqrt\varepsilon\, B_\varepsilon}{\sqrt2\pi c_{\rm g}},
+ \qquad
+ \frac{B_\varepsilon-B_{1000\varepsilon}}
+             {2c_{\rm g}\log(1000)},\qquad
+ \frac{B_\varepsilon}{I}.
+ \label{eq:checkratios}
+\end{equation}
+\Bi{For the first use $\int_{\mathbb R}|v|^{1/2}/(1+v^2)\,\dd v=\sqrt2\pi$. In the second the difference cancels a finite constant. At $\varepsilon=10^{-6}$ the three values are $0.998053$, $0.999964$ and $0.999969$ to six decimals. At $10^{-12}$ all three differ from one by less than $2\times10^{-6}$. This tests the frequency dependence independently of the Fourier estimates. It supplies no finite-time error bound for the leading envelopes.}
+{第一项用到 $\int_{\mathbb R}|v|^{1/2}/(1+v^2)\,\dd v=\sqrt2\pi$。第二项用差分消去有限常数。取 $\varepsilon=10^{-6}$，三项保留六位小数分别为 $0.998053$、$0.999964$、$0.999969$。取 $10^{-12}$，三者与一的差均小于 $2\times10^{-6}$。这一检验独立于傅里叶渐近估计，用于核对频率依赖性，无法给出主阶包络在有限时间的误差界。}
+
+\subsection{\Bi{A finite-time enclosure for the square-root case}{平方根增长例的有限时间包围}}\label{app:finite}
+
+\Bi{We now bound the complete transit derivative at a sequence of finite times without evaluating a highly oscillatory Fourier integral numerically. Take the first row of table~\ref{tab:zero} with no extraction. Write $t_n=\tau_n+\pi/2$, $\tau_n=2\pi n$, $n\geq1$ an integer. Put $b=1/160$ and $d_*=1/32$. For $\tau_n b\geq1$ we claim}
+{下面对一列有限时刻的完整通行时间导数给出界，无需直接对高振荡的傅里叶积分作数值求积。取表~\ref{tab:zero} 第一行，不移出能量。令 $t_n=\tau_n+\pi/2$，$\tau_n=2\pi n$，$n\geq1$ 为整数。取 $b=1/160$、$d_*=1/32$。当 $\tau_n b\geq1$ 时有}
+\begin{align}
+ \big|T_-(t_n)-C_T\sqrt{\tau_n}\big|
+   &\leq \frac{\pi}{4b}+\frac{2C_T}{\sqrt{2\pi b}}
+                    +10[1+\log(\tau_n b)],\nonumber\\
+ C_T&=\frac{1}{2\sqrt\pi\,c_{\rm g}} .
+ \label{eq:finite}
+\end{align}
+
+\Bi{For $|z|\leq d_*$ only the selected second harmonic contributes. In particular the largest second-harmonic $u$ of the long uniform component is $(4/4.12)^2<1-d_*$. Set $w_z=\sqrt{1+z}$. Equation~\eqref{eq:weights} gives}
+{在 $|z|\leq d_*$ 内只有所选第二谐波有贡献。特别地，长路径均匀分布的第二谐波最大值为 $(4/4.12)^2<1-d_*$。记 $w_z=\sqrt{1+z}$。由式~\eqref{eq:weights} 得}
+\begin{equation}
+ m(z)=\frac{(1+z)\rho_P(1+z)}{\sqrt{|z|}}
+      =\frac{4c_{\rm g}w_z^5}{(1+w_z)^2}
+          \operatorname{sinc}^2\!\left(\frac{\pi(w_z-1)}2\right) .
+ \label{eq:mzero}
+\end{equation}
+\Bi{The continuous extension obeys $2<m<5/2$ and $|m'|<8$. These follow by differentiating the product with $2.24<c_{\rm g}<2.25$, $0.984<w_z<1.016$ and the bounds $1-x^2/6\leq\operatorname{sinc}x\leq1$, $|\operatorname{sinc}'x|\leq |x|/3$ from the cosine integral. For $0<|z|\leq d_*/2$ we have}
+{连续延拓满足 $2<m<5/2$ 且 $|m'|<8$。将 $2.24<c_{\rm g}<2.25$ 和 $0.984<w_z<1.016$ 代入乘积及其导数，利用由余弦积分得到的 $1-x^2/6\leq\operatorname{sinc}x\leq1$、$|\operatorname{sinc}'x|\leq |x|/3$ 即得。对 $0<|z|\leq d_*/2$ 有}
+\begin{equation}
+ |\operatorname{Re} K_z-\pi c_{\rm g}\operatorname{sgn}(z)\sqrt{|z|}|
+                 \leq 243 |z| .
+ \label{eq:realerr}
+\end{equation}
+
+\Bi{To see this, subtract $K_R=0$. Outside $|u-1|\leq d_*$ bound the difference by $4 B_{d_*}|z|$, using $|u-1-z|\geq|u-1|/2$ in eq.~\eqref{eq:vertical}. Direct ball evaluation of eq.~\eqref{eq:N} gives $36.99949<B_{d_*}<37$. Inside the interval, replacing $m(v)$ by $m(z)$ in the subtracted integral costs at most $8|z|\int_{-d_*}^{d_*}|v|^{-1/2}\dd v=32\sqrt{d_*}|z|$. In eq.~\eqref{eq:localpv} extending the integral to infinity costs at most $6|z|/\sqrt{d_*}$ before multiplication by $m(z)$. Indeed the tail is bounded by $(8/3)|z|\int_{d_*}^\infty v^{-3/2}\dd v$. Finally replace $m(z)$ by $c_{\rm g}=m(0)$ in the leading term. The sum of the four coefficients is bounded by}
+{为证明此式，减去 $K_R=0$。在 $|u-1|>d_*$ 的部分，利用 $|u-1-z|\geq|u-1|/2$ 和式~\eqref{eq:vertical}，差值至多为 $4 B_{d_*}|z|$。对式~\eqref{eq:N} 的直接球算术计算给出 $36.99949<B_{d_*}<37$。在区间内的减除积分中将 $m(v)$ 换成 $m(z)$，误差不超过 $8|z|\int_{-d_*}^{d_*}|v|^{-1/2}\dd v=32\sqrt{d_*}|z|$。在式~\eqref{eq:localpv} 中将积分延至无穷，乘以 $m(z)$ 前的误差至多为 $6|z|/\sqrt{d_*}$，因为尾项有上界 $(8/3)|z|\int_{d_*}^\infty v^{-3/2}\dd v$。最后在主项中将 $m(z)$ 换成 $c_{\rm g}=m(0)$。四个系数之和的上界为}
+\begin{equation}
+ 4\cdot37+32\sqrt{d_*}+15/\sqrt{d_*}+8\pi\sqrt{d_*/2}<243 .
+ \label{eq:sumerr}
+\end{equation}
+
+\Bi{Set $y=\sqrt u-1$ and $z=y(2+y)$. At $t_n$ the integrand per unit mass of $\nu_-$ obtained from eq.~\eqref{eq:odd}, also given in eq.~\eqref{eq:sample} below, is}
+{令 $y=\sqrt u-1$，$z=y(2+y)$。由式~\eqref{eq:odd} 或下文式~\eqref{eq:sample}，在 $t_n$ 处每单位 $\nu_-$ 质量的贡献为}
+\begin{equation}
+ \frac{\pi(1+y)}{(2+y)^2}\operatorname{sinc}(\pi y/2)
+                 \frac{\sin(\tau_n y)}{y}.
+ \label{eq:unitband}
+\end{equation}
+\Bi{The contribution of $|y|\geq b$ is at most $\pi/(4b)$ since $\nu_-$ has mass one. For $0<|y|<b$ we have $|z|<d_*/2$. Put $\xi=\operatorname{Re}K_z/\sqrt{|z|}$ and $j=\pi m(z)$. The density formula~\eqref{eq:nudensity} turns the remaining integral into}
+{由于 $\nu_-$ 总质量为一，$|y|\geq b$ 部分贡献的绝对值不超过 $\pi/(4b)$。当 $0<|y|<b$ 时有 $|z|<d_*/2$。令 $\xi=\operatorname{Re}K_z/\sqrt{|z|}$、$j=\pi m(z)$。由密度公式~\eqref{eq:nudensity}，剩下的积分为}
+\begin{align}
+ \int_0^b \big[F(y)+F(-y)\big]\frac{\sin(\tau_n y)}{y^{3/2}}\dd y,\qquad
+ F(y)=\frac{2\operatorname{sinc}(\pi y/2)}{(2+y)^{5/2}}
+                               \frac{j}{\xi^2+j^2}.
+ \label{eq:localband}
+\end{align}
+\Bi{Both one-sided limits of $F$ equal $C_T/(2\sqrt{2\pi})$. The first factor in $F$ has absolute value below $0.37$ and derivative below one in magnitude. The second has gradient norm $1/(\xi^2+j^2)\leq1/(4\pi^2)$ along the segment to $(\pi c_{\rm g}\operatorname{sgn}z,\pi c_{\rm g})$. By eq.~\eqref{eq:realerr} the segment length is bounded by $(243+\pi)\sqrt{(2+b)|y|}$. In particular}
+{两侧极限均为 $C_T/(2\sqrt{2\pi})$。$F$ 的第一因子绝对值小于 $0.37$，导数绝对值小于一。第二因子在连接 $(\xi,j)$ 与 $(\pi c_{\rm g}\operatorname{sgn}z,\pi c_{\rm g})$ 的线段上，梯度模长为 $1/(\xi^2+j^2)\leq1/(4\pi^2)$。由式~\eqref{eq:realerr}，线段长度不超过 $(243+\pi)\sqrt{(2+b)|y|}$。因此}
+\begin{equation}
+ \big|F(y)+F(-y)-C_T/\sqrt{2\pi}\big|\leq 10\sqrt y,\qquad 0<y<b.
+ \label{eq:Holderband}
+\end{equation}
+\Bi{Use $|\sin(\tau_n y)|\leq\min(1,\tau_n y)$ for this error. For the constant part extend the integral to infinity and bound the absolute tail by $2/\sqrt b$ before multiplication. Integration by parts gives $\int_0^\infty\sin v\,v^{-3/2}\dd v=\sqrt{2\pi}$. This proves eq.~\eqref{eq:finite}. At $n=2^{20}$ the lower bound exceeds $79$. At $n=2^{32}$ it gives $20356<T_-(t_n)<21010$. These are dimensionless first derivatives at fixed emission, evaluated with the exact weights of eq.~\eqref{eq:designed}. The estimate gives no uniform bound on higher orders in the incident amplitude.}
+{对这一误差使用 $|\sin(\tau_n y)|\leq\min(1,\tau_n y)$。常数部分将积分延至无穷，乘以系数前绝对尾项至多为 $2/\sqrt b$。由分部积分有 $\int_0^\infty\sin v\,v^{-3/2}\dd v=\sqrt{2\pi}$。式~\eqref{eq:finite} 得证。当 $n=2^{20}$ 时下界超过 $79$。当 $n=2^{32}$ 时，得到 $20356<T_-(t_n)<21010$。这些量是在固定发射时刻、采用式~\eqref{eq:designed} 精确权重时的无量纲一阶导数。该估计没有给出入射振幅更高阶项的一致上界。}

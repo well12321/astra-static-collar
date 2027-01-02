@@ -1,0 +1,101 @@
+\section{\Bi{The causal two-boundary problem}{双边界因果演化问题}}\label{sec:model}
+\subsection{\Bi{Equilibrium and units}{静态平衡与单位}}\label{sec:equil}
+
+\Bi{We set $\hbar=c_{\rm light}=1$. Each boundary has Schwarzian coefficient $C>0$. The transparent, massless channels have equal left and right central charges $c_i>0$ and independent antiperiodic cylinder vacua. Write $c=\sum_i c_i$ and $p_i=c_i/c$. The physical exterior times $d_i$ are nonnegative. A sum weighted by $p_i$ can also denote integration against a probability measure on $[0,\infty)$. A continuum of weights describes the limit of channel sums. It does not require a separate conformal field theory of arbitrarily small central charge on each line.}
+{取 $\hbar=c_{\rm light}=1$。两个边界的 Schwarzian 系数均为 $C>0$。各透明无质量通道的左右中心荷相等，记为 $c_i>0$，取相互独立的反周期圆柱真空。令 $c=\sum_i c_i$、$p_i=c_i/c$。外段的有量纲传播时间为 $d_i\geq0$。下文的 $p_i$ 加权求和也可表示对 $[0,\infty)$ 上概率测度的积分。连续权重描述通道求和的极限，无须给每条路径分别赋予中心荷任意小的共形场论。}
+
+\Bi{At common clock rate $n>0$ we use the energy functional of the long-throat approximation of MMP, eq.~(5.44), in the normalization of ref.~\cite{Numasawa:2020sty}, eq.~(4.7). The three terms give the boundary energy, the curvature contribution inside the throat and the Casimir energy on the full circuits, respectively,}
+{在共同钟速 $n>0$ 下，我们使用 MMP 式（5.44）的长喉近似能量泛函，并采用文献~\cite{Numasawa:2020sty}式（4.7）的归一化。三项依次为边界能、喉内曲率贡献和完整回路上的卡西米尔能，}
+\begin{equation}
+ V(n)=Cn^2+\frac{cn}{24}-\frac{\pi}{6}\sum_i\frac{c_i n}{\pi+d_i n}.
+ \label{eq:static}
+\end{equation}
+\Bi{The right derivative at zero is $-c/8$ and $V''(n)\geq2C$ at $n>0$. Differentiation at the origin uses the bounded first derivative of $n/(\pi+d_i n)$. No finite first moment of $d_i$ is needed. There is a unique minimum at $n=L^{-1}$. Define}
+{原点右导数为 $-c/8$，且 $n>0$ 时 $V''(n)\geq2C$。由于 $n/(\pi+d_i n)$ 的一阶导数一致有界，对原点求导无须假设 $d_i$ 的一阶矩有限。因此存在唯一极小点 $n=L^{-1}$。定义}
+\begin{align}
+ L_0&=\frac{16C}{c},& t&=\frac{t_{\rm ph}}{L},&
+ B&=\frac{C}{L^2},& r_i&=\frac{d_i}{L}, \nonumber\\
+ \ell_i&=\pi+r_i,& k_i&=\frac{2\pi}{\ell_i},&
+ D_i&=k_i^2-1,& S&=\sum_i p_i D_i . \label{eq:units}
+\end{align}
+\Bi{The stationary equation gives the identities}
+{驻点方程给出}
+\begin{equation}
+ \frac{L}{L_0}=\frac{3}{S},\qquad
+ \kappa_i=\frac{c_i L}{24\pi C}=\frac{2p_i}{\pi S},\qquad
+ \sum_i\kappa_i D_i=\frac{2}{\pi}.
+ \label{eq:balance}
+\end{equation}
+\Bi{When specifying dimensionless delays directly, we therefore require $S>0$. An individual $D_i$ can be negative. The binding energy in units of $B$ is}
+{若直接指定无量纲时延，则须满足 $S>0$。单个 $D_i$ 可以为负。以 $B$ 为单位的束缚能为}
+\begin{equation}
+ Q=-\frac{V(1/L)}{B}=1+2\sum_i b_i r_i,\qquad
+ b_i=\tfrac12\kappa_i k_i^2,\qquad \gamma_i=\tfrac12\kappa_i D_i .
+ \label{eq:binding}
+\end{equation}
+\Bi{At fixed $C$ and $c_i$, increasing a physical exterior time weakens the binding since $\partial V_{\min}/\partial d_i=\pi c_i/[6(\pi L+d_i)^2]>0$. Both $Q$ and the energy unit $B$ change.}
+{在 $C$ 与 $c_i$ 固定时，增加任意有量纲外段时间将减弱束缚，因为 $\partial V_{\min}/\partial d_i=\pi c_i/[6(\pi L+d_i)^2]>0$。比较时 $Q$ 和能量单位 $B$ 都会变化。}
+
+\subsection{\Bi{Conformal transport and energy conservation}{共形输运与能量守恒}}
+
+\Bi{The clock at end $j\in\{L,R\}$ reads $\tau_j(t)$, with partner $\bar j$, rate $v_j=\tau'_j>0$ and $A_j=(\log v_j)'$. A prime denotes a derivative in $t$ unless another argument is indicated. Let $\mathcal S[f]=f'''/f'-3(f''/f')^2/2$. The energy of one end in units of $B$ is}
+{端点 $j\in\{L,R\}$ 的时钟读数为 $\tau_j(t)$，对端记为 $\bar j$。设 $v_j=\tau'_j>0$，$A_j=(\log v_j)'$。除另有说明外，撇号表示对 $t$ 求导。令 $\mathcal S[f]=f'''/f'-3(f''/f')^2/2$。单端能量以 $B$ 为单位，满足}
+\begin{equation}
+ e_j=-\mathcal S[\tan(\tau_j/2)]
+     =-A'_j+\tfrac12 A_j^2-\tfrac12 v_j^2 .
+ \label{eq:energy}
+\end{equation}
+\Bi{Use $B/L$ as the flux unit. Let $o_{ji}$ leave end $j$ through the exterior, $i_{ji}$ enter it from the exterior and $J_j$ be signed input from a separate probe. Define $\alpha_j(t)$ as the earlier emission event through the interior. We impose}
+{通量单位取 $B/L$。$o_{ji}$ 从端点 $j$ 流入外段，$i_{ji}$ 从外段流回该端，$J_j$ 为独立探针的带符号输入。$\alpha_j(t)$ 表示经喉内到达的信号在对端的发射时刻。设}
+\begin{align}
+ i_{ji}(t)&=o_{\bar j i}(t-r_i),&
+ e'_j&=\sum_i(i_{ji}-o_{ji})+J_j,\label{eq:energyflow}\\
+ \tau_{\bar j}(\alpha_j(t))&=\tau_j(t)-\pi,&
+ \alpha'_j(t)&=\frac{v_j(t)}{v_{\bar j}(\alpha_j(t))}.\label{eq:ray}
+\end{align}
+\Bi{For the interior we use the conformal transformation of the chiral stress~\cite{Mondal:2025tht,DeVuyst:2022bua,Almheiri:2026ayf}. Translation by $\pi$ acts by a fractional linear map on $\tan(\tau/2)$. The composition rule for $\mathcal S$ gives, with $\alpha=\alpha_j(t)$,}
+{在喉内使用手征应力的共形变换律~\cite{Mondal:2025tht,DeVuyst:2022bua,Almheiri:2026ayf}。全局时间平移 $\pi$ 对 $\tan(\tau/2)$ 的作用是分式线性变换。利用 $\mathcal S$ 的复合律并令 $\alpha=\alpha_j(t)$，有}
+\begin{align}
+ o_{ji}(t)&=(\alpha')^2 i_{\bar j i}(\alpha)-\kappa_i\mathcal S[\alpha]\nonumber\\
+ &=\kappa_i e_j(t)+(\alpha')^2
+        \big[i_{\bar j i}(\alpha)-\kappa_i e_{\bar j}(\alpha)\big].
+ \label{eq:transport}
+\end{align}
+\Bi{The static history for $t<0$ has $\tau_j=t$, $e_j=-1/2$ and $o_{ji}=i_{ji}=-b_i$. Differentiating the following exterior inventory and using eq.~\eqref{eq:energyflow} gives}
+{取 $t<0$ 的静态历史 $\tau_j=t$、$e_j=-1/2$ 以及 $o_{ji}=i_{ji}=-b_i$。对外段存量作端点求导并代入式~\eqref{eq:energyflow}，得到}
+\begin{equation}
+ \mathcal H=\sum_j\left(e_j+\sum_i\int_{t-r_i}^{t}o_{ji}(u)\,\dd u\right),
+ \qquad \mathcal H'=J_L+J_R,\qquad
+ \mathcal H(0^-)=-Q .
+ \label{eq:inventory}
+\end{equation}
+\Bi{The probe energy still inside is counted through its net input. Subtracting the energy of the probe again would spoil this conservation law. We assume fixed paths, no reflections of the supporting conformal fields at a mouth, and no transfer between different paths.}
+{尚留在系统内的探针能量已经由净输入计入。若再次扣掉这部分能量，就会破坏守恒关系。我们假定路径固定，支撑喉部的共形场在入口透明传播，各条路径之间没有模式转换。}
+
+\subsection{\Bi{Fixed-emission response}{固定发射时间的响应}}
+
+\Bi{Linearize about the static history. For every end variable use $X_\sigma=(X_L+\sigma X_R)/\sqrt{2}$, with $\sigma=\pm1$. Write $p=\delta v_\sigma$, $E=\delta e_\sigma$, and $O_i=\delta o_{\sigma i}$. The lower-case $p$ without a subscript is a rate perturbation. Set $\mathsf{L}_h X(t)=X(t-h)$ with zero perturbation for $t<0$. In the static history, $i_{\bar j i}-\kappa_i e_{\bar j}=-\gamma_i$. Equations~\eqref{eq:energy}--\eqref{eq:transport} give}
+{在静态历史附近线性化。对所有端点变量取 $X_\sigma=(X_L+\sigma X_R)/\sqrt{2}$，其中 $\sigma=\pm1$。记 $p=\delta v_\sigma$、$E=\delta e_\sigma$、$O_i=\delta o_{\sigma i}$。不带下标的小写 $p$ 表示钟速扰动。定义 $\mathsf{L}_h X(t)=X(t-h)$，负时刻扰动取零。背景上 $i_{\bar j i}-\kappa_i e_{\bar j}=-\gamma_i$。式~\eqref{eq:energy} 至~\eqref{eq:transport} 给出}
+\begin{align}
+ p''+p&=-E,\qquad E'=\sum_i(\sigma \mathsf{L}_{r_i}-1)O_i+J_\sigma,\nonumber\\
+ (1-\mathsf{L}_{\ell_i})O_i&=\kappa_i(1-\sigma \mathsf{L}_\pi)(E-D_i p).
+ \label{eq:dde}
+\end{align}
+\Bi{We use a one-sided Laplace transform with kernel $\ee^{-st}$. Hatted functions include a possible impulse at $0$. For vanishing initial perturbations set $x=s^2$ and define}
+{采用核为 $\ee^{-st}$ 的单边拉普拉斯变换，帽号所示变换包括零时刻可能存在的冲击。初始扰动取零，设 $x=s^2$，定义}
+\begin{align}
+ H_{\sigma i}(s)&=\frac{(1-\sigma\ee^{-\pi s})(1-\sigma\ee^{-r_i s})}
+                       {1-\ee^{-\ell_i s}},\nonumber\\
+ N_\sigma(s)&=s(x+1)+\sum_i\kappa_i(x+k_i^2)H_{\sigma i}(s).
+ \label{eq:N}
+\end{align}
+\Bi{To measure transit, fix the external emission time $t-\pi$ and vary the reception time $t$ in eq.~\eqref{eq:ray}. If $T_j$ is its first variation at end $j$, then $T_j=-\delta\tau_j(t)+\delta\tau_{\bar j}(t-\pi)$. Elimination gives}
+{测量通行时间时，把外部发射时刻固定为 $t-\pi$，对式~\eqref{eq:ray} 中的接收时刻 $t$ 取变分。端点 $j$ 的到达时间一阶变分为 $T_j=-\delta\tau_j(t)+\delta\tau_{\bar j}(t-\pi)$。消元得}
+\begin{equation}
+ \widehat p=-\frac{\widehat J_\sigma}{N_\sigma},\qquad
+ \widehat E=\frac{(x+1)\widehat J_\sigma}{N_\sigma},\qquad
+ \widehat T_\sigma=\frac{(1-\sigma\ee^{-\pi s})\widehat J_\sigma}{s N_\sigma}.
+ \label{eq:observe}
+\end{equation}
+\Bi{The two-ray combination $T_\sigma$ uses both directions of propagation. A measurement in a single direction combines the two parities. The physical time shift for a perturbation of amplitude $\epsilon$ is $\epsilon L T_j+O(\epsilon^2 L)$ at each fixed time. The response to a unit impulse is a derivative with respect to its amplitude. A large derivative at late times cannot be extrapolated to a finite perturbation without a nonlinear estimate.}
+{$T_\sigma$ 用到两个传播方向的测试光线。测量单个方向时需要合并两种宇称。扰动振幅为 $\epsilon$ 时，在每个固定时刻，有量纲时间偏移为 $\epsilon L T_j+O(\epsilon^2 L)$。单位冲击响应表示对冲击振幅的导数。若缺少非线性估计，就无法从很晚时刻的大导数直接推断有限扰动的结果。}

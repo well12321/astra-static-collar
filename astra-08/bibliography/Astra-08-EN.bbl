@@ -1,0 +1,115 @@
+
+\providecommand{\href}[2]{#2}\begingroup\raggedright\begin{thebibliography}{10}
+
+\bibitem{Maldacena:2018gjk}
+J.~Maldacena, A.~Milekhin and F.~Popov, \emph{{Traversable wormholes in four
+  dimensions}}, \href{https://doi.org/10.1088/1361-6382/acde30}{\emph{Class.
+  Quant. Grav.} {\bfseries 40} (2023) 155016}
+  [\href{https://arxiv.org/abs/1807.04726}{{\ttfamily 1807.04726}}].
+
+\bibitem{Maldacena:2016upp}
+J.~Maldacena, D.~Stanford and Z.~Yang, \emph{{Conformal symmetry and its
+  breaking in two dimensional Nearly Anti-de-Sitter space}},
+  \href{https://doi.org/10.1093/ptep/ptw124}{\emph{PTEP} {\bfseries 2016}
+  (2016) 12C104} [\href{https://arxiv.org/abs/1606.01857}{{\ttfamily
+  1606.01857}}].
+
+\bibitem{Maldacena:2018lmt}
+J.~Maldacena and X.-L.~Qi, \emph{{Eternal traversable wormhole}},
+  \href{https://arxiv.org/abs/1804.00491}{{\ttfamily 1804.00491}}.
+
+\bibitem{Numasawa:2020sty}
+T.~Numasawa, \emph{{Four coupled SYK models and nearly AdS$_{2}$ gravities:
+  phase transitions in traversable wormholes and in bra-ket wormholes}},
+  \href{https://doi.org/10.1088/1361-6382/ac5736}{\emph{Class. Quant. Grav.}
+  {\bfseries 39} (2022) 084001}
+  [\href{https://arxiv.org/abs/2011.12962}{{\ttfamily 2011.12962}}].
+
+\bibitem{Mondal:2025tht}
+R.~Mondal and A.~Sadhukhan, \emph{{Collapse threshold of a four-dimensional
+  traversable wormhole and its consequences for echoes}},
+  \href{https://arxiv.org/abs/2511.22671v4}{{\ttfamily 2511.22671v4}}.
+
+\bibitem{Harlow:2021dfp}
+D.~Harlow and J.-q.~Wu, \emph{{Algebra of diffeomorphism-invariant observables
+  in Jackiw-Teitelboim gravity}},
+  \href{https://doi.org/10.1007/JHEP05(2022)097}{\emph{JHEP} {\bfseries 05}
+  (2022) 097} [\href{https://arxiv.org/abs/2108.04841}{{\ttfamily
+  2108.04841}}].
+
+\bibitem{Freivogel:2026ujn}
+B.~Freivogel, A.~Fumagalli and M.~Toma{\v{s}}evi{\'c}, \emph{{How traversable
+  is a traversable wormhole?}},
+  \href{https://arxiv.org/abs/2606.12528v2}{{\ttfamily 2606.12528v2}}.
+
+\bibitem{Sadhukhan:2026czl}
+A.~Sadhukhan, \emph{{Polar-metric/axial-gauge perturbations of the
+  Maldacena-Milekhin-Popov wormhole}},
+  \href{https://arxiv.org/abs/2609.33511}{{\ttfamily 2609.33511}}.
+
+\bibitem{Sadhukhan:2026mcu}
+A.~Sadhukhan, \emph{{Axial-metric/polar-gauge perturbations of the
+  Maldacena-Milekhin-Popov wormhole}},
+  \href{https://arxiv.org/abs/2610.09847}{{\ttfamily 2610.09847}}.
+
+\bibitem{Anderson:2002fk}
+P.R.~Anderson, C.~Molina-Par{\'\i}s and E.~Mottola, \emph{{Linear response,
+  validity of semiclassical gravity, and the stability of flat space}},
+  \href{https://doi.org/10.1103/PhysRevD.67.024026}{\emph{Phys. Rev. D}
+  {\bfseries 67} (2003) 024026}
+  [\href{https://arxiv.org/abs/gr-qc/0209075}{{\ttfamily gr-qc/0209075}}].
+
+\bibitem{Martin:1999ih}
+R.~Mart{\'\i}n and E.~Verdaguer, \emph{{Stochastic semiclassical gravity}},
+  \href{https://doi.org/10.1103/PhysRevD.60.084008}{\emph{Phys. Rev. D}
+  {\bfseries 60} (1999) 084008}
+  [\href{https://arxiv.org/abs/gr-qc/9904021}{{\ttfamily gr-qc/9904021}}].
+
+\bibitem{DeVuyst:2022bua}
+J.~De~Vuyst and T.G.~Mertens, \emph{{Operational islands and black hole
+  dissipation in JT gravity}},
+  \href{https://doi.org/10.1007/JHEP01(2023)027}{\emph{JHEP} {\bfseries 01}
+  (2023) 027} [\href{https://arxiv.org/abs/2207.03351}{{\ttfamily
+  2207.03351}}].
+
+\bibitem{Almheiri:2026ayf}
+A.~Almheiri, B.~Lao and J.~Maldacena, \emph{{The low energy limit of black
+  holes coupled to a conformal field theory}},
+  \href{https://arxiv.org/abs/2611.35086}{{\ttfamily 2611.35086}}.
+
+\bibitem{Facchi:2019}
+P.~Facchi, M.~Ligab{\`o} and D.~Lonigro, \emph{{Spectral properties of the
+  singular Friedrichs--Lee Hamiltonian}},
+  \href{https://doi.org/10.1063/5.0013032}{\emph{J. Math. Phys.} {\bfseries 62}
+  (2021) 032102} [\href{https://arxiv.org/abs/1910.05957}{{\ttfamily
+  1910.05957}}].
+
+\bibitem{Glossop:1999}
+M.T.~Glossop and D.E.~Logan, \emph{{Magnetic impurities in gapless Fermi
+  systems: perturbation theory}},
+  \href{https://doi.org/10.1007/s100510050063}{\emph{Eur. Phys. J. B}
+  {\bfseries 13} (2000) 513}
+  [\href{https://arxiv.org/abs/cond-mat/9908337}{{\ttfamily
+  cond-mat/9908337}}].
+
+\bibitem{Fewster:2018srj}
+C.J.~Fewster and S.~Hollands, \emph{{Probability distributions for the stress
+  tensor in conformal field theories}},
+  \href{https://doi.org/10.1007/s11005-018-1124-6}{\emph{Lett. Math. Phys.}
+  {\bfseries 109} (2019) 747}
+  [\href{https://arxiv.org/abs/1805.04281}{{\ttfamily 1805.04281}}].
+
+\bibitem{Fewster:2004nj}
+C.J.~Fewster and S.~Hollands, \emph{{Quantum energy inequalities in
+  two-dimensional conformal field theory}},
+  \href{https://doi.org/10.1142/S0129055X05002406}{\emph{Rev. Math. Phys.}
+  {\bfseries 17} (2005) 577}
+  [\href{https://arxiv.org/abs/math-ph/0412028}{{\ttfamily math-ph/0412028}}].
+
+\bibitem{MSsoftware}
+R.~Mondal and A.~Sadhukhan, ``{Collapse threshold of a four-dimensional
+  traversable wormhole and its consequences for echoes: numerics}.''
+  \href{https://doi.org/10.5281/zenodo.25738701}{Zenodo, v3.0}, 2026.
+\newblock 10.5281/zenodo.25738701.
+
+\end{thebibliography}\endgroup

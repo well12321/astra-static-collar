@@ -1,0 +1,232 @@
+\section{\Bi{A finite signal near the binding threshold}{束缚阈值附近的有限信号}}\label{sec:packet}
+
+\subsection{\Bi{The energy of the initial field}{初始场的能量}}
+
+\Bi{A bounded derivative at the static solution does not decide whether a finite pulse can cross. We now use a different regime of the same causal equations. The clocks are identical, the injection is symmetric, there is one vacuum path with $r=h\to0^+$, and $k=2\pi/(\pi+h)$. Thus $\gamma=1/\pi$ and $\kappa=2/[\pi(k^2-1)]$. Neither the odd resonance nor the long-path mixture is used in this section. All input and removed energies below are totals over both ends in units of $B$.}
+{静态解附近的导数有界，无法判定一段有限脉冲能否穿过。现在考虑同一因果方程的另一种情形。两端时钟相同、输入对称，只有一条真空路径，$r=h\to0^+$，$k=2\pi/(\pi+h)$，故 $\gamma=1/\pi$、$\kappa=2/[\pi(k^2-1)]$。本节不用奇宇称共振或长路径混合。以下输入能量及移出能量均取两端总和，以 $B$ 为单位。}
+
+\Bi{A prescribed stress perturbation can itself cost energy. We use a circle reparametrization $g$ common to the two chiralities in a diffeomorphism-covariant conformal theory~\cite{Fewster:2004nj,Fewster:2018srj}. Take $g'>0$ and $g(\phi+\ell)=g(\phi)+\ell$ with $\ell=\pi+h$. Its mean stress relative to the cylinder vacuum is}
+{制备应力扰动本身可能需要能量。对具有微分同胚协变性的共形理论~\cite{Fewster:2004nj,Fewster:2018srj}，取两手征分量共同的圆周重参数化 $g$，令 $g'>0$ 且 $g(\phi+\ell)=g(\phi)+\ell$，其中 $\ell=\pi+h$。相对于圆柱真空的平均应力变化为}
+\begin{equation}
+ z_h(\phi)=-b\big[(g')^2-1\big]-\kappa\mathcal S[g],
+ \qquad b=\kappa k^2/2,\qquad
+ E_{\rm p}=2\int_{-h}^{\pi}z_h(\phi)\,\dd\phi .
+ \label{eq:preparation}
+\end{equation}
+\Bi{Set $\tau(0)=0$, $v(0)=1$, $A(0)=0$ and $e(0)=-1/2+\int_0^\pi z_h$. This is the time-translation charge condition. The initial exterior flux is $-b+z_h(t)$ for $-h\leq t\leq0$. The initial total energy is $-Q+E_{\rm p}$, with $E_{\rm p}\geq0$ by appendix~\ref{app:nonlinear}. This is a state of the supporting conformal sector with matched mean boundary data.}
+{取 $\tau(0)=0$、$v(0)=1$、$A(0)=0$ 及 $e(0)=-1/2+\int_0^\pi z_h$，最后一式来自时间平移荷条件。初始外段通量在 $-h\leq t\leq0$ 上为 $-b+z_h(t)$。初始总能量为 $-Q+E_{\rm p}$，由附录~\ref{app:nonlinear} 有 $E_{\rm p}\geq0$。这里构造了支撑喉部的共形场态，并匹配了边界平均数据。}
+
+\Bi{An explicit smooth preparation is}
+{一种具体的光滑制备为}
+\begin{equation}
+ g(\phi)=\phi-\frac{\alpha}{6\kappa k^3}
+             \cos\big[2k(\phi+h/2)\big],\qquad
+ \beta=\frac{\alpha}{3\kappa k^2},\qquad |\beta|<1 .
+ \label{eq:gstate}
+\end{equation}
+\Bi{At zero amplitude $\partial_\alpha z_h=\sin[2k(\phi+h/2)]$. Integration by parts gives $E_{\rm p}=\kappa\int[(g''/g')^2-k^2(g'^2-1)]\,\dd\phi$. Since the period average of $\beta^2\cos^2 v/(1+\beta\sin v)^2$ is $1/\sqrt{1-\beta^2}-1$, we find}
+{在零振幅处，$\partial_\alpha z_h=\sin[2k(\phi+h/2)]$。分部积分得 $E_{\rm p}=\kappa\int[(g''/g')^2-k^2(g'^2-1)]\,\dd\phi$。利用 $\beta^2\cos^2 v/(1+\beta\sin v)^2$ 的周期平均值为 $1/\sqrt{1-\beta^2}-1$，得到}
+\begin{align}
+ E_{\rm p}&=\kappa\ell k^2\left[4\left(\frac{1}{\sqrt{1-\beta^2}}-1\right)
+                    -\frac{\beta^2}{2}\right],\nonumber\\
+ \frac{E_{\rm p}}{h^2}
+ &=\frac{\pi^2 a_{\rm p}^2}{16}
+       \left(1+\frac{h}{3\pi}\right)+O(h^2)
+       \qquad(\alpha=h a_{\rm p}) .
+ \label{eq:prepcost}
+\end{align}
+\Bi{Indeed the quadratic coefficient of $\alpha^2$ is $\ell/(6\kappa k^2)$. When the incident energy differs from binding by $O(h^2)$, this quadratic cost is of leading order even though the stress change is only $O(h)$.}
+{其中 $\alpha^2$ 的系数为 $\ell/(6\kappa k^2)$。若入射能量与束缚能只相差 $O(h^2)$，则即使应力只改变 $O(h)$，二次制备代价也会在主阶起作用。}
+
+\subsection{\Bi{The first and last rays}{首条与末条光线}}
+
+\Bi{Let $f_{\rm p}\geq0$ be a fixed $C^1$ probability density supported on $[0,W]$, extended by zero as a $C^1$ function, with support reaching both endpoints. Inject total energy $\epsilon$ with rate $\epsilon f_{\rm p}(t/h)/h$. The receiver removes a fixed fraction $\eta\in[0,1]$ on first reception. Define}
+{取固定的非负 $C^1$ 概率密度 $f_{\rm p}$，支撑于 $[0,W]$ 且延伸至两个端点，区间外作 $C^1$ 零延拓。总输入能量 $\epsilon$ 以速率 $\epsilon f_{\rm p}(t/h)/h$ 注入。接收端在首次接收时移出固定比例 $\eta\in[0,1]$。定义}
+\begin{align}
+ F_{\rm p}(y)&=\int_0^y f_{\rm p}(s)\,\dd s,\qquad
+ m_{\rm p}=\int_0^W s f_{\rm p}(s)\,\dd s,\qquad D=m_{\rm p}-1,\nonumber\\
+ \epsilon+E_{\rm p}&=Q+h^2\zeta_h,\qquad
+ \zeta_h=\zeta_0+h\zeta_1+o(h).
+ \label{eq:budget}
+\end{align}
+\Bi{Assume $0<D<W$, $0<\zeta_0<D^2/4$ and $z_h=hZ+o(h)$ uniformly in the initial phase coordinate, with $Z$ smooth and $\pi$-periodic. The vacuum has $Z=0$. Let $t_{\rm f}$ and $t_{\rm b}$ be the first reception times of the front and back. The arrival label $y$, scaled time $X$ and scaled rate $q_h$ are}
+{假定 $0<D<W$、$0<\zeta_0<D^2/4$，初始相位坐标上有一致展开 $z_h=hZ+o(h)$，其中 $Z$ 光滑且以 $\pi$ 为周期。真空对应 $Z=0$。用 $t_{\rm f}$ 和 $t_{\rm b}$ 表示前沿和尾部第一次抵达对端的时刻。定义到达标签 $y$、缩放时间 $X$ 与缩放钟速 $q_h$，}
+\begin{equation}
+ y=\frac{\tau(t)-\pi}{h}=\frac{\tau(s)}{h},\qquad
+ X=ht,\qquad q_h(y)=\frac{v(t)}{h^2},\qquad
+ \frac{\dd X}{\dd y}=\frac{1}{q_h(y)} .
+ \label{eq:labels}
+\end{equation}
+\Bi{Here $s$ is the emission time. The last label is $\tau(hW)/h=W+O(h^2)$. All rays are emitted before the first reception, and no reflected front returns before the last first encounter.}
+{其中 $s$ 为发射时刻。末标签为 $\tau(hW)/h=W+O(h^2)$。所有光线在首次接收之前就已发出，且在末标签首次到达之前，已反射的前沿不会再返回。}
+
+\begin{theorem}[\Bi{Finite pulse to first subleading order}{有限脉冲的次领阶修正}]\label{th:packet}
+\Bi{Under the preceding assumptions and $E_{\rm p}=O(h^2)$, for all sufficiently small $h$ the front arrives with}
+{在以上假设及 $E_{\rm p}=O(h^2)$ 下，当 $h$ 充分小时，前沿能够到达，且}
+\begin{equation}
+ ht_{\rm f}\longrightarrow X_{\rm f}
+ =\frac{2}{\sqrt{\zeta_0}}\operatorname{artanh}\frac{2\sqrt{\zeta_0}}{D}.
+ \label{eq:front}
+\end{equation}
+\Bi{Define the field projection and the limiting rate by}
+{定义初始应力投影与极限钟速}
+\begin{align}
+ \mathcal I[Z]&=2\int_0^\pi\cos^2(\phi/2)Z(\phi)\,\dd\phi,\qquad
+ \Lambda=\frac{5}{6\pi}+\mathcal I[Z],\nonumber\\
+ Q_\eta(y;D)&=\frac14\left[(D-y)^2+
+                 \eta\int_0^y(y-s)^2 f_{\rm p}(s)\,\dd s\right],
+ \qquad q(y)=Q_\eta(y;D)-\zeta_0 .
+ \label{eq:q}
+\end{align}
+\Bi{Uniformly on the reachable part of the packet, including arbitrarily small positive rates,}
+{在脉冲可达部分上，包括钟速可任意接近零的区间，一致有}
+\begin{equation}
+ q_h(y)=\left(1+\frac{2h}{\pi}\right)
+   \left[Q_\eta(y;D+h\Lambda)
+         -\left(1-\frac{14h}{3\pi}\right)\zeta_h\right]+o(h).
+ \label{eq:subleading}
+\end{equation}
+\Bi{The approximation also holds through two derivatives with respect to $y$.}
+{上述近似还适用于对 $y$ 的前两阶导数。}
+\end{theorem}
+
+\Bi{The derivation is in appendix~\ref{app:nonlinear}. It retains the exterior energy on both sides of the front. In particular the stress sent back along an already disturbed path cannot be replaced by its pre-arrival value. Let $y_*$ be the unique minimum of $Q_\eta$ and set}
+{推导见附录~\ref{app:nonlinear}。前沿到达前后都保留外段能量，沿已受扰路径返回的应力不能再用到达前的数值替代。令 $y_*$ 为 $Q_\eta$ 的唯一极小点，定义}
+\begin{align}
+ y_*+\eta\int_0^{y_*}(y_*-s)f_{\rm p}(s)\,\dd s&=D,\qquad
+ \zeta_*=Q_\eta(y_*;D),\qquad A_*=1+\eta F_{\rm p}(y_*),\nonumber\\
+ \Delta&=\zeta_*-\zeta_0,\qquad
+ \Xi=\frac{D-y_*}{2}\Lambda+\frac{14}{3\pi}\zeta_*-\zeta_1 .
+ \label{eq:critical}
+\end{align}
+\Bi{Indeed $Q_\eta''=(1+\eta F_{\rm p})/2\geq1/2$ and $0<y_*\leq D$. The following alternatives distinguish complete reception from the first arrival of a ray.}
+{因为 $Q_\eta''=(1+\eta F_{\rm p})/2\geq1/2$ 且 $0<y_*\leq D$，可据此区分完整接收与首条光线到达。}
+
+\begin{corollary}[\Bi{Passage and critical delay}{通行与临界时延}]\label{cor:critical}
+\Bi{For $\Delta>0$ the entire signal arrives for sufficiently small $h$ and}
+{当 $\Delta>0$ 且 $h$ 充分小时，整段信号都能到达，且}
+\begin{equation}
+ ht_{\rm b}\longrightarrow X_{\rm b}
+     =X_{\rm f}+\int_0^W\frac{\dd y}{q(y)} .
+ \label{eq:back}
+\end{equation}
+\Bi{For $\Delta<0$ only an initial segment arrives and the limiting last accessible label is the first zero of $q$. If $\Delta=0$ and $\Xi>0$, the entire signal arrives with}
+{当 $\Delta<0$ 时，只有前段能够到达，可达标签上确界的极限为 $q$ 的首个零点。当 $\Delta=0$ 且 $\Xi>0$ 时，整段信号均能到达，且}
+\begin{equation}
+ h^{3/2}t_{\rm b}\longrightarrow\frac{2\pi}{\sqrt{A_*\Xi}} .
+ \label{eq:criticaltime}
+\end{equation}
+\Bi{If $\Delta=0$ and $\Xi<0$, the last accessible label $y_{\rm sup}$ satisfies $(y_*-y_{\rm sup})/\sqrt h\to2\sqrt{-\Xi/A_*}$. This order does not decide $\Delta=\Xi=0$.}
+{当 $\Delta=0$ 且 $\Xi<0$ 时，可达标签的上确界 $y_{\rm sup}$ 满足 $(y_*-y_{\rm sup})/\sqrt h\to2\sqrt{-\Xi/A_*}$。本阶展开无法判断 $\Delta=\Xi=0$ 的情形。}
+\end{corollary}
+
+\begin{proof}
+\Bi{Where $q$ is bounded below by a positive constant, the same holds for $q_h$ by continuation. Time to cross the interval is finite by eq.~\eqref{eq:labels}. Conversely a reachable point where the right side of eq.~\eqref{eq:subleading} is strictly negative would contradict $v>0$. These arguments bracket a simple first zero and prove the two strict alternatives. At equality put $y=y_*+\sqrt h\,z$. Then}
+{在 $q$ 具有严格正下界的区间内，延拓论证使 $q_h$ 也有严格正下界。由式~\eqref{eq:labels} 穿过该区间的时间有限。若式~\eqref{eq:subleading} 右侧严格为负的点可达，则与 $v>0$ 矛盾。以此从两侧夹住单重首零点，即证两个严格情形。临界处令 $y=y_*+\sqrt h\,z$，则}
+\begin{equation}
+ \frac{q_h(y_*+\sqrt h\,z)}{h}=\Xi+\frac{A_*z^2}{4}+o(1)
+ \label{eq:neck}
+\end{equation}
+\Bi{on compact reachable $z$ intervals. For $\Xi>0$, strict convexity and eq.~\eqref{eq:subleading} give $q_h\geq c_0[h+(y-y_*)^2]$ for some $c_0>0$. This lower bound extends reception to the last label. Rescale the integral of $1/q_h$ and use dominated convergence. The integral of $(\Xi+A_*z^2/4)^{-1}$ over the real line gives eq.~\eqref{eq:criticaltime}. For $\Xi<0$ the same bracketing applies at the negative simple root of the quadratic.}
+{该式在可达的紧 $z$ 区间上一致成立。当 $\Xi>0$ 时，由严格凸性及式~\eqref{eq:subleading}，存在 $c_0>0$ 使 $q_h\geq c_0[h+(y-y_*)^2]$。这个下界使接收过程能够延拓至末标签。将 $1/q_h$ 的积分换元并用支配收敛，在实轴上积分 $(\Xi+A_*z^2/4)^{-1}$ 即得式~\eqref{eq:criticaltime}。当 $\Xi<0$ 时，在二次式的负单根处使用相同的夹逼论证。}
+\end{proof}
+
+\Bi{There is also a conditional statement about later rays. On either branch of complete reception $q_h$ has a positive interior minimum. At that point eqs.~\eqref{eq:rateE} and~\eqref{eq:stiff} below give $\mathcal H/h^2=2(1+\kappa h)[-q_h q_h''-h^2q_h^2/2+O(h^3q_h^2)]<0$. No subsequent passive removal increases $\mathcal H$. If no new energy is injected, let $-\delta<0$ be this value of $\mathcal H$ at the minimum for fixed $h$. Equation~\eqref{eq:lower} implies $v\geq\delta/(3\pi\kappa)$ since $\mathcal V(v)\geq-3\pi\kappa v$. Thus later test rays also cross in finite time in the symmetric model. This argument does not give an $h$-independent upper bound on the duration.}
+{还能对后续光线给出条件性结论。在两种完整接收情形下，$q_h$ 均具有正的内部极小值。在该点，由下文式~\eqref{eq:rateE} 和~\eqref{eq:stiff}，$\mathcal H/h^2=2(1+\kappa h)[-q_hq_h''-h^2q_h^2/2+O(h^3q_h^2)]<0$。以后的被动移出不会增加 $\mathcal H$。若不再注入能量，在固定 $h$ 下，记该极小点处 $\mathcal H$ 的值为 $-\delta<0$。由于 $\mathcal V(v)\geq-3\pi\kappa v$，式~\eqref{eq:lower} 给出 $v\geq\delta/(3\pi\kappa)$。因而对称模型中的后续测试光线也会在有限时间内通过。这个论证未给出独立于 $h$ 的通行时间上界。}
+
+\subsection{\Bi{Holding the incident energy or the total energy fixed}{固定入射能量与固定总能量}}
+
+\Bi{Take the normalized density and energy offset}
+{选取归一化脉冲密度和能量偏移}
+\begin{equation}
+ f_{\rm p}(y)=\frac25\sin^6(\pi y/8),\quad
+ 0\leq y\leq 8,\qquad D=3,\qquad \zeta_{\rm in}=0.005 .
+ \label{eq:pulse}
+\end{equation}
+\Bi{For $\eta=1$ one finds $y_*=2.93605521$ and $\zeta_*=0.01319704114$. The vacuum pulse with $\epsilon=Q+h^2\zeta_{\rm in}$ crosses completely. At $\eta=0$ only the fraction $F_{\rm p}(D-2\sqrt{\zeta_{\rm in}})=0.12195058\ldots$ of the \emph{emission labels weighted by incident energy} crosses in the limit. Actual energy removed is zero for $\eta=0$. The limiting critical efficiency lies between $0.359490304441$ and $0.359490304442$ by interval evaluation of the trigonometric moments.}
+{取 $\eta=1$ 得 $y_*=2.93605521$、$\zeta_*=0.01319704114$。未扰动真空上，$\epsilon=Q+h^2\zeta_{\rm in}$ 的脉冲可完整通过。取 $\eta=0$ 时，在该极限中，按入射能量加权的可达发射标签比例仅为 $F_{\rm p}(D-2\sqrt{\zeta_{\rm in}})=0.12195058\ldots$。此时实际移出能量为零。用三角矩的区间算术计算，极限临界接收比例介于 $0.359490304441$ 与 $0.359490304442$ 之间。}
+
+\Bi{Now prepare the state~\eqref{eq:gstate} with $\alpha=h a_{\rm p}$ and $\eta=1$. At fixed \emph{incident} energy $\epsilon=Q+h^2\zeta_{\rm in}$ we have $\zeta_0=\zeta_{\rm in}+\pi^2a_{\rm p}^2/16$ and $\zeta_1=\pi a_{\rm p}^2/48$. The leading threshold is}
+{现在按式~\eqref{eq:gstate} 制备 $\alpha=h a_{\rm p}$ 的场态，取 $\eta=1$。固定\emph{入射}能量 $\epsilon=Q+h^2\zeta_{\rm in}$，有 $\zeta_0=\zeta_{\rm in}+\pi^2a_{\rm p}^2/16$、$\zeta_1=\pi a_{\rm p}^2/48$。主阶阈值为}
+\begin{equation}
+ |a_{\rm p}|=a_*=\frac4\pi\sqrt{\zeta_*-\zeta_{\rm in}}
+          =0.1152759410\ldots .
+ \label{eq:apcrit}
+\end{equation}
+\Bi{For $|a_{\rm p}|<a_*$ there is complete reception. For $|a_{\rm p}|>a_*$ within the stated front-arrival regime there is only partial reception at small $h$. At equality $\mathcal I[Z]=8a_{\rm p}/15$, and the values of $\Xi$ for the positive and negative signs are $0.02918038$ and $0.02524902$, both positive. At fixed \emph{total} energy we reduce the input by $E_{\rm p}$. Then $\zeta_0=\zeta_{\rm in}$ and $\zeta_1=0$ for either sign, so the entire signal passes for every fixed $a_{\rm p}$ at sufficiently small $h$. Table~\ref{tab:critical} gives the vacuum critical check.}
+{在足够小的 $h$ 下，$|a_{\rm p}|<a_*$ 时完整接收。$|a_{\rm p}|>a_*$ 且仍满足前沿到达条件时，只能部分接收。等号处有 $\mathcal I[Z]=8a_{\rm p}/15$，正负两种振幅的 $\Xi$ 分别为 $0.02918038$ 与 $0.02524902$，均为正。固定\emph{总}能量时，从输入中扣除 $E_{\rm p}$，则两种符号均有 $\zeta_0=\zeta_{\rm in}$、$\zeta_1=0$。对任意固定的 $a_{\rm p}$，当 $h$ 足够小时整段信号均能通过。表~\ref{tab:critical} 给出初始场为真空的临界检验。}
+
+\begin{table}[t]
+\centering
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+$h$ & \Bi{Steps per delay}{每段时延步数} & $\min q_h/h$ & $h t_{\rm b}$ & $h^{3/2}t_{\rm b}$\\
+\midrule
+$0.10000$ & 24 & 0.027969 & 106.9641 & 33.8250\\
+$0.05000$ & 16 & 0.028030 & 153.7905 & 34.3886\\
+$0.02500$ & 12 & 0.028058 & 219.5166 & 34.7086\\
+$0.01250$ & 10 & 0.028071 & 312.0298 & 34.8860\\
+$0.00625$ & 8 & 0.028078 & 442.5248 & 34.9847\\
+\midrule
+$0^+$ & \Bi{Limit}{极限} & 0.028084 & $\infty$ & 35.1262 \\
+\bottomrule
+\end{tabular}
+\caption{\Bi{Critical vacuum packet for $\eta=1$ and $\zeta_h=\zeta_*$, distinct from the input offset in eq.~\eqref{eq:pulse}. Finite rows use time stepping with $\zeta_*$ rounded in double precision. The last row follows from eqs.~\eqref{eq:critical} and~\eqref{eq:criticaltime}. The third column uses the minimum sampled rate.}
+{真空初态下的临界脉冲，$\eta=1$、$\zeta_h=\zeta_*$，与式~\eqref{eq:pulse} 的输入偏移不同。有限时延各行使用双精度舍入的 $\zeta_*$ 直接推进。末行由式~\eqref{eq:critical} 和~\eqref{eq:criticaltime} 给出。第三列使用采样所得最小缩放钟速。}}
+\label{tab:critical}
+\end{table}
+
+\Bi{Figure~\ref{fig:budget} compares these energy protocols and the critical scaling with the retarded calculation. For $a_{\rm p}=0.08$ and complete reception, the two limiting values of $h t_{\rm b}$ are $89.42265$ at fixed incident energy and $64.14472$ at fixed total energy. For $a_{\rm p}=0.15$ the strict small-$h$ alternatives themselves differ. These comparisons vary the prepared state within the supporting conformal sector. There is no claim of a realizable laboratory preparation or of a joint quantum state of the gravitational constraints.}
+{图~\ref{fig:budget} 将两种能量预算及临界标度与迟滞演化计算比较。取 $a_{\rm p}=0.08$ 且完全接收，固定入射能量和固定总能量分别给出 $h t_{\rm b}$ 的极限 $89.42265$ 和 $64.14472$。取 $a_{\rm p}=0.15$，小 $h$ 下的通行结局本身就会不同。这里的制备作用于支撑喉部的共形场，尚无实验室制备方案，也没有构造满足全部引力量子约束的联合态。}
+\begin{figure}[t]
+ \centering\includegraphics[width=\linewidth]{fig/budget.pdf}
+ \caption{\Bi{Left, the legend names the quantity held at $Q+0.005h^2$ for $a_{\rm p}=0.08$, $\eta=1$. Right, critical times normalized to eq.~\eqref{eq:criticaltime}. The two vacuum sequences have $\zeta_h=\zeta_*(\eta)$. The third uses eq.~\eqref{eq:apcrit} at fixed incident input. Open symbols show independently calculated limits.}
+ {左图图例标明保持在 $Q+0.005h^2$ 的能量，取 $a_{\rm p}=0.08$、$\eta=1$。右图为按式~\eqref{eq:criticaltime} 归一化的临界时间。两列真空数据取 $\zeta_h=\zeta_*(\eta)$，第三列使用式~\eqref{eq:apcrit} 的临界制备及固定入射预算。空心符号表示独立计算的极限。}}
+ \label{fig:budget}
+\end{figure}
+
+\subsection{\Bi{Sensitivity to the same initial stress}{同一份初始应力的时间效应}}
+
+\Bi{Finally take $\Delta>0$ fixed. Write $\delta$ for differentiation with respect to an initial stress amplitude at zero \emph{before} taking $h\to0$. The first-order preparation cost vanishes for a vacuum reparametrization. For a symmetric per-end perturbation with smooth, zero-mean limit $Z$, appendix~\ref{app:variation} gives}
+{最后固定 $\Delta>0$。用 $\delta$ 表示对初始应力振幅在零点求导，求导在 $h\to0$ 之前进行。真空重参数化的制备代价在一阶为零。对于每端具有光滑极限 $Z$ 的对称扰动，附录~\ref{app:variation} 给出}
+\begin{align}
+ \lim_{h\to0}\delta(ht_{\rm f})&=C_{\rm f}\mathcal I[Z],&
+ C_{\rm f}&=-\frac{1}{D^2/4-\zeta_0},\nonumber\\
+ \lim_{h\to0}\delta(ht_{\rm b})&=C_{\rm b}\mathcal I[Z],&
+ C_{\rm b}&=C_{\rm f}-\frac12\int_0^W\frac{D-y}{q(y)^2}\,\dd y .
+ \label{eq:sensitivity}
+\end{align}
+\Bi{When $D>y_*$, now take $\Delta\downarrow0$ at fixed $\eta$ and pulse shape. On setting $y-y_*=\sqrt\Delta\,z$ in the two timing integrals one finds}
+{当 $D>y_*$ 时，再令 $\Delta\downarrow0$，保持 $\eta$ 和脉冲形状不变。在两个时间积分中代入 $y-y_*=\sqrt\Delta\,z$ 得}
+\begin{equation}
+ \sqrt\Delta\,X_{\rm b}\longrightarrow\frac{2\pi}{\sqrt{A_*}},
+ \qquad
+ \Delta^{3/2} C_{\rm b}\longrightarrow
+                -\frac{\pi(D-y_*)}{2\sqrt{A_*}} .
+ \label{eq:divergence}
+\end{equation}
+\Bi{Convexity gives the dominating denominator $q\geq\Delta+(y-y_*)^2/4$. Figure~\ref{fig:packet} and table~\ref{tab:gain} compare the sensitivities. A large ratio of derivatives can occur even for bounded static impulse responses. It is neither an amplification of energy nor a collapse probability. If $\mathcal I[Z]=0$ both leading shifts vanish.}
+{凸性给出用于支配收敛的下界 $q\geq\Delta+(y-y_*)^2/4$。图~\ref{fig:packet} 与表~\ref{tab:gain} 比较时间灵敏度。即使静态冲击响应有界，导数之比也可能很大。这个比值只衡量时间变化，不能解释为能量增益或坍缩概率。若 $\mathcal I[Z]=0$，两项主阶偏移均消失。}
+
+\begin{figure}[t]
+ \centering\includegraphics[width=\linewidth]{fig/packet.pdf}
+ \caption{\Bi{The symmetric pulse of eq.~\eqref{eq:pulse}. Left, limiting rates near the minimum for three receivers. A negative continuation lies beyond the first inaccessible label. Right, the ratio of absolute timing derivatives versus distance to the threshold. Dots mark $\zeta_0=0.005$. The dotted reference has logarithmic slope $-3/2$.}
+ {式~\eqref{eq:pulse} 的对称脉冲。左图给出三种接收律下极小点附近的极限钟速。延拓至负值的部分位于首个不可达标签之后。右图为绝对时间导数之比随阈值余量的变化，实心点对应 $\zeta_0=0.005$，点线的双对数斜率为 $-3/2$。}}
+ \label{fig:packet}
+\end{figure}
+
+\begin{table}[t]
+\centering
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+ $\eta$ & $\Delta$ & $C_{\rm f}$ & $C_{\rm b}$ & $|C_{\rm b}/C_{\rm f}|$
+       & $|C_{\rm b}/C_{\rm f}|X_{\rm f}/X_{\rm b}$ \\
+\midrule
+ 1   & 0.008197 & $-0.44543$ & $-132.168$ & 296.72 & 6.172\\
+ 0.5 & 0.001871 & $-0.44543$ & $-646.067$ & 1450.42 & 13.889\\
+\bottomrule
+\end{tabular}
+\caption{\Bi{Sensitivity of the last ray relative to the first in the short-delay limit at $\zeta_0=0.005$. The last column normalizes each shift by its own unperturbed travel time.}
+ {取 $\zeta_0=0.005$，给出短时延极限中尾部相对前沿的灵敏度。最后一列先将两个偏移分别除以各自未受扰动的通行时间，再取比值。}}
+\label{tab:gain}
+\end{table}

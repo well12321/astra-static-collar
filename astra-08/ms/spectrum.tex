@@ -1,0 +1,127 @@
+\section{\Bi{Positive spectral measures and the measured response}{正谱测度与可观测响应}}\label{sec:spectral}
+\subsection{\Bi{A factorization for arbitrary return times}{任意返回时间下的因式分解}}
+
+\Bi{Individual paths with $r_i>\pi$ have $D_i<0$. A partial fraction expansion of $N_\sigma/(s^2+1)$ can then contain coefficients of either sign. A different subtraction in each parity restores positivity. For $n\geq1$, set}
+{当 $r_i>\pi$ 时，单条路径满足 $D_i<0$，直接对 $N_\sigma/(s^2+1)$ 作部分分式展开可能得到正负混合的系数。对两种宇称分别选取减除点，可以恢复非负性。对 $n\geq1$，记}
+\begin{equation}
+ a_{in}=n k_i,\qquad u_{in}=a_{in}^2,\qquad
+ A_{\sigma in}=\frac{4\kappa_i}{\ell_i}(1-\sigma\cos\pi a_{in}).
+ \label{eq:a}
+\end{equation}
+\Bi{Below, $a$ and $u$ in a summand denote $a_{in}$ and $u_{in}$. Introduce two nonnegative weights for $n\geq2$,}
+{下文求和项内的 $a,u$ 分别表示 $a_{in},u_{in}$。对 $n\geq2$，引入两个非负权重}
+\begin{equation}
+ B_{in}=A_{+in}\frac{u-k_i^2}{u},\qquad
+ P_{in}=A_{-in}\frac{u-k_i^2}{(u-1)^2}.
+ \label{eq:weights}
+\end{equation}
+\Bi{At $a=1$ the second expression is $\kappa_i\pi^2(1-k_i^2)/(2\ell_i)$ by continuity. The first circle harmonic is absent in both weights. Write $\ps=\sum_{i,n\geq2}P_{in}\delta_{u_{in}}$, where the lower bound on the sum refers only to $n$.}
+{在 $a=1$ 处，第二式按连续性取 $\kappa_i\pi^2(1-k_i^2)/(2\ell_i)$。两组权重均不含圆周第一谐波。记 $\ps=\sum_{i,n\geq2}P_{in}\delta_{u_{in}}$，求和下限只作用于 $n$。}
+
+\begin{theorem}[\Bi{Spectral representation}{谱表示}]\label{th:spectral}
+\Bi{Under the assumptions of section~\ref{sec:model}, for $S>0$, the retarded denominators factor as}
+{在第~\ref{sec:model}~节的假设和 $S>0$ 条件下，迟滞响应的分母可分解为}
+\begin{align}
+ N_+(s)&=s\mathcal D(x),&
+ \mathcal D(x)&=D_0+x+\sum_{i,n\geq2} B_{in}\frac{x}{x+u},\nonumber\\
+ N_-(s)&=\frac{(x+1)^2}{s}K(x),&
+ K(x)&=1+\int_0^\infty\frac{u}{x+u}\,\dd\ps(u),\label{eq:factor}\\
+ D_0&=1+\pi\sum_i\frac{\kappa_i k_i^2 r_i}{\ell_i},&
+ \ps([0,\infty))&=\sum_i\frac{4\kappa_i k_i^2}{\ell_i}-1 .
+ \nonumber
+\end{align}
+\Bi{There are probability measures $\nu_\pm$ on $[0,\infty)$ satisfying}
+{存在 $[0,\infty)$ 上的两个概率测度 $\nu_\pm$，使得}
+\begin{equation}
+ \frac{1}{F_\sigma(x)}=\int_0^\infty\frac{\dd\nu_\sigma(u)}{x+u},
+ \qquad F_+(x)=\mathcal D(x),\qquad F_-(x)=xK(x).
+ \label{eq:st}
+\end{equation}
+\Bi{There is no pole of eq.~\eqref{eq:observe} in $\RHP$ for an impulsive input.}
+{对冲击输入，式~\eqref{eq:observe} 在 $\RHP$ 内没有极点。}
+\end{theorem}
+
+\begin{proof}
+\Bi{Take the periodic Green function of $-\partial_y^2+s^2$ on a circle of length $\ell_i$. For $0\leq y\leq\ell_i$ it equals $(\ee^{-sy}+\ee^{-s(\ell_i-y)})/[2s(1-\ee^{-\ell_i s})]$. Twice the difference of its values at $0$ and $\pi$, with the second value multiplied by $\sigma$, gives}
+{在周长为 $\ell_i$ 的圆上取 $-\partial_y^2+s^2$ 的周期格林函数。在 $0\leq y\leq\ell_i$ 内，它等于 $(\ee^{-sy}+\ee^{-s(\ell_i-y)})/[2s(1-\ee^{-\ell_i s})]$。取 $0$ 点函数值减去 $\pi$ 点函数值的 $\sigma$ 倍，再乘以二，由傅里叶展开得}
+\begin{equation}
+ \frac{H_{\sigma i}(s)}{s}
+ =\frac{2}{\ell_i}\sum_{n\in\mathbb Z}
+   \frac{1-\sigma\cos(\pi n k_i)}{x+n^2 k_i^2}.
+ \label{eq:green}
+\end{equation}
+\Bi{Subtract the even expression at $x=0$ and the odd one at $x=-1$ as detailed in appendix~\ref{app:partial}. The odd cancellation uses the equilibrium identity~\eqref{eq:balance}. This gives eq.~\eqref{eq:factor}, including the sum rule. Both functions $F_\sigma$ have the form}
+{对偶宇称在 $x=0$ 处减除，对奇宇称在 $x=-1$ 处减除，步骤见附录~\ref{app:partial}。奇宇称的抵消用到了平衡恒等式~\eqref{eq:balance}。于是得到式~\eqref{eq:factor} 及其中的求和规则。两个函数 $F_\sigma$ 具有共同形式}
+\begin{equation}
+ F(x)=d_0+x+\int_0^\infty\frac{x}{x+u}\,\dd\mu(u),\qquad
+ d_0\geq0,\qquad \int_0^\infty\frac{\dd\mu(u)}{1+u}<\infty ,
+ \label{eq:common}
+\end{equation}
+\Bi{with $\mu\geq0$. For $\operatorname{Im}x\neq0$, $\operatorname{Im} F(x)/\operatorname{Im}x=1+\int u\,|x+u|^{-2}\dd\mu(u)>0$. On $x>0$, $F(x)>0$. This excludes a zero at $x=s^2$ with $\RHP$. Elimination of the circulating flux loses no growing mode since $| \ee^{-\ell_i s}|<1$ uniformly in $i$ there.}
+{其中 $\mu\geq0$。当 $\operatorname{Im}x\neq0$ 时，$\operatorname{Im} F(x)/\operatorname{Im}x=1+\int u\,|x+u|^{-2}\dd\mu(u)>0$。在 $x>0$ 上，$F(x)>0$。这就排除了 $\RHP$ 时 $x=s^2$ 处的零点。在此区域内，$|\ee^{-\ell_i s}|<1$ 对 $i$ 一致成立，消去回路通量不会丢失增长模。}
+
+\Bi{For a finite atomic $\mu$ the real roots of $F$ interlace its poles, with a possible root at zero. Indeed, $F'>0$ on the gaps, and at a pole of positive weight the one-sided limits have opposite signs. The residues of $1/F$ are positive and sum to one by the large-$x$ limit. Approximate $\dd\mu/(1+u)$ by finite atomic measures, truncating first at both ends of $(0,\infty)$. Any vaguely convergent subsequence of the resulting probabilities has transform $1/F$ for $x>0$. Its mass is $\lim_{x\to\infty}x/F(x)=1$ by dominated convergence in eq.~\eqref{eq:common}. No mass escapes. Uniqueness of the Stieltjes transform and analytic continuation give eq.~\eqref{eq:st}.}
+{若 $\mu$ 只有有限个原子，$F$ 的实零点与极点交错，零点还可能位于原点。理由是每一空隙内 $F'>0$，正权重极点的两个单侧极限异号。$1/F$ 的留数为正，由大 $x$ 极限知其和为一。先在 $(0,\infty)$ 两端截断，再用有限原子测度逼近 $\dd\mu/(1+u)$。相应概率测度的任何模糊收敛子列，其极限在 $x>0$ 上的变换均为 $1/F$。对式~\eqref{eq:common} 用支配收敛可知总质量为 $\lim_{x\to\infty}x/F(x)=1$，故没有质量逸出。再由 Stieltjes 变换的唯一性及解析延拓得到式~\eqref{eq:st}。}
+\end{proof}
+
+\subsection{\Bi{An observable resonance}{可观测共振}}
+
+\Bi{Let $G_\sigma(t)=\int\cos(\sqrt u\,t)\,\dd\nu_\sigma(u)$ for $t\geq0$ and put all kernels equal to zero at negative times. Thus $|G_\sigma|\leq1$ and $\widehat G_\sigma=s/F_\sigma(s^2)$. A star denotes causal convolution. For an even unit impulse eq.~\eqref{eq:observe} gives}
+{对 $t\geq0$，令 $G_\sigma(t)=\int\cos(\sqrt u\,t)\,\dd\nu_\sigma(u)$。所有核在负时刻取零。由此 $|G_\sigma|\leq1$，$\widehat G_\sigma=s/F_\sigma(s^2)$。星号表示因果卷积。由式~\eqref{eq:observe}，偶宇称单位冲击给出}
+\begin{equation}
+ q_+(t)=\int\frac{1-\cos(\sqrt u\,t)}{u}\,\dd\nu_+(u),
+ \qquad E_+=G_++q_+,\qquad
+ T_+(t)=\int_{(t-\pi)_+}^t q_+(v)\,\dd v .
+ \label{eq:even}
+\end{equation}
+\Bi{Here $y_+=\max(y,0)$. Since $\int\dd\nu_+/u=1/D_0$, the energy and transit variations are bounded by $1+2/D_0$ and $2\pi/D_0$. At $r_i=0$ the even denominator is $s(x+1)$ and the odd denominator is $s(x+1)+4(x+4)\coth(\pi s/2)/(3\pi)$. This reproduces the zero-delay denominator of MS, appendix~B. For the odd response the following identity isolates the only possible linearly growing term.}
+{这里 $y_+=\max(y,0)$。由 $\int\dd\nu_+/u=1/D_0$，能量和通行时间变分的上界分别为 $1+2/D_0$ 和 $2\pi/D_0$。当所有 $r_i=0$ 时，偶宇称分母为 $s(x+1)$，奇宇称分母为 $s(x+1)+4(x+4)\coth(\pi s/2)/(3\pi)$，恢复了 MS 附录 B 的零时延分母。下述恒等式分离出奇宇称响应中唯一可能线性增长的部分。}
+
+\begin{proposition}[\Bi{Odd impulse}{奇宇称冲击}]\label{prop:imp}
+\Bi{For any causal input of finite total variation on compact intervals and no initial perturbation,}
+{对局部总变差有限的因果输入，在初始扰动为零时，}
+\begin{align}
+ E_-&=G_-*(\delta_0-\sin)*J_-,\nonumber\\
+ T_-&=G_-*\left[\tfrac12\min(t,\pi)\sin t\right]*J_- .
+ \label{eq:odd}
+\end{align}
+\Bi{For a unit impulse let $M=\nu_-(\{1\})$. As $t\to\infty$,}
+{对单位冲击，设 $M=\nu_-(\{1\})$。当 $t\to\infty$ 时，}
+\begin{equation}
+ E_-(t)=-\tfrac12 M t\sin t+o(t),\qquad
+ T_-(t)=\tfrac{\pi}{4}M t\sin t+o(t).
+ \label{eq:slope}
+\end{equation}
+\Bi{Both remainders are bounded if $\nu_--M\delta_1$ has a gap about $1$, or is absolutely continuous with a locally H\"older continuous density there.}
+{若 $\nu_--M\delta_1$ 在 $1$ 附近有谱隙，或在该处绝对连续且密度局部 H\"older 连续，则两个余项均有界。}
+\end{proposition}
+
+\begin{proof}
+\Bi{Divide the odd transfers in eq.~\eqref{eq:observe} by $\widehat G_-$. The factors are $x/(x+1)$ and $(1+\ee^{-\pi s})s/(x+1)^2$. The inverse transform of $s/(x+1)^2$ is $t\sin t/2$. The delayed copy changes sign after a half cycle. This proves eq.~\eqref{eq:odd} and the uniform estimate}
+{将式~\eqref{eq:observe} 的奇宇称传递函数除以 $\widehat G_-$，得到 $x/(x+1)$ 与 $(1+\ee^{-\pi s})s/(x+1)^2$。其中 $s/(x+1)^2$ 的逆变换为 $t\sin t/2$。延迟半个周期的副本改变符号。于是得到式~\eqref{eq:odd} 及一致估计}
+\begin{equation}
+ \left|T_-(t)+\frac{\pi}{2}E_-(t)\right|
+       \leq \pi\int_{[0,t]}|\dd J_-|.
+ \label{eq:boundpair}
+\end{equation}
+\Bi{We identify an input with its signed measure, so $\dd J_-$ denotes the measure in this bound. The compact part of the combined kernel has $L^1$ norm $\pi/2$, in addition to a point mass $\pi/2$. For a unit impulse we also have}
+{上式将输入视为带符号测度，$\dd J_-$ 表示该测度。组合核含大小为 $\pi/2$ 的点质量，其余有限支撑部分的 $L^1$ 范数为 $\pi/2$。对单位冲击还有}
+\begin{equation}
+ E_-(t)=\int h_u(t)\,\dd\nu_-(u),\quad
+ h_u(t)=\frac{u\cos(\sqrt u\,t)-\cos t}{u-1},\quad
+ h_1(t)=\cos t-\tfrac12 t\sin t .
+ \label{eq:h}
+\end{equation}
+\Bi{For $u\neq1$ each $h_u$ is bounded in time. Equation~\eqref{eq:odd} gives $|h_u|\leq1+t$ uniformly, so dominated convergence after division by $t$ proves eq.~\eqref{eq:slope}. A gap gives a bounded remainder directly. For a H\"older density set $y=\sqrt u-1$ on a symmetric interval about zero. The singular integral is a smooth or H\"older factor times $[\cos((1+y)t)-\cos t]/y$. Subtract its coefficient at zero. The remainder is integrable uniformly in $t$, the odd part of the constant term integrates to zero, and the remaining sine integral is bounded.}
+{当 $u\neq1$ 时，每个 $h_u$ 对时间有界。式~\eqref{eq:odd} 给出一致估计 $|h_u|\leq1+t$。除以 $t$ 后用支配收敛即得式~\eqref{eq:slope}。存在谱隙时余项显然有界。若密度为 H\"older 连续，取 $y=\sqrt u-1$ 及关于零对称的小区间。奇异项为 $[\cos((1+y)t)-\cos t]/y$ 乘以一个 H\"older 连续因子。减去该因子在零点的值，余项对 $t$ 一致可积。常系数部分的奇函数项积分为零，余下的正弦积分有界。}
+\end{proof}
+
+\Bi{Absence of an atom alone gives only the $o(t)$ statement for general measures. For a finite set of paths there is a gap after removing the atom. When $K$ is analytic at $-1$, the mass is positive precisely if $K(-1)=0$, in which case}
+{对一般测度，单凭没有点质量只能得出 $o(t)$ 结论。若只有有限条路径，去掉点质量后即存在谱隙。当 $K$ 在 $-1$ 处解析时，点质量为正当且仅当 $K(-1)=0$，且此时}
+\begin{equation}
+ M=-\frac{1}{K'(-1)}
+   =\left[\sum_{i,n\geq2}P_{in}\frac{u}{(u-1)^2}\right]^{-1}.
+ \label{eq:mass}
+\end{equation}
+\Bi{This is the residue of $1/[xK(x)]$. If $K$ has a pole there, $1/[xK(x)]$ has a zero. In particular a finite mixture with all $r_i\leq3\pi$ has $u_{in}\geq1$ for $n\geq2$ and cannot have the resonance. A double zero of $N_-$ alone leaves at most a simple pole in the external observables.}
+{这是 $1/[xK(x)]$ 的留数。若 $K$ 在该处有极点，则 $1/[xK(x)]$ 有零点。特别地，对所有 $r_i\leq3\pi$ 的有限混合，$n\geq2$ 时有 $u_{in}\geq1$，不可能产生这种共振。若 $N_-$ 仅有二重零点，则外部观测量中至多保留一阶极点。}

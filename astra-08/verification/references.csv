@@ -1,0 +1,19 @@
+﻿number,bib_key,title,arXiv,DOI
+1,Maldacena:2018gjk,Traversable wormholes in four dimensions,https://arxiv.org/abs/1807.04726,https://doi.org/10.1088/1361-6382/acde30
+2,Maldacena:2016upp,Conformal symmetry and its breaking in two dimensional Nearly Anti-de-Sitter space,https://arxiv.org/abs/1606.01857,https://doi.org/10.1093/ptep/ptw124
+3,Maldacena:2018lmt,Eternal traversable wormhole,https://arxiv.org/abs/1804.00491,
+4,Numasawa:2020sty,Four coupled SYK models and nearly AdS$_{2}$ gravities: phase transitions in traversable wormholes and in bra-ket wormholes,https://arxiv.org/abs/2011.12962,https://doi.org/10.1088/1361-6382/ac5736
+5,Mondal:2025tht,Collapse threshold of a four-dimensional traversable wormhole and its consequences for echoes,https://arxiv.org/abs/2511.22671v4,
+6,Harlow:2021dfp,Algebra of diffeomorphism-invariant observables in Jackiw-Teitelboim gravity,https://arxiv.org/abs/2108.04841,https://doi.org/10.1007/JHEP05(2022)097
+7,Freivogel:2026ujn,How traversable is a traversable wormhole?,https://arxiv.org/abs/2606.12528v2,
+8,Sadhukhan:2026czl,Polar-metric/axial-gauge perturbations of the Maldacena-Milekhin-Popov wormhole,https://arxiv.org/abs/2609.33511,
+9,Sadhukhan:2026mcu,Axial-metric/polar-gauge perturbations of the Maldacena-Milekhin-Popov wormhole,https://arxiv.org/abs/2610.09847,
+10,Anderson:2002fk,"Linear response, validity of semiclassical gravity, and the stability of flat space",https://arxiv.org/abs/gr-qc/0209075,https://doi.org/10.1103/PhysRevD.67.024026
+11,Martin:1999ih,Stochastic semiclassical gravity,https://arxiv.org/abs/gr-qc/9904021,https://doi.org/10.1103/PhysRevD.60.084008
+12,DeVuyst:2022bua,Operational islands and black hole dissipation in JT gravity,https://arxiv.org/abs/2207.03351,https://doi.org/10.1007/JHEP01(2023)027
+13,Almheiri:2026ayf,The low energy limit of black holes coupled to a conformal field theory,https://arxiv.org/abs/2611.35086,
+14,Facchi:2019,Spectral properties of the singular Friedrichs--Lee Hamiltonian,https://arxiv.org/abs/1910.05957,https://doi.org/10.1063/5.0013032
+15,Glossop:1999,Magnetic impurities in gapless Fermi systems: perturbation theory,https://arxiv.org/abs/cond-mat/9908337,https://doi.org/10.1007/s100510050063
+16,Fewster:2018srj,Probability distributions for the stress tensor in conformal field theories,https://arxiv.org/abs/1805.04281,https://doi.org/10.1007/s11005-018-1124-6
+17,Fewster:2004nj,Quantum energy inequalities in two-dimensional conformal field theory,https://arxiv.org/abs/math-ph/0412028,https://doi.org/10.1142/S0129055X05002406
+18,MSsoftware,Collapse threshold of a four-dimensional traversable wormhole and its consequences for echoes: numerics,,https://doi.org/10.5281/zenodo.25738701

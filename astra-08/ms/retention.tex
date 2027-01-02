@@ -1,0 +1,92 @@
+\section{\Bi{Energy retention and transit-time growth}{能量留存与通行时间增长}}\label{sec:residence}
+
+\subsection{\Bi{An exactly tuned example}{精确共振的双路径算例}}
+
+\Bi{For a finite mixture with no pole at $x=-1$, appendix~\ref{app:cubic} gives}
+{对 $x=-1$ 处没有极点的有限混合，由附录~\ref{app:cubic} 得}
+\begin{equation}
+ K(-1)=\frac{1}{4S}\sum_i p_i\,\Phi(r_i),\qquad
+ \Phi(r)=4+3D(r)-\pi D(r)\tan(r/2),\qquad
+ D(r)=\frac{4\pi^2}{(\pi+r)^2}-1 .
+ \label{eq:phi}
+\end{equation}
+\Bi{The value at $r=\pi$ is $\Phi(\pi)=2$ by continuity. Choose $r_1=\pi/4$ and $r_2=25\pi/8$. Then $\Phi(r_1)>0>\Phi(r_2)$. Let $p_1=1-w$, $p_2=w$ and impose}
+{按连续性取 $\Phi(\pi)=2$。取 $r_1=\pi/4$、$r_2=25\pi/8$，则 $\Phi(r_1)>0>\Phi(r_2)$。令 $p_1=1-w$、$p_2=w$，并取}
+\begin{equation}
+ w=\frac{\Phi(r_1)}{\Phi(r_1)-\Phi(r_2)}
+   =0.39058254336\ldots,\qquad S=0.65192607292\ldots .
+ \label{eq:tuning}
+\end{equation}
+\Bi{This exact ratio makes $K(-1)=0$. The numerical decimals alone do not specify exact tuning. The separated root carries $M=0.03548727839\ldots$ by eq.~\eqref{eq:cubic}. The unit odd impulse therefore gives coefficients $-0.01774363919\ldots$ in energy and $0.02787164327\ldots$ in transit time multiplying $t\sin t$. A one-sided input of size $I$ has odd component $I/\sqrt2$, up to the choice of end. For an individual receiver the odd contribution acquires another factor $\pm1/\sqrt2$. The signed odd calculation isolates the response of an ordinary positive one-sided input.}
+{该精确比值保证 $K(-1)=0$，仅使用所列小数则不保证精确共振。由式~\eqref{eq:cubic}，这个孤立根对应 $M=0.03548727839\ldots$。单位奇宇称冲击使能量与通行时间中 $t\sin t$ 项的系数分别为 $-0.01774363919\ldots$ 和 $0.02787164327\ldots$。大小为 $I$ 的单侧输入，其奇分量为 $\pm I/\sqrt2$，符号由入射端决定。还原单个接收端时，奇分量再乘以 $\pm1/\sqrt2$。带符号的奇宇称计算因此可以用来分离普通正能单侧输入的响应。}
+
+\Bi{A physical flux multiplicity need not realize the weight in eq.~\eqref{eq:tuning}. Nor is this ratio insensitive to detuning. For a nearby mode of frequency $\omega\neq1$, eq.~\eqref{eq:h} contains the divided difference}
+{实际磁通简并度未必能实现式~\eqref{eq:tuning} 的权重。该共振还对失谐敏感。当邻近模频率为 $\omega\neq1$ 时，式~\eqref{eq:h} 中出现的差商为}
+\begin{equation}
+ \frac{\cos(\omega t)-\cos t}{\omega^2-1}
+ =-\frac{2\sin((\omega+1)t/2)\sin((\omega-1)t/2)}{\omega^2-1}.
+ \label{eq:beat}
+\end{equation}
+\Bi{This can mimic linear growth for $|\omega-1|t\ll1$ before beating becomes apparent. Figure~\ref{fig:impulse} compares direct evolutions. The analytic pole test distinguishes a transient from secular growth.}
+{在 $|\omega-1|t\ll1$ 的有限窗口内，拍频尚未显现，差商可以表现得近似线性增长。图~\ref{fig:impulse} 比较直接演化结果。解析极点判据可区分暂态和长期增长。}
+\begin{figure}[t]
+ \centering\includegraphics[width=\linewidth]{fig/resonance.pdf}
+ \caption{\Bi{Odd impulse in the two-path example. Left, the maximum of $|T_-|$ over each full period for the tuned weight $w_*$ of eq.~\eqref{eq:tuning} and for $w_*\pm0.025$. The dashed line has slope $\pi M/4$ in $t$. Right, energy and transit variations sampled at $t=2\pi j+\pi/2$ and divided by $t$ approach the two residues. Curves use the retarded evolution of eq.~\eqref{eq:dde}.}
+ {双路径模型的奇宇称冲击。左图为式~\eqref{eq:tuning} 的共振权重 $w_*$ 及 $w_*\pm0.025$ 时每个完整周期内 $|T_-|$ 的最大值。虚线对 $t$ 的斜率为 $\pi M/4$。右图将 $t=2\pi j+\pi/2$ 处的能量和通行时间变分除以 $t$，可见两者分别趋近留数预测。曲线来自式~\eqref{eq:dde} 的迟滞演化。}}
+ \label{fig:impulse}
+\end{figure}
+
+\subsection{\Bi{A passive receiver}{被动接收端}}
+
+\Bi{Consider a separate null probe admitted through the left mouth. At encounter $n\geq1$ let a fraction $p^{\rm out}_n\geq0$ of the \emph{original} input leave the system, with the remainder reflected without loss. The sum of these fractions is at most one. At first order, the arrival times of this probe can be set to $n\pi$ in the source. The shift of a pulse of size $O(\epsilon)$ by $O(\epsilon)$ changes it only at $O(\epsilon^2)$ against smooth test functions at fixed observation time. The redshift correction is of the same order. The probed quantity $T_-$ concerns a subsequent infinitesimal test ray.}
+{设独立零质量探针从左端进入。第 $n\geq1$ 次抵达入口时，实际移出能量占\emph{初始}输入的比例为 $p^{\rm out}_n\geq0$，其余无损反射。各比例之和至多为一。在线性阶，源项中的探针到达时刻可取为 $n\pi$。对固定观察时刻和光滑测试函数，将强度为 $O(\epsilon)$ 的脉冲平移 $O(\epsilon)$ 只产生 $O(\epsilon^2)$ 修正，红移修正也是这一阶。这里 $T_-$ 测量随后发出的无穷弱测试光线。}
+
+\Bi{Normalize the incident odd component to unity. Each reception at the opposite end reverses the parity sign and each removal subtracts energy. Define the retained fraction $R$ and its time integral $\mathcal A$ by}
+{把入射奇分量归一为一。每次抵达对端都会改变宇称符号，移出则扣减系统能量。定义留存比例 $R$ 及其时间积分 $\mathcal A$，}
+\begin{align}
+ J_-&=\delta_0-\sum_{n\geq1}(-1)^n p^{\rm out}_n\delta_{n\pi},\qquad
+ R(t)=1-\sum_{1\leq n\leq t/\pi}p^{\rm out}_n,\nonumber\\
+ \mathcal A(t)&=\int_0^t R(v)\,\dd v,\qquad
+ (\sin*J_-)(t)=R(t)\sin t .
+ \label{eq:occupancy}
+\end{align}
+
+\begin{theorem}[\Bi{Residence time}{滞留时间}]\label{th:residence}
+\Bi{For every delay distribution of theorem~\ref{th:spectral}, finite $\mathcal A(\infty)$ suffices for bounded $E_-$ and $T_-$. Under the gap or density hypothesis of proposition~\ref{prop:imp}, uniformly in the passive law of eq.~\eqref{eq:occupancy},}
+{对定理~\ref{th:spectral} 中的任意时延分布，$\mathcal A(\infty)<\infty$ 足以保证 $E_-$ 与 $T_-$ 有界。在命题~\ref{prop:imp} 的谱隙或密度假设下，对式~\eqref{eq:occupancy} 中各被动接收律一致有}
+\begin{equation}
+ E_-(t)=-\frac{M}{2}\mathcal A(t)\sin t+O(1),\qquad
+ T_-(t)=\frac{\pi M}{4}\mathcal A(t)\sin t+O(1).
+ \label{eq:reslaw}
+\end{equation}
+\Bi{For $M>0$, boundedness is equivalent to finite integrated residence even without the gap or density hypothesis. In that generality, when $\mathcal A$ diverges the remainders in eq.~\eqref{eq:reslaw} are $o(\mathcal A)$.}
+{若 $M>0$，即使不设谱隙或密度条件，两项响应有界仍等价于留存比例的时间积分有限。一般情形下若 $\mathcal A$ 发散，则式~\eqref{eq:reslaw} 的余项为 $o(\mathcal A)$。}
+\end{theorem}
+
+\begin{proof}
+\Bi{Since the total variation of $J_-$ is at most two, eqs.~\eqref{eq:odd} and~\eqref{eq:occupancy} give $|E_-|\leq 2+\mathcal A(t)$. Apply eq.~\eqref{eq:boundpair} for the time shift. For the second assertion convolve the bounded remainders in eq.~\eqref{eq:slope} with $J_-$. They stay bounded by twice their original suprema. The remaining convolution is exact,}
+{因 $J_-$ 的总变差不超过二，由式~\eqref{eq:odd} 和~\eqref{eq:occupancy} 有 $|E_-|\leq2+\mathcal A(t)$。对通行时间应用式~\eqref{eq:boundpair}。再将式~\eqref{eq:slope} 的有界余项同 $J_-$ 作卷积，其上界不超过原上确界的两倍。其余部分的卷积可精确计算，}
+\begin{equation}
+ ((t\sin t)*J_-)(t)
+    =\left[t-\sum_{n\geq1}p^{\rm out}_n(t-n\pi)_+\right]\sin t
+    =\mathcal A(t)\sin t .
+ \label{eq:resconv}
+\end{equation}
+\Bi{For the general statement take $\mathcal A(t)\to\infty$. For fixed $u\neq1$, $h_u*J_-$ is bounded by twice the supremum of $|h_u|$. For every $u$, including one, its absolute value is at most $2+\mathcal A(t)$ by applying eq.~\eqref{eq:odd} with $G_-=\cos(\sqrt u\,t)$. Divide by $\mathcal A(t)$ and use dominated convergence away from the atom. Equations~\eqref{eq:resconv} and~\eqref{eq:boundpair} give the two little-$o$ statements.}
+{对一般情形，令 $\mathcal A(t)\to\infty$。固定 $u\neq1$ 时，$|h_u*J_-|$ 不超过 $|h_u|$ 上确界的两倍。另一方面，在式~\eqref{eq:odd} 中取 $G_-=\cos(\sqrt u\,t)$，得对每个 $u$ 都有 $|h_u*J_-|\leq2+\mathcal A(t)$。除以 $\mathcal A(t)$，在点质量以外用支配收敛，再由式~\eqref{eq:resconv}、\eqref{eq:boundpair} 得到两项小量估计。}
+\Bi{If $\mathcal A$ diverges it also diverges along $t=\pi/2+2\pi j$, proving necessity when $M>0$.}
+{若 $\mathcal A$ 发散，由单调性知它在 $t=\pi/2+2\pi j$ 上也发散，故 $M>0$ 时必要性成立。}
+\end{proof}
+
+\Bi{For complete removal at first reception, $J_-=\delta_0+\delta_\pi$ and $\mathcal A(\infty)=\pi$. The factor $1+\ee^{-\pi s}$ cancels one order of the pole at $s=\ii$. For constant extraction efficiency $\eta>0$ at every encounter, $R(t)=(1-\eta)^{\lfloor t/\pi\rfloor}$ and $\mathcal A(\infty)=\pi/\eta$. The bound can be large even though it is finite. More generally, $R(t)=(1+\lfloor t/\pi\rfloor)^{-\beta}$ leads to $\mathcal A\sim\pi^\beta t^{1-\beta}/(1-\beta)$ for $0<\beta<1$ and $\mathcal A\sim\pi\log(t/\pi)$ at $\beta=1$. Complete eventual extraction need not imply finite mean residence. Figure~\ref{fig:receipt} shows the distinction.}
+{首次接收即全部移出时，$J_-=\delta_0+\delta_\pi$，$\mathcal A(\infty)=\pi$，因子 $1+\ee^{-\pi s}$ 消去 $s=\ii$ 处一阶极点因子。若每次从剩余能量中移出固定比例 $\eta>0$，则 $R(t)=(1-\eta)^{\lfloor t/\pi\rfloor}$，$\mathcal A(\infty)=\pi/\eta$。上界有限却可能很大。再取 $R(t)=(1+\lfloor t/\pi\rfloor)^{-\beta}$，当 $0<\beta<1$ 时 $\mathcal A\sim\pi^\beta t^{1-\beta}/(1-\beta)$，当 $\beta=1$ 时 $\mathcal A\sim\pi\log(t/\pi)$。即使能量最终全部移出，其平均滞留时间也未必有限。图~\ref{fig:receipt} 展示这种差别。}
+
+\begin{figure}[t]
+ \centering\includegraphics[width=\linewidth]{fig/reception.pdf}
+ \caption{\Bi{Identical incident odd component, different reception laws. The curves show the largest absolute transit-time derivative per period. Left, a fixed fraction $\eta$ of the remaining probe energy is removed at each encounter. Right, the two slowly decaying survival laws are compared to the leading envelope $\pi M\mathcal A/4$ (dashed). At $\beta=1$ the bounded remainder is still appreciable after 320 periods.}
+ {相同入射奇分量在不同接收律下的响应。曲线给出各周期内通行时间导数绝对值的最大值。左图在每次抵达时移出剩余探针能量的固定比例 $\eta$。右图比较两种缓慢衰减的留存规律与主项包络 $\pi M\mathcal A/4$（虚线）。当 $\beta=1$ 时，经过 320 个周期仍可看到有界余项的影响。}}
+ \label{fig:receipt}
+\end{figure}
+
+\Bi{More generally a compact input with $\widehat J_-(\ii)=0$ has $\sin*J_-$ of compact support. Equation~\eqref{eq:odd} then bounds both observables for \emph{any} spectrum. A pulse split into equal parts a half cycle apart is one example. Unlike complete reception, it has different even input and a different net energy history.}
+{更一般地，若有限支撑输入满足 $\widehat J_-(\ii)=0$，则 $\sin*J_-$ 也有有限支撑。式~\eqref{eq:odd} 和~\eqref{eq:boundpair} 随即对任意谱给出两项观测量的界。将脉冲等分成相隔半个周期的两次输入即为一例。该操作与首次全部接收有不同的偶宇称输入及净能量历史。}
