@@ -1,4 +1,31 @@
-# Astra · 环面真空边界下静态标量—张量解的有限深度延拓
+# Astra · 虫洞理论与可复算研究
+
+[English](README.md) &nbsp;·&nbsp; [中文论文](astra-08/Astra-08-ZH.pdf) &nbsp;·&nbsp; [English manuscript](astra-08/Astra-08-EN.pdf) &nbsp;·&nbsp; [下载 Astra 08 完整归档](astra-08/Astra-08-JHEP.zip)
+
+**Astra 08 《双边界虫洞模型中的因果真空反馈与通行时间共振》**
+
+送进一小份能量，会改变后来一束光的通行时间吗？我们固定外部时钟上的发射时刻，计算接收时刻如何变化。在约化的 Jackiw–Teitelboim 喉部模型中，沿透明通道传播的反馈需要时间。平衡背景依赖负卡西米尔能。手稿由人工智能辅助完成，未投稿，未经同行评议。本文没有提供虫洞存在的观测证据，也没有证明可以安全穿越。
+
+**接收端如何处理能量，会改变什么？** 在文中的平衡与正权重假设下，所考察的线性响应没有指数增长极点。但两条路径经过精确调谐后，如果探针能量一直留在系统里，通行时间对微小扰动的敏感度仍可振荡增长。首次接收即全部移出时，该增长项恰好抵消。换成满足定理 3 条件的理想连续磁偶极通道，冲击响应有界。
+
+![在相同的双路径共振条件下，保留能量与首次接收即移出能量的 320 个周期对照](guide/response.svg)
+
+图中两组计算共用同一对精确调谐的路径。横轴是经过的周期数，纵轴是每个周期内通行时间对扰动的导数奇分量的绝对值峰值。橙色实线表示永久留存，青色虚线表示首次接收即全部移出。末个周期的读数约为 55.88 和 0.22，单位均已归一化，不能解释成秒数。[原始数表](astra-08/results/reception_peaks.csv)与[绘图脚本](guide/plot_response.py)可直接复核。
+
+### 阅读与复算
+
+- [论文目录及运行说明](astra-08/) · [定理、假设与误差](astra-08/REVIEW.md) · [复算记录](astra-08/REPRODUCED.md) · [结果表](astra-08/results/) · [计算代码](astra-08/code/)
+- [中文 TeX](astra-08/source/Astra-08-ZH-TeX.zip) · [English TeX](astra-08/source/Astra-08-EN-TeX.zip) · [公式定位表](astra-08/verification/labels.csv) · [参考文献](astra-08/references.bib)
+- 进入仓库根目录，用 Python 3.12 运行 `python -B astra-08/check.py` 检查文件及已保存的结果。运行 `python -B guide/plot_response.py` 可重画上图。两项只需标准库。若要重新积分，请按[运行说明](astra-08/README.md)另建环境，并安装[指定依赖](astra-08/requirements.txt)。补充归档中早期工作稿的同名 PDF 仅供追溯。
+- 另一个有限脉冲算例中，47 条轨迹有 12 条在计算窗口内未记录到尾部抵达。这些数据单独不足以判断脉冲尾部永远无法到达。完整四维稳定性、量子能量限制和人体潮汐安全仍待检验。
+
+### 早期研究
+
+保留 [Astra 03 原始版本](https://github.com/well12321/astra-static-collar/tree/d52242a5e51c62d315bf52af9504e094243cea1d)。其论文与复算程序仍放在仓库根目录。两项工作采用不同物理模型，各自的结论需在各自的假设下使用。
+
+---
+
+## Astra · 环面真空边界下静态标量—张量解的有限深度延拓
 
 [English](README.md) · [中文论文](Astra_ZH.pdf) · [English paper](Astra_EN.pdf) · [复算记录](reproduction.json)
 

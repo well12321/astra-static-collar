@@ -1,4 +1,31 @@
-# Astra · Finite-depth continuation of static scalar–tensor solutions with toroidal vacuum data
+# Astra · Wormhole theory and reproducible calculations
+
+[中文导读](README.zh-CN.md) &nbsp;·&nbsp; [English manuscript](astra-08/Astra-08-EN.pdf) &nbsp;·&nbsp; [中文论文](astra-08/Astra-08-ZH.pdf) &nbsp;·&nbsp; [Astra 08 archive](astra-08/Astra-08-JHEP.zip)
+
+**Astra 08  /  Causal vacuum feedback and transit-time resonances in a two-boundary wormhole model**
+
+Can a brief injection of energy affect the travel time of light sent much later? We fix the emission time on an external clock and compute the change in arrival time. In a reduced Jackiw–Teitelboim throat, transparent channels carry feedback with finite delays. The background relies on negative Casimir energy. This AI-assisted manuscript has not been submitted or peer reviewed. It provides no observational evidence for wormholes or demonstration of safe passage.
+
+**What changes when a receiver collects the energy?** Within the stated equilibrium and positivity assumptions there are no exponentially growing poles in the linear response considered. Yet a precisely tuned pair of delays can support a growing oscillation in the derivative of the transit time. Removing all probe energy on first reception cancels that growth. In the separate ideal continuous dipole model the response is bounded under the assumptions of theorem 3.
+
+![Peak magnitude of the odd transit-time derivative over 320 periods for two reception laws](guide/response.svg)
+
+The plot shows the largest absolute odd response within each period for the same tuned channel distribution. It compares permanent retention with full removal at first reception. The vertical axis measures dimensionless sensitivity, not seconds. The curves use [the recorded data](astra-08/results/reception_peaks.csv) from section 4. [Regenerate this plot](guide/plot_response.py) with the Python standard library.
+
+### Read, check and reproduce
+
+- [Source and instructions](astra-08/) · [assumptions and limitations](astra-08/REVIEW.md) · [reproduction log](astra-08/REPRODUCED.md) · [tables](astra-08/results/) · [code](astra-08/code/)
+- [English TeX](astra-08/source/Astra-08-EN-TeX.zip) · [中文 TeX](astra-08/source/Astra-08-ZH-TeX.zip) · [equation index](astra-08/verification/labels.csv) · [references](astra-08/references.bib)
+- With Python 3.12, run `python -B astra-08/check.py` from the repository root for integrity and saved-result checks. These checks do not rerun the integrations. For a new calculation, use a dedicated environment, install [the pinned dependencies](astra-08/requirements.txt) and follow [the reproduction instructions](astra-08/README.md). The earlier PDFs inside the supplementary baseline ZIP are historical working notes.
+- In the separate finite-pulse study, 12 of 47 trajectories had no recorded tail arrival by the end of the run. The data alone cannot establish that these tails never arrive. A four-dimensional stability analysis, quantum energy bounds and human tidal safety remain open.
+
+### Earlier work
+
+The original [Astra 03 snapshot](https://github.com/well12321/astra-static-collar/tree/d52242a5e51c62d315bf52af9504e094243cea1d) is preserved. Its PDFs and reproduction scripts remain at the repository root. The two studies use different physical models.
+
+---
+
+## Astra · Finite-depth continuation of static scalar–tensor solutions with toroidal vacuum data
 
 [中文说明](README.zh-CN.md) · [English paper](Astra_EN.pdf) · [中文论文](Astra_ZH.pdf) · [Reproduction record](reproduction.json)
 
